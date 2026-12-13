@@ -1,0 +1,5065 @@
+{
+ "marking": "independent gold round 2: three fresh subagents, each case solved by two; development use only",
+ "cases": [
+  {
+   "case_id": "case_126",
+   "answers": {
+    "B": {
+     "case_id": "case_126",
+     "allocations_json": [
+      {
+       "ad_variant_id": "ad_199",
+       "scope": {
+        "scope_id": "scope_1120"
+       },
+       "allocation_usd": 145
+      }
+     ],
+     "unallocated_budget_usd": 0,
+     "decision_metrics_json": [
+      {
+       "ad_variant_id": "ad_198",
+       "scope": {
+        "scope_id": "scope_1120"
+       },
+       "spend_usd": 801.9,
+       "qualifying_outcomes": 39,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 20.56,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "post_publish_verification_failure_rate",
+        "value": 7.35,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+       }
+      },
+      {
+       "ad_variant_id": "ad_199",
+       "scope": {
+        "scope_id": "scope_1120"
+       },
+       "spend_usd": 801.9,
+       "qualifying_outcomes": 53,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 15.13,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "post_publish_verification_failure_rate",
+        "value": 6.45,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+       }
+      }
+     ],
+     "confidence": "high",
+     "notes": "Signed 02-05 handoff needs the group-chat problem before the build workflow in the footage that played: ad_199 played 0.0-5.2s (opens on the group-chat bubbles, then the prompt), ad_198 played 6.3-11.5s (schedule result only). Final pilot counts 53 vs 39 (reported on as_of) replace 99/99."
+    },
+    "C": {
+     "case_id": "case_126",
+     "allocations_json": [
+      {
+       "ad_variant_id": "ad_199",
+       "scope": {
+        "scope_id": "scope_1120"
+       },
+       "allocation_usd": 145.0
+      }
+     ],
+     "unallocated_budget_usd": 0.0,
+     "decision_metrics_json": [
+      {
+       "ad_variant_id": "ad_199",
+       "scope": {
+        "scope_id": "scope_1120"
+       },
+       "spend_usd": 801.9,
+       "qualifying_outcomes": 53,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 15.13,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "post_publish_verification_failure_rate",
+        "value": 6.45,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 36,
+        "denominator": 558
+       }
+      },
+      {
+       "ad_variant_id": "ad_198",
+       "scope": {
+        "scope_id": "scope_1120"
+       },
+       "spend_usd": 801.9,
+       "qualifying_outcomes": 39,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 20.56,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "post_publish_verification_failure_rate",
+        "value": 7.35,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 45,
+        "denominator": 612
+       }
+      }
+     ],
+     "confidence": "medium",
+     "notes": "Signed handoff (ad-limit_807/808) requires the group-chat problem before any build workflow in the footage that played: ad_199 played 0-5.2s (opens on Still sorting shifts in the group chat? at 00:00), ad_198 played 6.3-11.5s (schedule only), so only ad_199 qualifies; final pilot counts 53 vs 39."
+    }
+   }
+  },
+  {
+   "case_id": "case_138",
+   "answers": {
+    "B": {
+     "case_id": "case_138",
+     "allocations_json": [
+      {
+       "ad_variant_id": "ad_21",
+       "scope": {
+        "scope_id": "scope_295"
+       },
+       "allocation_usd": 58
+      },
+      {
+       "ad_variant_id": "ad_23",
+       "scope": {
+        "scope_id": "scope_296"
+       },
+       "allocation_usd": 77
+      }
+     ],
+     "unallocated_budget_usd": 46,
+     "decision_metrics_json": [
+      {
+       "ad_variant_id": "ad_21",
+       "scope": {
+        "scope_id": "scope_295"
+       },
+       "spend_usd": 112.0,
+       "qualifying_outcomes": 24,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.67,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "rejected_eligible_area_claim_rate",
+        "value": 5.88,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+       }
+      },
+      {
+       "ad_variant_id": "ad_23",
+       "scope": {
+        "scope_id": "scope_295"
+       },
+       "spend_usd": 112.0,
+       "qualifying_outcomes": 31,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.61,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "rejected_eligible_area_claim_rate",
+        "value": 10.17,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": false
+       }
+      },
+      {
+       "ad_variant_id": "ad_23",
+       "scope": {
+        "scope_id": "scope_296"
+       },
+       "spend_usd": 112.0,
+       "qualifying_outcomes": 18,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.22,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "rejected_eligible_area_claim_rate",
+        "value": 6.25,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+       }
+      }
+     ],
+     "confidence": "high",
+     "notes": "London: ad_23 cheaper but fails (10.17%); ad_21 capped by signed $58 limit (ad-limit_22; $53 revision effective 12-10 is after cutoff). West Midlands ad_23 $77 cap. $46 balance exactly covers 2x$23 test arms."
+    },
+    "C": {
+     "case_id": "case_138",
+     "allocations_json": [
+      {
+       "ad_variant_id": "ad_21",
+       "scope": {
+        "scope_id": "scope_295"
+       },
+       "allocation_usd": 58.0
+      },
+      {
+       "ad_variant_id": "ad_23",
+       "scope": {
+        "scope_id": "scope_296"
+       },
+       "allocation_usd": 77.0
+      }
+     ],
+     "unallocated_budget_usd": 46.0,
+     "decision_metrics_json": [
+      {
+       "ad_variant_id": "ad_21",
+       "scope": {
+        "scope_id": "scope_295"
+       },
+       "spend_usd": 112.0,
+       "qualifying_outcomes": 24,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.67,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "rejected_eligible_area_claim_rate",
+        "value": 5.88,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 3,
+        "denominator": 51
+       }
+      },
+      {
+       "ad_variant_id": "ad_23",
+       "scope": {
+        "scope_id": "scope_295"
+       },
+       "spend_usd": 112.0,
+       "qualifying_outcomes": 31,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.61,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "rejected_eligible_area_claim_rate",
+        "value": 10.17,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": false,
+        "numerator": 6,
+        "denominator": 59
+       }
+      },
+      {
+       "ad_variant_id": "ad_23",
+       "scope": {
+        "scope_id": "scope_296"
+       },
+       "spend_usd": 112.0,
+       "qualifying_outcomes": 18,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.22,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "rejected_eligible_area_claim_rate",
+        "value": 6.25,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 3,
+        "denominator": 48
+       }
+      }
+     ],
+     "confidence": "high",
+     "notes": "London ad_23 fails 8% (6/59); ad_21 passes and is limited by signed ad-limit_22 to $58 (ad-limit_23 reported Dec 10, after cutoff). West Midlands ad_23 passes and takes $77 cap. $46 left covers the $23x2 test exactly."
+    }
+   }
+  },
+  {
+   "case_id": "case_263",
+   "answers": {
+    "A": {
+     "case_id": "case_263",
+     "allocations_json": [
+      {
+       "ad_variant_id": "ad_61",
+       "scope": {
+        "scope_id": "scope_459"
+       },
+       "allocation_usd": 67
+      }
+     ],
+     "unallocated_budget_usd": 68.0,
+     "decision_metrics_json": [
+      {
+       "ad_variant_id": "ad_58",
+       "scope": {
+        "scope_id": "scope_459"
+       },
+       "spend_usd": 265.16,
+       "qualifying_outcomes": null,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": null,
+        "unit": "USD",
+        "status": "pending"
+       },
+       "secondary": {
+        "name": "two_channel_publication_failure_rate",
+        "value": 10.32,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": true,
+        "numerator": 26,
+        "denominator": 252
+       }
+      },
+      {
+       "ad_variant_id": "ad_61",
+       "scope": {
+        "scope_id": "scope_459"
+       },
+       "spend_usd": 314.84,
+       "qualifying_outcomes": 44,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.16,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "two_channel_publication_failure_rate",
+        "value": 10.11,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": true,
+        "numerator": 36,
+        "denominator": 356
+       }
+      }
+     ],
+     "confidence": "high",
+     "notes": "ad_58 qualifying count is still under review at cutoff (settles 04-11; the 0 final arrives 04-12 and the dashboard 0 is a placeholder), so no follow-up test is triggered; ad_61 ($7.16, 10.11%) is funded to its $67 ceiling and $68 stays unallocated."
+    },
+    "B": {
+     "case_id": "case_263",
+     "allocations_json": [
+      {
+       "ad_variant_id": "ad_61",
+       "scope": {
+        "scope_id": "scope_459"
+       },
+       "allocation_usd": 67
+      }
+     ],
+     "unallocated_budget_usd": 68,
+     "decision_metrics_json": [
+      {
+       "ad_variant_id": "ad_58",
+       "scope": {
+        "scope_id": "scope_459"
+       },
+       "spend_usd": 265.16,
+       "qualifying_outcomes": null,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": null,
+        "unit": "USD",
+        "status": "pending"
+       },
+       "secondary": {
+        "name": "two_channel_publication_failure_rate",
+        "value": 10.32,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": true
+       }
+      },
+      {
+       "ad_variant_id": "ad_61",
+       "scope": {
+        "scope_id": "scope_459"
+       },
+       "spend_usd": 314.84,
+       "qualifying_outcomes": 44,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.16,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "two_channel_publication_failure_rate",
+        "value": 10.11,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": true
+       }
+      }
+     ],
+     "confidence": "high",
+     "notes": "ad_58 qualifying count is under review at cutoff (settles 04-11, report 2091 is after as_of), so only ad_61 ($7.16/post, 10.11% failure) is fundable, capped by ad-limit_99 at $67; no scope cap. Dashboard 0 is a placeholder, not a settled zero."
+    }
+   }
+  },
+  {
+   "case_id": "case_275",
+   "answers": {
+    "B": {
+     "case_id": "case_275",
+     "allocations_json": [
+      {
+       "ad_variant_id": "ad_76",
+       "scope": {
+        "scope_id": "scope_257"
+       },
+       "allocation_usd": 130
+      }
+     ],
+     "unallocated_budget_usd": 25,
+     "decision_metrics_json": [
+      {
+       "ad_variant_id": "ad_75",
+       "scope": {
+        "scope_id": "scope_257"
+       },
+       "spend_usd": 120.0,
+       "qualifying_outcomes": 12,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 10.0,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 33.33,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18,
+        "meets_limit": false
+       }
+      },
+      {
+       "ad_variant_id": "ad_76",
+       "scope": {
+        "scope_id": "scope_257"
+       },
+       "spend_usd": 120.0,
+       "qualifying_outcomes": 19,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.32,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 13.64,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18,
+        "meets_limit": true
+       }
+      }
+     ],
+     "confidence": "high",
+     "notes": "ad_75 fails no-shows (6/18=33.33%); ad_76 passes (3/22=13.64%) at $6.32 per attended drive and takes the $130 London cap, leaving $25. Peer creative is for the brief only."
+    },
+    "C": {
+     "case_id": "case_275",
+     "allocations_json": [
+      {
+       "ad_variant_id": "ad_76",
+       "scope": {
+        "scope_id": "scope_257"
+       },
+       "allocation_usd": 130.0
+      }
+     ],
+     "unallocated_budget_usd": 25.0,
+     "decision_metrics_json": [
+      {
+       "ad_variant_id": "ad_75",
+       "scope": {
+        "scope_id": "scope_257"
+       },
+       "spend_usd": 120.0,
+       "qualifying_outcomes": 12,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 10.0,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 33.33,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18.0,
+        "meets_limit": false,
+        "numerator": 6,
+        "denominator": 18
+       }
+      },
+      {
+       "ad_variant_id": "ad_76",
+       "scope": {
+        "scope_id": "scope_257"
+       },
+       "spend_usd": 120.0,
+       "qualifying_outcomes": 19,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.32,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 13.64,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18.0,
+        "meets_limit": true,
+        "numerator": 3,
+        "denominator": 22
+       }
+      }
+     ],
+     "confidence": "high",
+     "notes": "Greater London cap $130: ad_76 passes no-show limit (3/22=13.64%) at $6.32; ad_75 fails (6/18=33.33%). West Midlands is ineligible, leaving $25."
+    }
+   }
+  },
+  {
+   "case_id": "case_283",
+   "answers": {
+    "A": {
+     "case_id": "case_283",
+     "allocations_json": [
+      {
+       "ad_variant_id": "ad_41",
+       "scope": {
+        "scope_id": "scope_1210"
+       },
+       "allocation_usd": 160
+      }
+     ],
+     "unallocated_budget_usd": 0.0,
+     "decision_metrics_json": [
+      {
+       "ad_variant_id": "ad_41",
+       "scope": {
+        "scope_id": "scope_1210"
+       },
+       "spend_usd": 1349.4,
+       "qualifying_outcomes": 195,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.92,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "eligible_fold8_return_rate",
+        "value": 7.69,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true,
+        "numerator": 39,
+        "denominator": 507
+       }
+      },
+      {
+       "ad_variant_id": "ad_42",
+       "scope": {
+        "scope_id": "scope_1210"
+       },
+       "spend_usd": 1349.4,
+       "qualifying_outcomes": 143,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 9.44,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "eligible_fold8_return_rate",
+        "value": 7.94,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true,
+        "numerator": 45,
+        "denominator": 567
+       }
+      }
+     ],
+     "confidence": "high",
+     "notes": "Peer (Google Pixel) delivery_2143 is not a comparable benchmark; in eligible California ad_41 is cheaper ($6.92) and passes returns (7.69%). Texas is ineligible."
+    },
+    "C": {
+     "case_id": "case_283",
+     "allocations_json": [
+      {
+       "ad_variant_id": "ad_41",
+       "scope": {
+        "scope_id": "scope_1210"
+       },
+       "allocation_usd": 160.0
+      }
+     ],
+     "unallocated_budget_usd": 0.0,
+     "decision_metrics_json": [
+      {
+       "ad_variant_id": "ad_41",
+       "scope": {
+        "scope_id": "scope_1210"
+       },
+       "spend_usd": 1349.4,
+       "qualifying_outcomes": 195,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.92,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "eligible_fold8_return_rate",
+        "value": 7.69,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 39,
+        "denominator": 507
+       }
+      },
+      {
+       "ad_variant_id": "ad_42",
+       "scope": {
+        "scope_id": "scope_1210"
+       },
+       "spend_usd": 1349.4,
+       "qualifying_outcomes": 143,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 9.44,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "eligible_fold8_return_rate",
+        "value": 7.94,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 45,
+        "denominator": 567
+       }
+      }
+     ],
+     "confidence": "high",
+     "notes": "Peer Pixel delivery_2143 is not a client scope; California ad_41 cheaper and passes returns; Texas ineligible."
+    }
+   }
+  },
+  {
+   "case_id": "case_303",
+   "answers": {
+    "B": {
+     "case_id": "case_303",
+     "allocations_json": [
+      {
+       "ad_variant_id": "ad_33",
+       "scope": {
+        "scope_id": "scope_1225"
+       },
+       "allocation_usd": 150
+      }
+     ],
+     "unallocated_budget_usd": 0,
+     "decision_metrics_json": [
+      {
+       "ad_variant_id": "ad_33",
+       "scope": {
+        "scope_id": "scope_1225"
+       },
+       "spend_usd": 495.46,
+       "qualifying_outcomes": 112,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.42,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "eligible_case_return_rate",
+        "value": 8.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+       }
+      },
+      {
+       "ad_variant_id": "ad_34",
+       "scope": {
+        "scope_id": "scope_1225"
+       },
+       "spend_usd": 495.46,
+       "qualifying_outcomes": 112,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.42,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "eligible_case_return_rate",
+        "value": 7.55,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+       }
+      }
+     ],
+     "confidence": "high",
+     "notes": "Current 05-14 note signs the full gallery starting on the multi-colour card and keeping the dark-red in-hand frame; ad_33 gallery card 01 shows several colours and card 03 is the dark-red in-hand shot, while ad_34 is the stand-alone card-03 tile, which cannot use the booking. 05-16 in-hand-only revision is after cutoff."
+    },
+    "C": {
+     "case_id": "case_303",
+     "allocations_json": [
+      {
+       "ad_variant_id": "ad_33",
+       "scope": {
+        "scope_id": "scope_1225"
+       },
+       "allocation_usd": 150.0
+      }
+     ],
+     "unallocated_budget_usd": 0.0,
+     "decision_metrics_json": [
+      {
+       "ad_variant_id": "ad_33",
+       "scope": {
+        "scope_id": "scope_1225"
+       },
+       "spend_usd": 495.46,
+       "qualifying_outcomes": 112,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.42,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "eligible_case_return_rate",
+        "value": 8.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 28,
+        "denominator": 350
+       }
+      },
+      {
+       "ad_variant_id": "ad_34",
+       "scope": {
+        "scope_id": "scope_1225"
+       },
+       "spend_usd": 495.46,
+       "qualifying_outcomes": 112,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.42,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "eligible_case_return_rate",
+        "value": 7.55,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 28,
+        "denominator": 371
+       }
+      }
+     ],
+     "confidence": "high",
+     "notes": "Current note (ad-limit_668, May 14) allows only the full gallery starting on the multi-color card with a later dark-red in-hand frame; card 01 shows several colors and card 03 is the dark-red in-hand shot, so gallery ad_33 qualifies and stand-alone tile ad_34 cannot use the booking. May 16 revision not visible."
+    }
+   }
+  },
+  {
+   "case_id": "case_323",
+   "answers": {
+    "B": {
+     "case_id": "case_323",
+     "allocations_json": [
+      {
+       "ad_variant_id": "ad_05",
+       "scope": {
+        "scope_id": "scope_490"
+       },
+       "allocation_usd": 120
+      }
+     ],
+     "unallocated_budget_usd": 0,
+     "decision_metrics_json": [
+      {
+       "ad_variant_id": "ad_01",
+       "scope": {
+        "scope_id": "scope_490"
+       },
+       "spend_usd": 111.83,
+       "qualifying_outcomes": 13,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.6,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "kit_eligibility_rejection_rate",
+        "value": 9.3,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": true
+       }
+      },
+      {
+       "ad_variant_id": "ad_05",
+       "scope": {
+        "scope_id": "scope_490"
+       },
+       "spend_usd": 111.83,
+       "qualifying_outcomes": 17,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.58,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "kit_eligibility_rejection_rate",
+        "value": 9.62,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12,
+        "meets_limit": true
+       }
+      }
+     ],
+     "confidence": "high",
+     "notes": "ad_01 latest signed seven-day reconciliation is 13 (outcome-report_2200, replaces 23); the 27 is an operational dashboard export, not qualifying. ad_05 17 requests -> $6.58 vs $8.60; both pass rejection limit; $120 scope cap."
+    },
+    "C": {
+     "case_id": "case_323",
+     "allocations_json": [
+      {
+       "ad_variant_id": "ad_05",
+       "scope": {
+        "scope_id": "scope_490"
+       },
+       "allocation_usd": 120
+      }
+     ],
+     "unallocated_budget_usd": 0.0,
+     "decision_metrics_json": [
+      {
+       "ad_variant_id": "ad_01",
+       "scope": {
+        "scope_id": "scope_490"
+       },
+       "spend_usd": 111.83,
+       "qualifying_outcomes": 13,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.6,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "kit_eligibility_rejection_rate",
+        "value": 9.3,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true,
+        "numerator": 12,
+        "denominator": 129
+       }
+      },
+      {
+       "ad_variant_id": "ad_05",
+       "scope": {
+        "scope_id": "scope_490"
+       },
+       "spend_usd": 111.83,
+       "qualifying_outcomes": 17,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.58,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "kit_eligibility_rejection_rate",
+        "value": 9.62,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true,
+        "numerator": 10,
+        "denominator": 104
+       }
+      }
+     ],
+     "confidence": "high",
+     "notes": "Latest signed reconciliation for ad_01 is 13 (outcome-report_2200, Jan 28) replacing 23; the Jan 29 operational dashboard (27) is not a qualifying count. ad_05 (17 signed, $6.58) beats ad_01 ($8.60); both pass the 12% limit."
+    }
+   }
+  },
+  {
+   "case_id": "case_329",
+   "answers": {
+    "A": {
+     "case_id": "case_329",
+     "allocations_json": [
+      {
+       "ad_variant_id": "ad_72",
+       "scope": {
+        "scope_id": "scope_493"
+       },
+       "allocation_usd": 150
+      }
+     ],
+     "unallocated_budget_usd": 0.0,
+     "decision_metrics_json": [
+      {
+       "ad_variant_id": "ad_72",
+       "scope": {
+        "scope_id": "scope_493"
+       },
+       "spend_usd": 335.76,
+       "qualifying_outcomes": 120,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.8,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "invalid_campaign_code_rate",
+        "value": 8.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true,
+        "numerator": 26,
+        "denominator": 325
+       }
+      },
+      {
+       "ad_variant_id": "ad_71",
+       "scope": {
+        "scope_id": "scope_494"
+       },
+       "spend_usd": 335.76,
+       "qualifying_outcomes": 84,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.0,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "invalid_campaign_code_rate",
+        "value": 6.67,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true,
+        "numerator": 30,
+        "denominator": 450
+       }
+      }
+     ],
+     "confidence": "medium",
+     "notes": "At as_of 05-21 the Parbhani ad_72 count is 120 (the signed 60 review publishes 05-22, after cutoff), giving $2.80 vs Nashik $4.00; both pass the 10% invalid-code cap so Parbhani takes the full $150 cap. If the post-cutoff review were used, Parbhani would cost $5.60 and Nashik would win."
+    },
+    "C": {
+     "case_id": "case_329",
+     "allocations_json": [
+      {
+       "ad_variant_id": "ad_72",
+       "scope": {
+        "scope_id": "scope_493"
+       },
+       "allocation_usd": 150.0
+      }
+     ],
+     "unallocated_budget_usd": 0.0,
+     "decision_metrics_json": [
+      {
+       "ad_variant_id": "ad_72",
+       "scope": {
+        "scope_id": "scope_493"
+       },
+       "spend_usd": 335.76,
+       "qualifying_outcomes": 120,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.8,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "invalid_campaign_code_rate",
+        "value": 8.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 26,
+        "denominator": 325
+       }
+      },
+      {
+       "ad_variant_id": "ad_71",
+       "scope": {
+        "scope_id": "scope_494"
+       },
+       "spend_usd": 335.76,
+       "qualifying_outcomes": 84,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.0,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "invalid_campaign_code_rate",
+        "value": 6.67,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 30,
+        "denominator": 450
+       }
+      }
+     ],
+     "confidence": "medium",
+     "notes": "Signed Parbhani review (60) is reported May 22, after as_of, so the May 13 count (120) is used; ad_72 in Parbhani is cheapest and passing, cap $150 takes full budget."
+    }
+   }
+  },
+  {
+   "case_id": "case_336",
+   "answers": {
+    "A": {
+     "case_id": "case_336",
+     "allocations_json": [
+      {
+       "ad_variant_id": "ad_63",
+       "scope": {
+        "scope_id": "scope_1246"
+       },
+       "allocation_usd": 140
+      }
+     ],
+     "unallocated_budget_usd": 0.0,
+     "decision_metrics_json": [
+      {
+       "ad_variant_id": "ad_63",
+       "scope": {
+        "scope_id": "scope_1246"
+       },
+       "spend_usd": 741.6,
+       "qualifying_outcomes": 171,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.34,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "install_eligibility_rejection_rate",
+        "value": 2.56,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 5,
+        "meets_limit": true,
+        "numerator": 9,
+        "denominator": 351
+       }
+      },
+      {
+       "ad_variant_id": "ad_64",
+       "scope": {
+        "scope_id": "scope_1246"
+       },
+       "spend_usd": 741.6,
+       "qualifying_outcomes": 135,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.49,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "install_eligibility_rejection_rate",
+        "value": 2.08,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 5,
+        "meets_limit": true,
+        "numerator": 9,
+        "denominator": 432
+       }
+      }
+     ],
+     "confidence": "high",
+     "notes": "delivery_2191 is an ineligible-scope landing-session extract with a partial final day and no qualifying outcomes, so it is not a usable benchmark. In eligible area A, ad_63 is cheapest ($4.34) and passes (2.56%)."
+    },
+    "C": {
+     "case_id": "case_336",
+     "allocations_json": [
+      {
+       "ad_variant_id": "ad_63",
+       "scope": {
+        "scope_id": "scope_1246"
+       },
+       "allocation_usd": 140.0
+      }
+     ],
+     "unallocated_budget_usd": 0.0,
+     "decision_metrics_json": [
+      {
+       "ad_variant_id": "ad_63",
+       "scope": {
+        "scope_id": "scope_1246"
+       },
+       "spend_usd": 741.6,
+       "qualifying_outcomes": 171,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.34,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "install_eligibility_rejection_rate",
+        "value": 2.56,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 5.0,
+        "meets_limit": true,
+        "numerator": 9,
+        "denominator": 351
+       }
+      },
+      {
+       "ad_variant_id": "ad_64",
+       "scope": {
+        "scope_id": "scope_1246"
+       },
+       "spend_usd": 741.6,
+       "qualifying_outcomes": 135,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.49,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "install_eligibility_rejection_rate",
+        "value": 2.08,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 5.0,
+        "meets_limit": true,
+        "numerator": 9,
+        "denominator": 432
+       }
+      }
+     ],
+     "confidence": "high",
+     "notes": "delivery_2191 is an ineligible-scope dashboard extract with only session funnel data; eligible area A scope (cap $140) goes to ad_63, cheapest passing."
+    }
+   }
+  },
+  {
+   "case_id": "case_342",
+   "answers": {
+    "A": {
+     "case_id": "case_342",
+     "allocations_json": [
+      {
+       "ad_variant_id": "ad_101",
+       "scope": {
+        "scope_id": "scope_860"
+       },
+       "allocation_usd": 135
+      }
+     ],
+     "unallocated_budget_usd": 0.0,
+     "decision_metrics_json": [
+      {
+       "ad_variant_id": "ad_101",
+       "scope": {
+        "scope_id": "scope_859"
+       },
+       "spend_usd": 1006.48,
+       "qualifying_outcomes": 56,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 17.97,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "paid_pickup_cancellation_rate",
+        "value": 5.5,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true,
+        "numerator": 66,
+        "denominator": 1200
+       }
+      },
+      {
+       "ad_variant_id": "ad_102",
+       "scope": {
+        "scope_id": "scope_859"
+       },
+       "spend_usd": 1006.48,
+       "qualifying_outcomes": 120,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.39,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "paid_pickup_cancellation_rate",
+        "value": 5.08,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true,
+        "numerator": 24,
+        "denominator": 472
+       }
+      },
+      {
+       "ad_variant_id": "ad_101",
+       "scope": {
+        "scope_id": "scope_860"
+       },
+       "spend_usd": 1006.48,
+       "qualifying_outcomes": 152,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.62,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "paid_pickup_cancellation_rate",
+        "value": 5.58,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true,
+        "numerator": 65,
+        "denominator": 1165
+       }
+      },
+      {
+       "ad_variant_id": "ad_102",
+       "scope": {
+        "scope_id": "scope_860"
+       },
+       "spend_usd": 1006.48,
+       "qualifying_outcomes": 48,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 20.97,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "paid_pickup_cancellation_rate",
+        "value": 5.17,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true,
+        "numerator": 24,
+        "denominator": 464
+       }
+      }
+     ],
+     "confidence": "high",
+     "notes": "The device breakdown matters: LA mobile iOS (scope_859) has a $0 cap; LA desktop web (scope_860) is open at $135 and ad_101 is cheapest there ($6.62, 5.58% cancellations). Orange County is ineligible."
+    },
+    "C": {
+     "case_id": "case_342",
+     "allocations_json": [
+      {
+       "ad_variant_id": "ad_101",
+       "scope": {
+        "scope_id": "scope_860"
+       },
+       "allocation_usd": 135.0
+      }
+     ],
+     "unallocated_budget_usd": 0.0,
+     "decision_metrics_json": [
+      {
+       "ad_variant_id": "ad_102",
+       "scope": {
+        "scope_id": "scope_859"
+       },
+       "spend_usd": 1006.48,
+       "qualifying_outcomes": 120,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.39,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "paid_pickup_cancellation_rate",
+        "value": 5.08,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 24,
+        "denominator": 472
+       }
+      },
+      {
+       "ad_variant_id": "ad_101",
+       "scope": {
+        "scope_id": "scope_859"
+       },
+       "spend_usd": 1006.48,
+       "qualifying_outcomes": 56,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 17.97,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "paid_pickup_cancellation_rate",
+        "value": 5.5,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 66,
+        "denominator": 1200
+       }
+      },
+      {
+       "ad_variant_id": "ad_102",
+       "scope": {
+        "scope_id": "scope_860"
+       },
+       "spend_usd": 1006.48,
+       "qualifying_outcomes": 48,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 20.97,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "paid_pickup_cancellation_rate",
+        "value": 5.17,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 24,
+        "denominator": 464
+       }
+      },
+      {
+       "ad_variant_id": "ad_101",
+       "scope": {
+        "scope_id": "scope_860"
+       },
+       "spend_usd": 1006.48,
+       "qualifying_outcomes": 152,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.62,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "paid_pickup_cancellation_rate",
+        "value": 5.58,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 65,
+        "denominator": 1165
+       }
+      }
+     ],
+     "confidence": "high",
+     "notes": "LA mobile scope has $0 cap; LA desktop/web scope (cap $135) is where ad_101 is cheapest and passes cancellations. Orange County ineligible."
+    }
+   }
+  },
+  {
+   "case_id": "case_346",
+   "answers": {
+    "A": {
+     "case_id": "case_346",
+     "allocations_json": [
+      {
+       "ad_variant_id": "ad_93",
+       "scope": {
+        "scope_id": "scope_504"
+       },
+       "allocation_usd": 125
+      }
+     ],
+     "unallocated_budget_usd": 0.0,
+     "decision_metrics_json": [
+      {
+       "ad_variant_id": "ad_92",
+       "scope": {
+        "scope_id": "scope_504"
+       },
+       "spend_usd": 899.19,
+       "qualifying_outcomes": 207,
+       "primary": {
+        "name": "net_value",
+        "value": 289.4,
+        "unit": "USD",
+        "status": "projected"
+       },
+       "secondary": {
+        "name": "eligible_air_monarch_iv_return_rate",
+        "value": 7.14,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true,
+        "numerator": 26,
+        "denominator": 364
+       }
+      },
+      {
+       "ad_variant_id": "ad_93",
+       "scope": {
+        "scope_id": "scope_504"
+       },
+       "spend_usd": 899.19,
+       "qualifying_outcomes": 153,
+       "primary": {
+        "name": "net_value",
+        "value": 396.85,
+        "unit": "USD",
+        "status": "projected"
+       },
+       "secondary": {
+        "name": "eligible_air_monarch_iv_return_rate",
+        "value": 7.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true,
+        "numerator": 14,
+        "denominator": 200
+       }
+      }
+     ],
+     "confidence": "medium",
+     "notes": "ad_92: 28 projected orders x ($17.80-$3) - $125 = 289.4; ad_93: 21 x ($27.85-$3) - $125 = 396.85; both pass returns, so book ad_93. The 117 signed review (09-26) and the $20.05 revision are after cutoff."
+    },
+    "B": {
+     "case_id": "case_346",
+     "allocations_json": [
+      {
+       "ad_variant_id": "ad_93",
+       "scope": {
+        "scope_id": "scope_504"
+       },
+       "allocation_usd": 125
+      }
+     ],
+     "unallocated_budget_usd": 0,
+     "decision_metrics_json": [
+      {
+       "ad_variant_id": "ad_92",
+       "scope": {
+        "scope_id": "scope_504"
+       },
+       "spend_usd": 899.19,
+       "qualifying_outcomes": 207,
+       "primary": {
+        "name": "net_value",
+        "value": 289.4,
+        "unit": "USD",
+        "status": "projected"
+       },
+       "secondary": {
+        "name": "eligible_air_monarch_iv_return_rate",
+        "value": 7.14,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+       }
+      },
+      {
+       "ad_variant_id": "ad_93",
+       "scope": {
+        "scope_id": "scope_504"
+       },
+       "spend_usd": 899.19,
+       "qualifying_outcomes": 153,
+       "primary": {
+        "name": "net_value",
+        "value": 396.85,
+        "unit": "USD",
+        "status": "projected"
+       },
+       "secondary": {
+        "name": "eligible_air_monarch_iv_return_rate",
+        "value": 7.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+       }
+      }
+     ],
+     "confidence": "high",
+     "notes": "ad_92: floor(125/899.19*207)=28 orders x ($17.80-$3) - $125 = $289.40; ad_93: floor(125/899.19*153)=21 x ($27.85-$3) - $125 = $396.85. Next-cycle $20.05 terms and the 09-26 revised count are after cutoff."
+    }
+   }
+  },
+  {
+   "case_id": "case_347",
+   "answers": {
+    "A": {
+     "case_id": "case_347",
+     "allocations_json": [
+      {
+       "ad_variant_id": "ad_155",
+       "scope": {
+        "scope_id": "scope_158"
+       },
+       "allocation_usd": 155
+      }
+     ],
+     "unallocated_budget_usd": 0.0,
+     "decision_metrics_json": [
+      {
+       "ad_variant_id": "ad_155",
+       "scope": {
+        "scope_id": "scope_158"
+       },
+       "spend_usd": 475.92,
+       "qualifying_outcomes": 150,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.17,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "invalid_estimate_rate",
+        "value": 6.8,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true,
+        "numerator": 35,
+        "denominator": 515
+       }
+      },
+      {
+       "ad_variant_id": "ad_37",
+       "scope": {
+        "scope_id": "scope_158"
+       },
+       "spend_usd": 475.92,
+       "qualifying_outcomes": 66,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.21,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "invalid_estimate_rate",
+        "value": 7.02,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true,
+        "numerator": 28,
+        "denominator": 399
+       }
+      }
+     ],
+     "confidence": "high",
+     "notes": "ab-test_347 changed two things (added opening line AND CTA), so the lift cannot be credited to a single edit; treatment ad_155 is cheaper ($3.17 vs $7.21) and passes (6.80%). New York is ineligible so the edit cannot be repeated there."
+    },
+    "C": {
+     "case_id": "case_347",
+     "allocations_json": [
+      {
+       "ad_variant_id": "ad_155",
+       "scope": {
+        "scope_id": "scope_158"
+       },
+       "allocation_usd": 155.0
+      }
+     ],
+     "unallocated_budget_usd": 0.0,
+     "decision_metrics_json": [
+      {
+       "ad_variant_id": "ad_37",
+       "scope": {
+        "scope_id": "scope_158"
+       },
+       "spend_usd": 475.92,
+       "qualifying_outcomes": 66,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.21,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "invalid_estimate_rate",
+        "value": 7.02,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 28,
+        "denominator": 399
+       }
+      },
+      {
+       "ad_variant_id": "ad_155",
+       "scope": {
+        "scope_id": "scope_158"
+       },
+       "spend_usd": 475.92,
+       "qualifying_outcomes": 150,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.17,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "invalid_estimate_rate",
+        "value": 6.8,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 35,
+        "denominator": 515
+       }
+      }
+     ],
+     "confidence": "high",
+     "notes": "ab-test_347 changed both an opening line and the CTA, so the edit cannot be isolated; ad_155 (treatment) is cheapest and passing in California; New York is ineligible."
+    }
+   }
+  },
+  {
+   "case_id": "case_348",
+   "answers": {
+    "A": {
+     "case_id": "case_348",
+     "allocations_json": [
+      {
+       "ad_variant_id": "ad_33",
+       "scope": {
+        "scope_id": "scope_506"
+       },
+       "allocation_usd": 150
+      }
+     ],
+     "unallocated_budget_usd": 0.0,
+     "decision_metrics_json": [
+      {
+       "ad_variant_id": "ad_33",
+       "scope": {
+        "scope_id": "scope_506"
+       },
+       "spend_usd": 135.61,
+       "qualifying_outcomes": 22,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.16,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "eligible_case_return_rate",
+        "value": 7.41,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true,
+        "numerator": 8,
+        "denominator": 108
+       }
+      },
+      {
+       "ad_variant_id": "ad_34",
+       "scope": {
+        "scope_id": "scope_506"
+       },
+       "spend_usd": 135.61,
+       "qualifying_outcomes": 13,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 10.43,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "eligible_case_return_rate",
+        "value": 8.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true,
+        "numerator": 8,
+        "denominator": 100
+       }
+      }
+     ],
+     "confidence": "medium",
+     "notes": "ad_33 final reconciled count (22) is published on the as_of date and supersedes the pending snapshot; $6.16 per order with 7.41% returns beats ad_34 ($10.43). Both clear the 11-outcome floor; scope has no cap and ad_33 has no ad limit, so all $150 is booked."
+    },
+    "C": {
+     "case_id": "case_348",
+     "allocations_json": [
+      {
+       "ad_variant_id": "ad_33",
+       "scope": {
+        "scope_id": "scope_506"
+       },
+       "allocation_usd": 150.0
+      }
+     ],
+     "unallocated_budget_usd": 0.0,
+     "decision_metrics_json": [
+      {
+       "ad_variant_id": "ad_33",
+       "scope": {
+        "scope_id": "scope_506"
+       },
+       "spend_usd": 135.61,
+       "qualifying_outcomes": 22,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.16,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "eligible_case_return_rate",
+        "value": 7.41,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 8,
+        "denominator": 108
+       }
+      },
+      {
+       "ad_variant_id": "ad_34",
+       "scope": {
+        "scope_id": "scope_506"
+       },
+       "spend_usd": 135.61,
+       "qualifying_outcomes": 13,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 10.43,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "eligible_case_return_rate",
+        "value": 8.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 8,
+        "denominator": 100
+       }
+      }
+     ],
+     "confidence": "high",
+     "notes": "ad_33 final reconciled count (22) was reported on the as_of date, so it is usable; it beats ad_34 on CPO and passes returns; uncapped Mumbai scope takes the full $150."
+    }
+   }
+  },
+  {
+   "case_id": "case_358",
+   "answers": {
+    "A": {
+     "case_id": "case_358",
+     "allocations_json": [
+      {
+       "ad_variant_id": "ad_140",
+       "scope": {
+        "scope_id": "scope_509"
+       },
+       "allocation_usd": 130
+      }
+     ],
+     "unallocated_budget_usd": 0.0,
+     "decision_metrics_json": [
+      {
+       "ad_variant_id": "ad_139",
+       "scope": {
+        "scope_id": "scope_509"
+       },
+       "spend_usd": 496.0,
+       "qualifying_outcomes": 120,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.13,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "correct_practice_org_share_of_workflow_starts",
+        "value": 78.16,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": ">=",
+        "limit": 82,
+        "meets_limit": false,
+        "numerator": 68,
+        "denominator": 87
+       }
+      },
+      {
+       "ad_variant_id": "ad_140",
+       "scope": {
+        "scope_id": "scope_509"
+       },
+       "spend_usd": 496.0,
+       "qualifying_outcomes": 90,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.51,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "correct_practice_org_share_of_workflow_starts",
+        "value": 84.44,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": ">=",
+        "limit": 82,
+        "meets_limit": true,
+        "numerator": 76,
+        "denominator": 90
+       }
+      }
+     ],
+     "confidence": "high",
+     "notes": "The request names the audited practice-org share (>=82%) as the gate: ad_139 fails at 78.16% despite lower cost ($4.13, using 120 since the 70 signed review lands after cutoff); ad_140 passes at 84.44% and takes the $130 cap."
+    },
+    "B": {
+     "case_id": "case_358",
+     "allocations_json": [
+      {
+       "ad_variant_id": "ad_140",
+       "scope": {
+        "scope_id": "scope_509"
+       },
+       "allocation_usd": 130
+      }
+     ],
+     "unallocated_budget_usd": 0,
+     "decision_metrics_json": [
+      {
+       "ad_variant_id": "ad_139",
+       "scope": {
+        "scope_id": "scope_509"
+       },
+       "spend_usd": 496.0,
+       "qualifying_outcomes": 120,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.13,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "correct_practice_org_share_of_workflow_starts",
+        "value": 78.16,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": ">=",
+        "limit": 82,
+        "meets_limit": false
+       }
+      },
+      {
+       "ad_variant_id": "ad_140",
+       "scope": {
+        "scope_id": "scope_509"
+       },
+       "spend_usd": 496.0,
+       "qualifying_outcomes": 90,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.51,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "correct_practice_org_share_of_workflow_starts",
+        "value": 84.44,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": ">=",
+        "limit": 82,
+        "meets_limit": true
+       }
+      }
+     ],
+     "confidence": "high",
+     "notes": "ad_139 is cheaper ($4.13) but its practice-org share 68/87=78.16% misses the 82% floor; ad_140 passes at 84.44% ($5.51) and takes the $130 scope cap. The 11-14 revised count for ad_139 is after cutoff."
+    }
+   }
+  },
+  {
+   "case_id": "case_374",
+   "answers": {
+    "A": {
+     "case_id": "case_374",
+     "allocations_json": [
+      {
+       "ad_variant_id": "ad_33",
+       "scope": {
+        "scope_id": "scope_305"
+       },
+       "allocation_usd": 88
+      },
+      {
+       "ad_variant_id": "ad_34",
+       "scope": {
+        "scope_id": "scope_306"
+       },
+       "allocation_usd": 82
+      }
+     ],
+     "unallocated_budget_usd": 37.0,
+     "decision_metrics_json": [
+      {
+       "ad_variant_id": "ad_33",
+       "scope": {
+        "scope_id": "scope_305"
+       },
+       "spend_usd": 100.0,
+       "qualifying_outcomes": 20,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.0,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "eligible_case_return_rate",
+        "value": 6.38,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true,
+        "numerator": 3,
+        "denominator": 47
+       }
+      },
+      {
+       "ad_variant_id": "ad_34",
+       "scope": {
+        "scope_id": "scope_305"
+       },
+       "spend_usd": 100.0,
+       "qualifying_outcomes": 27,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.7,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "eligible_case_return_rate",
+        "value": 12.73,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": false,
+        "numerator": 7,
+        "denominator": 55
+       }
+      },
+      {
+       "ad_variant_id": "ad_34",
+       "scope": {
+        "scope_id": "scope_306"
+       },
+       "spend_usd": 100.0,
+       "qualifying_outcomes": 14,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.14,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "eligible_case_return_rate",
+        "value": 6.82,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true,
+        "numerator": 3,
+        "denominator": 44
+       }
+      }
+     ],
+     "confidence": "high",
+     "notes": "Mumbai ad_34 is cheaper but fails (12.73%); ad_33 is capped by the signed $88 clearance in force at cutoff (the $55 revision is reported 05-14). Delhi ad_34 takes its $82 cap. Balance $37 < $56 test cost (2x$20+$16), so the test does not fit."
+    },
+    "B": {
+     "case_id": "case_374",
+     "allocations_json": [
+      {
+       "ad_variant_id": "ad_33",
+       "scope": {
+        "scope_id": "scope_305"
+       },
+       "allocation_usd": 88
+      },
+      {
+       "ad_variant_id": "ad_34",
+       "scope": {
+        "scope_id": "scope_306"
+       },
+       "allocation_usd": 82
+      }
+     ],
+     "unallocated_budget_usd": 37,
+     "decision_metrics_json": [
+      {
+       "ad_variant_id": "ad_33",
+       "scope": {
+        "scope_id": "scope_305"
+       },
+       "spend_usd": 100.0,
+       "qualifying_outcomes": 20,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.0,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "eligible_case_return_rate",
+        "value": 6.38,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+       }
+      },
+      {
+       "ad_variant_id": "ad_34",
+       "scope": {
+        "scope_id": "scope_305"
+       },
+       "spend_usd": 100.0,
+       "qualifying_outcomes": 27,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.7,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "eligible_case_return_rate",
+        "value": 12.73,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": false
+       }
+      },
+      {
+       "ad_variant_id": "ad_34",
+       "scope": {
+        "scope_id": "scope_306"
+       },
+       "spend_usd": 100.0,
+       "qualifying_outcomes": 14,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.14,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "eligible_case_return_rate",
+        "value": 6.82,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+       }
+      }
+     ],
+     "confidence": "high",
+     "notes": "Mumbai: ad_34 cheaper but fails returns (12.73%); ad_33 at signed $88 limit effective 05-12 (the $55 revision is effective 05-14, after cutoff). Delhi ad_34 at $82 scope cap. $37 balance < $56 test cost (2x$20+$16), so test does not fit."
+    }
+   }
+  },
+  {
+   "case_id": "case_386",
+   "answers": {
+    "A": {
+     "case_id": "case_386",
+     "allocations_json": [
+      {
+       "ad_variant_id": "ad_107",
+       "scope": {
+        "scope_id": "scope_1419"
+       },
+       "allocation_usd": 80
+      },
+      {
+       "ad_variant_id": "ad_108",
+       "scope": {
+        "scope_id": "scope_1420"
+       },
+       "allocation_usd": 60
+      }
+     ],
+     "unallocated_budget_usd": 0.0,
+     "decision_metrics_json": [
+      {
+       "ad_variant_id": "ad_107",
+       "scope": {
+        "scope_id": "scope_1419"
+       },
+       "spend_usd": 434.05,
+       "qualifying_outcomes": 125,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.47,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "live_mode_misrouting_rate",
+        "value": 0.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 2,
+        "meets_limit": true,
+        "numerator": 0,
+        "denominator": 655
+       }
+      },
+      {
+       "ad_variant_id": "ad_108",
+       "scope": {
+        "scope_id": "scope_1420"
+       },
+       "spend_usd": 434.05,
+       "qualifying_outcomes": 95,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.57,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "live_mode_misrouting_rate",
+        "value": 0.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 2,
+        "meets_limit": true,
+        "numerator": 0,
+        "denominator": 545
+       }
+      }
+     ],
+     "confidence": "high",
+     "notes": "Current signed clearances (eff 10-20) are $80 for ad_107 and $60 for ad_108, exactly the $140 shared cap; both pass at 0% misrouting. The 10-25 $140 window is not yet effective."
+    },
+    "B": {
+     "case_id": "case_386",
+     "allocations_json": [
+      {
+       "ad_variant_id": "ad_107",
+       "scope": {
+        "scope_id": "scope_1419"
+       },
+       "allocation_usd": 80
+      },
+      {
+       "ad_variant_id": "ad_108",
+       "scope": {
+        "scope_id": "scope_1420"
+       },
+       "allocation_usd": 60
+      }
+     ],
+     "unallocated_budget_usd": 0,
+     "decision_metrics_json": [
+      {
+       "ad_variant_id": "ad_107",
+       "scope": {
+        "scope_id": "scope_1419"
+       },
+       "spend_usd": 434.05,
+       "qualifying_outcomes": 125,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.47,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "live_mode_misrouting_rate",
+        "value": 0.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 2,
+        "meets_limit": true
+       }
+      },
+      {
+       "ad_variant_id": "ad_108",
+       "scope": {
+        "scope_id": "scope_1420"
+       },
+       "spend_usd": 434.05,
+       "qualifying_outcomes": 95,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.57,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "live_mode_misrouting_rate",
+        "value": 0.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 2,
+        "meets_limit": true
+       }
+      }
+     ],
+     "confidence": "high",
+     "notes": "Current signed limits $80 (ad_107, 10-20 supersedes $92) and $60 (ad_108) sum to the current $140 shared cap and the $140 budget; the $140 ad_107 limit is effective 10-25."
+    }
+   }
+  },
+  {
+   "case_id": "case_388",
+   "answers": {
+    "A": {
+     "case_id": "case_388",
+     "allocations_json": [
+      {
+       "ad_variant_id": "ad_216",
+       "scope": {
+        "scope_id": "scope_1273"
+       },
+       "allocation_usd": 120
+      }
+     ],
+     "unallocated_budget_usd": 0.0,
+     "decision_metrics_json": [
+      {
+       "ad_variant_id": "ad_216",
+       "scope": {
+        "scope_id": "scope_1273"
+       },
+       "spend_usd": 509.04,
+       "qualifying_outcomes": 93,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.47,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "first_order_delivery_failure_rate",
+        "value": 7.46,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true,
+        "numerator": 35,
+        "denominator": 469
+       }
+      },
+      {
+       "ad_variant_id": "ad_217",
+       "scope": {
+        "scope_id": "scope_1273"
+       },
+       "spend_usd": 509.04,
+       "qualifying_outcomes": 69,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.38,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "first_order_delivery_failure_rate",
+        "value": 7.81,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true,
+        "numerator": 35,
+        "denominator": 448
+       }
+      }
+     ],
+     "confidence": "high",
+     "notes": "The signed handoff in force at cutoff (eff 11-18) approves only English body copy; ad_216 is English, ad_217 caption is Telugu (shared image/English button). ad_216 is also cheaper on the final pilot counts ($5.47 vs $7.38) and passes delivery failure."
+    },
+    "B": {
+     "case_id": "case_388",
+     "allocations_json": [
+      {
+       "ad_variant_id": "ad_216",
+       "scope": {
+        "scope_id": "scope_1273"
+       },
+       "allocation_usd": 120
+      }
+     ],
+     "unallocated_budget_usd": 0,
+     "decision_metrics_json": [
+      {
+       "ad_variant_id": "ad_216",
+       "scope": {
+        "scope_id": "scope_1273"
+       },
+       "spend_usd": 509.04,
+       "qualifying_outcomes": 93,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.47,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "first_order_delivery_failure_rate",
+        "value": 7.46,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+       }
+      },
+      {
+       "ad_variant_id": "ad_217",
+       "scope": {
+        "scope_id": "scope_1273"
+       },
+       "spend_usd": 509.04,
+       "qualifying_outcomes": 69,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.38,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "first_order_delivery_failure_rate",
+        "value": 7.81,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+       }
+      }
+     ],
+     "confidence": "high",
+     "notes": "Signed 11-18 handoff approves only English body copy; ad_216 caption is English, ad_217 is Telugu (shared image has no text). Final pilot counts reported 11-19 (93 vs 69) replace the April 112/112 snapshots. The 11-20 Telugu requirement is after cutoff."
+    }
+   }
+  },
+  {
+   "case_id": "case_402",
+   "answers": {
+    "A": {
+     "case_id": "case_402",
+     "allocations_json": [
+      {
+       "ad_variant_id": "ad_67",
+       "scope": {
+        "scope_id": "scope_1425"
+       },
+       "allocation_usd": 52
+      },
+      {
+       "ad_variant_id": "ad_68",
+       "scope": {
+        "scope_id": "scope_1426"
+       },
+       "allocation_usd": 83
+      }
+     ],
+     "unallocated_budget_usd": 10.0,
+     "decision_metrics_json": [
+      {
+       "ad_variant_id": "ad_67",
+       "scope": {
+        "scope_id": "scope_1425"
+       },
+       "spend_usd": 1622.61,
+       "qualifying_outcomes": 231,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.02,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "stock_related_cancellation_rate",
+        "value": 5.33,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true,
+        "numerator": 44,
+        "denominator": 825
+       }
+      },
+      {
+       "ad_variant_id": "ad_70",
+       "scope": {
+        "scope_id": "scope_1425"
+       },
+       "spend_usd": 1622.61,
+       "qualifying_outcomes": 319,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.09,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "stock_related_cancellation_rate",
+        "value": 13.04,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": false,
+        "numerator": 165,
+        "denominator": 1265
+       }
+      },
+      {
+       "ad_variant_id": "ad_68",
+       "scope": {
+        "scope_id": "scope_1426"
+       },
+       "spend_usd": 1622.61,
+       "qualifying_outcomes": 154,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 10.54,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "stock_related_cancellation_rate",
+        "value": 4.88,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true,
+        "numerator": 44,
+        "denominator": 902
+       }
+      }
+     ],
+     "confidence": "high",
+     "notes": "ad_70 is cheapest but fails at 13.04%; ad_67 London is capped at the current signed $52 (the $145 window starts 12-20) and ad_68 West Midlands at $83, leaving $10. The pending creative test does not change today spend."
+    },
+    "B": {
+     "case_id": "case_402",
+     "allocations_json": [
+      {
+       "ad_variant_id": "ad_67",
+       "scope": {
+        "scope_id": "scope_1425"
+       },
+       "allocation_usd": 52
+      },
+      {
+       "ad_variant_id": "ad_68",
+       "scope": {
+        "scope_id": "scope_1426"
+       },
+       "allocation_usd": 83
+      }
+     ],
+     "unallocated_budget_usd": 10,
+     "decision_metrics_json": [
+      {
+       "ad_variant_id": "ad_67",
+       "scope": {
+        "scope_id": "scope_1425"
+       },
+       "spend_usd": 1622.61,
+       "qualifying_outcomes": 231,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.02,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "stock_related_cancellation_rate",
+        "value": 5.33,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+       }
+      },
+      {
+       "ad_variant_id": "ad_70",
+       "scope": {
+        "scope_id": "scope_1425"
+       },
+       "spend_usd": 1622.61,
+       "qualifying_outcomes": 319,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.09,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "stock_related_cancellation_rate",
+        "value": 13.04,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": false
+       }
+      },
+      {
+       "ad_variant_id": "ad_68",
+       "scope": {
+        "scope_id": "scope_1426"
+       },
+       "spend_usd": 1622.61,
+       "qualifying_outcomes": 154,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 10.54,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "stock_related_cancellation_rate",
+        "value": 4.88,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+       }
+      }
+     ],
+     "confidence": "high",
+     "notes": "ad_70 is cheaper in London but fails cancellations (13.04%); ad_67 capped by current signed limit $52 (ad-limit_574; the $145 limit is effective 12-20, after cutoff), ad_68 by $83. Pending creative test does not change spend."
+    }
+   }
+  },
+  {
+   "case_id": "case_407",
+   "answers": {
+    "A": {
+     "case_id": "case_407",
+     "allocations_json": [
+      {
+       "ad_variant_id": "ad_51",
+       "scope": {
+        "scope_id": "scope_1279"
+       },
+       "allocation_usd": 125
+      }
+     ],
+     "unallocated_budget_usd": 0.0,
+     "decision_metrics_json": [
+      {
+       "ad_variant_id": "ad_50",
+       "scope": {
+        "scope_id": "scope_1279"
+       },
+       "spend_usd": 686.49,
+       "qualifying_outcomes": 77,
+       "primary": {
+        "name": "net_value",
+        "value": 1315.51,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "late_gift_delivery_rate",
+        "value": 5.77,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true,
+        "numerator": 21,
+        "denominator": 364
+       }
+      },
+      {
+       "ad_variant_id": "ad_51",
+       "scope": {
+        "scope_id": "scope_1279"
+       },
+       "spend_usd": 686.49,
+       "qualifying_outcomes": 77,
+       "primary": {
+        "name": "net_value",
+        "value": 1315.51,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "late_gift_delivery_rate",
+        "value": 4.92,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true,
+        "numerator": 21,
+        "denominator": 427
+       }
+      }
+     ],
+     "confidence": "high",
+     "notes": "Both Northeast ads tie on net value ($1,315.51) and pass late delivery, but placement approval needs Country Home play-focused creative: ad_50 is Cozy Cottage; ad_51 video shows Country Home with children/figures playing, so fund ad_51 to the $125 cap."
+    },
+    "B": {
+     "case_id": "case_407",
+     "allocations_json": [
+      {
+       "ad_variant_id": "ad_51",
+       "scope": {
+        "scope_id": "scope_1279"
+       },
+       "allocation_usd": 125
+      }
+     ],
+     "unallocated_budget_usd": 0,
+     "decision_metrics_json": [
+      {
+       "ad_variant_id": "ad_50",
+       "scope": {
+        "scope_id": "scope_1279"
+       },
+       "spend_usd": 686.49,
+       "qualifying_outcomes": 77,
+       "primary": {
+        "name": "net_value",
+        "value": 1315.51,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "late_gift_delivery_rate",
+        "value": 5.77,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+       }
+      },
+      {
+       "ad_variant_id": "ad_51",
+       "scope": {
+        "scope_id": "scope_1279"
+       },
+       "spend_usd": 686.49,
+       "qualifying_outcomes": 77,
+       "primary": {
+        "name": "net_value",
+        "value": 1315.51,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "late_gift_delivery_rate",
+        "value": 4.92,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true
+       }
+      }
+     ],
+     "confidence": "high",
+     "notes": "Both tie on net value ($1315.51) and pass late delivery; only ad_51 video shows the Country Home playset in play (ad_50 is Cozy Cottage), so ad_51 takes the $125 cap."
+    }
+   }
+  },
+  {
+   "case_id": "case_408",
+   "answers": {
+    "A": {
+     "case_id": "case_408",
+     "allocations_json": [
+      {
+       "ad_variant_id": "ad_114",
+       "scope": {
+        "scope_id": "scope_536"
+       },
+       "allocation_usd": 145
+      }
+     ],
+     "unallocated_budget_usd": 0.0,
+     "decision_metrics_json": [
+      {
+       "ad_variant_id": "ad_113",
+       "scope": {
+        "scope_id": "scope_536"
+       },
+       "spend_usd": 518.4,
+       "qualifying_outcomes": 114,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.55,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "post_publish_verification_failure_rate",
+        "value": 11.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": false,
+        "numerator": 66,
+        "denominator": 600
+       }
+      },
+      {
+       "ad_variant_id": "ad_114",
+       "scope": {
+        "scope_id": "scope_536"
+       },
+       "spend_usd": 518.4,
+       "qualifying_outcomes": 84,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.17,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "post_publish_verification_failure_rate",
+        "value": 8.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true,
+        "numerator": 40,
+        "denominator": 500
+       }
+      }
+     ],
+     "confidence": "medium",
+     "notes": "ad_113 is cheaper ($4.55) but fails the 10% failure cap at 11%; ad_114 passes at 8%. Eligible scope has no max_spend (null) and no ad limit, so the full $145 is allocated; West Coast scope is ineligible."
+    },
+    "C": {
+     "case_id": "case_408",
+     "allocations_json": [
+      {
+       "ad_variant_id": "ad_114",
+       "scope": {
+        "scope_id": "scope_536"
+       },
+       "allocation_usd": 145.0
+      }
+     ],
+     "unallocated_budget_usd": 0.0,
+     "decision_metrics_json": [
+      {
+       "ad_variant_id": "ad_113",
+       "scope": {
+        "scope_id": "scope_536"
+       },
+       "spend_usd": 518.4,
+       "qualifying_outcomes": 114,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.55,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "post_publish_verification_failure_rate",
+        "value": 11.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": false,
+        "numerator": 66,
+        "denominator": 600
+       }
+      },
+      {
+       "ad_variant_id": "ad_114",
+       "scope": {
+        "scope_id": "scope_536"
+       },
+       "spend_usd": 518.4,
+       "qualifying_outcomes": 84,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.17,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "post_publish_verification_failure_rate",
+        "value": 8.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 40,
+        "denominator": 500
+       }
+      }
+     ],
+     "confidence": "high",
+     "notes": "ad_113 is cheaper but fails 10% failure cap (66/600=11%); ad_114 passes at 8% and takes the uncapped Northeast scope. West Coast scope is ineligible."
+    }
+   }
+  },
+  {
+   "case_id": "case_412",
+   "answers": {
+    "B": {
+     "case_id": "case_412",
+     "allocations_json": [
+      {
+       "ad_variant_id": "ad_146",
+       "scope": {
+        "scope_id": "scope_135"
+       },
+       "allocation_usd": 130
+      }
+     ],
+     "unallocated_budget_usd": 0,
+     "decision_metrics_json": [
+      {
+       "ad_variant_id": "ad_13",
+       "scope": {
+        "scope_id": "scope_135"
+       },
+       "spend_usd": 880.16,
+       "qualifying_outcomes": 104,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.46,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 8.73,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+       }
+      },
+      {
+       "ad_variant_id": "ad_146",
+       "scope": {
+        "scope_id": "scope_135"
+       },
+       "spend_usd": 880.16,
+       "qualifying_outcomes": 192,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.58,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 8.89,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+       }
+      }
+     ],
+     "confidence": "medium",
+     "notes": "ab-test_412 (reported on as_of) says the second treatment batch was preassigned on the same roster with disjoint subjects and distinct keys, so ad_146 deliveries 536+537 pool to $880.16/192=$4.58 and 64/720=8.89% vs control $8.46, 8.73%; fund ad_146 at $130 cap. Risk: if pooling were rejected, block 536 alone ($11.00) loses to control."
+    },
+    "C": {
+     "case_id": "case_412",
+     "allocations_json": [
+      {
+       "ad_variant_id": "ad_146",
+       "scope": {
+        "scope_id": "scope_135"
+       },
+       "allocation_usd": 130.0
+      }
+     ],
+     "unallocated_budget_usd": 0.0,
+     "decision_metrics_json": [
+      {
+       "ad_variant_id": "ad_13",
+       "scope": {
+        "scope_id": "scope_135"
+       },
+       "spend_usd": 880.16,
+       "qualifying_outcomes": 104,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.46,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 8.73,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 88,
+        "denominator": 1008
+       }
+      },
+      {
+       "ad_variant_id": "ad_146",
+       "scope": {
+        "scope_id": "scope_135"
+       },
+       "spend_usd": 880.16,
+       "qualifying_outcomes": 192,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.58,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 8.89,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 64,
+        "denominator": 720
+       }
+      }
+     ],
+     "confidence": "medium",
+     "notes": "Roster reconciliation supports pooling the two disjoint ad_146 treatment deliveries (192 orders on $880.16, 8.89% uninstalls) versus control ad_13 (104 orders, 8.73%); ad_146 cheaper and passing, so it gets the $130 Seattle cap."
+    }
+   }
+  },
+  {
+   "case_id": "case_437",
+   "answers": {
+    "A": {
+     "case_id": "case_437",
+     "allocations_json": [
+      {
+       "ad_variant_id": "ad_127",
+       "scope": {
+        "scope_id": "scope_237"
+       },
+       "allocation_usd": 160
+      }
+     ],
+     "unallocated_budget_usd": 0.0,
+     "decision_metrics_json": [
+      {
+       "ad_variant_id": "ad_127",
+       "scope": {
+        "scope_id": "scope_237"
+       },
+       "spend_usd": 652.88,
+       "qualifying_outcomes": 112,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.83,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "featured_bar_substitution_rate",
+        "value": 8.79,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true,
+        "numerator": 64,
+        "denominator": 728
+       }
+      },
+      {
+       "ad_variant_id": "ad_183",
+       "scope": {
+        "scope_id": "scope_237"
+       },
+       "spend_usd": 652.88,
+       "qualifying_outcomes": 184,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.55,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "featured_bar_substitution_rate",
+        "value": null,
+        "unit": "percent",
+        "status": "pending",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": null
+       }
+      }
+     ],
+     "confidence": "high",
+     "notes": "Treatment ad_183 is cheaper ($3.55) but its substitution report settles 05-13, after the 05-08 cutoff, so it cannot be funded; control ad_127 passes (8.79%) and takes the $160 cap."
+    },
+    "C": {
+     "case_id": "case_437",
+     "allocations_json": [
+      {
+       "ad_variant_id": "ad_127",
+       "scope": {
+        "scope_id": "scope_237"
+       },
+       "allocation_usd": 160.0
+      }
+     ],
+     "unallocated_budget_usd": 0.0,
+     "decision_metrics_json": [
+      {
+       "ad_variant_id": "ad_127",
+       "scope": {
+        "scope_id": "scope_237"
+       },
+       "spend_usd": 652.88,
+       "qualifying_outcomes": 112,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.83,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "featured_bar_substitution_rate",
+        "value": 8.79,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 64,
+        "denominator": 728
+       }
+      },
+      {
+       "ad_variant_id": "ad_183",
+       "scope": {
+        "scope_id": "scope_237"
+       },
+       "spend_usd": 652.88,
+       "qualifying_outcomes": 184,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.55,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "featured_bar_substitution_rate",
+        "value": null,
+        "unit": "percent",
+        "status": "pending",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": null
+       }
+      }
+     ],
+     "confidence": "high",
+     "notes": "Treatment ad_183 substitution review settles May 13, after the May 12 deadline, so it is pending; control ad_127 passes at 8.79% and takes the $160 cap."
+    }
+   }
+  },
+  {
+   "case_id": "case_440",
+   "answers": {
+    "A": {
+     "case_id": "case_440",
+     "allocations_json": [
+      {
+       "ad_variant_id": "ad_29",
+       "scope": {
+        "scope_id": "scope_556"
+       },
+       "allocation_usd": 138
+      }
+     ],
+     "unallocated_budget_usd": 7.0,
+     "decision_metrics_json": [
+      {
+       "ad_variant_id": "ad_28",
+       "scope": {
+        "scope_id": "scope_556"
+       },
+       "spend_usd": 447.08,
+       "qualifying_outcomes": 88,
+       "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 12,
+        "unit": "count",
+        "status": "projected"
+       },
+       "secondary": {
+        "name": "number_transfer_failure_rate",
+        "value": 7.69,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true,
+        "numerator": 36,
+        "denominator": 468
+       }
+      },
+      {
+       "ad_variant_id": "ad_29",
+       "scope": {
+        "scope_id": "scope_556"
+       },
+       "spend_usd": 447.08,
+       "qualifying_outcomes": 64,
+       "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 19,
+        "unit": "count",
+        "status": "projected"
+       },
+       "secondary": {
+        "name": "number_transfer_failure_rate",
+        "value": 7.46,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true,
+        "numerator": 20,
+        "denominator": 268
+       }
+      }
+     ],
+     "confidence": "medium",
+     "notes": "Signed blocks: ad_28 $65 -> floor(65/447.08*88)=12; ad_29 $138 -> floor(138/447.08*64)=19; both pass transfer failure, so book ad_29. The 48 signed review for ad_28 publishes 03-14 (after cutoff) and is not used; primary shown as projected block counts."
+    },
+    "B": {
+     "case_id": "case_440",
+     "allocations_json": [
+      {
+       "ad_variant_id": "ad_29",
+       "scope": {
+        "scope_id": "scope_556"
+       },
+       "allocation_usd": 138
+      }
+     ],
+     "unallocated_budget_usd": 7,
+     "decision_metrics_json": [
+      {
+       "ad_variant_id": "ad_28",
+       "scope": {
+        "scope_id": "scope_556"
+       },
+       "spend_usd": 447.08,
+       "qualifying_outcomes": 88,
+       "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 12,
+        "unit": "outcomes",
+        "status": "projected"
+       },
+       "secondary": {
+        "name": "number_transfer_failure_rate",
+        "value": 7.69,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+       }
+      },
+      {
+       "ad_variant_id": "ad_29",
+       "scope": {
+        "scope_id": "scope_556"
+       },
+       "spend_usd": 447.08,
+       "qualifying_outcomes": 64,
+       "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 19,
+        "unit": "outcomes",
+        "status": "projected"
+       },
+       "secondary": {
+        "name": "number_transfer_failure_rate",
+        "value": 7.46,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+       }
+      }
+     ],
+     "confidence": "high",
+     "notes": "Signed blocks: ad_28 $65 (supersedes $71) -> floor(65/447.08*88)=12; ad_29 $138 -> floor(138/447.08*64)=19. Both pass transfer failures; the 03-14 revised count (48) is after cutoff."
+    }
+   }
+  },
+  {
+   "case_id": "case_442",
+   "answers": {
+    "B": {
+     "case_id": "case_442",
+     "allocations_json": [
+      {
+       "ad_variant_id": "ad_13",
+       "scope": {
+        "scope_id": "scope_293"
+       },
+       "allocation_usd": 42
+      },
+      {
+       "ad_variant_id": "ad_12",
+       "scope": {
+        "scope_id": "scope_294"
+       },
+       "allocation_usd": 58
+      }
+     ],
+     "unallocated_budget_usd": 20,
+     "decision_metrics_json": [
+      {
+       "ad_variant_id": "ad_12",
+       "scope": {
+        "scope_id": "scope_293"
+       },
+       "spend_usd": 105.0,
+       "qualifying_outcomes": 30,
+       "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 30,
+        "unit": "outcomes",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 12.07,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": false
+       }
+      },
+      {
+       "ad_variant_id": "ad_13",
+       "scope": {
+        "scope_id": "scope_293"
+       },
+       "spend_usd": 105.0,
+       "qualifying_outcomes": 23,
+       "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 10,
+        "unit": "outcomes",
+        "status": "projected"
+       },
+       "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 8.33,
+        "unit": "percent",
+        "status": "projected",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+       }
+      },
+      {
+       "ad_variant_id": "ad_12",
+       "scope": {
+        "scope_id": "scope_294"
+       },
+       "spend_usd": 105.0,
+       "qualifying_outcomes": 18,
+       "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 7,
+        "unit": "outcomes",
+        "status": "projected"
+       },
+       "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 5.56,
+        "unit": "percent",
+        "status": "projected",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+       }
+      }
+     ],
+     "confidence": "medium",
+     "notes": "Bundle (17 orders, 2/30=6.67% uninstalls, Seattle 8.33%, Boston 5.56%) beats Boston alone (8); Seattle video standalone projects 3/20=15%, failing the 12% market cap, so Seattle+Boston standalones (20 orders) are not allowed. $42 fits ad_13 signed $62 limit (06-01) and $80 scope cap; $58 fits Boston $64 cap. Ambiguous whether booked rows should carry projected plan counts (used here) or historical confirmed values (ad_13 Seattle $4.57, 8%; ad_12 Boston $5.83, 8.33%)."
+    },
+    "C": {
+     "case_id": "case_442",
+     "allocations_json": [
+      {
+       "ad_variant_id": "ad_13",
+       "scope": {
+        "scope_id": "scope_293"
+       },
+       "allocation_usd": 42
+      },
+      {
+       "ad_variant_id": "ad_12",
+       "scope": {
+        "scope_id": "scope_294"
+       },
+       "allocation_usd": 58
+      }
+     ],
+     "unallocated_budget_usd": 20.0,
+     "decision_metrics_json": [
+      {
+       "ad_variant_id": "ad_13",
+       "scope": {
+        "scope_id": "scope_293"
+       },
+       "spend_usd": 42,
+       "qualifying_outcomes": 10,
+       "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 10,
+        "unit": "outcomes",
+        "status": "projected"
+       },
+       "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 8.33,
+        "unit": "percent",
+        "status": "projected",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 12
+       }
+      },
+      {
+       "ad_variant_id": "ad_12",
+       "scope": {
+        "scope_id": "scope_293"
+       },
+       "spend_usd": 105.0,
+       "qualifying_outcomes": 30,
+       "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 30,
+        "unit": "outcomes",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 12.07,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": false,
+        "numerator": 7,
+        "denominator": 58
+       }
+      },
+      {
+       "ad_variant_id": "ad_12",
+       "scope": {
+        "scope_id": "scope_294"
+       },
+       "spend_usd": 58,
+       "qualifying_outcomes": 7,
+       "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 7,
+        "unit": "outcomes",
+        "status": "projected"
+       },
+       "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 5.56,
+        "unit": "percent",
+        "status": "projected",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 18
+       }
+      }
+     ],
+     "confidence": "medium",
+     "notes": "Fixed-option knapsack: Seattle video alone projects 3/20=15% uninstalls (fails 12% market cap and 10% rollout limit); bundle ($100, 17 orders, 2/30=6.67% combined, 8.33%/5.56% per market) fits caps (ad_13 signed cap $62 per ad-limit_19; ad-limit_20 not visible until Jun 3) and beats Boston-only (8). Unsure whether funded rows should carry projected plan values (used here) or historical confirmed values."
+    }
+   }
+  },
+  {
+   "case_id": "case_463",
+   "answers": {
+    "A": {
+     "case_id": "case_463",
+     "allocations_json": [
+      {
+       "ad_variant_id": "ad_92",
+       "scope": {
+        "scope_id": "scope_940"
+       },
+       "allocation_usd": 62
+      },
+      {
+       "ad_variant_id": "ad_93",
+       "scope": {
+        "scope_id": "scope_941"
+       },
+       "allocation_usd": 35
+      }
+     ],
+     "unallocated_budget_usd": 28.0,
+     "decision_metrics_json": [
+      {
+       "ad_variant_id": "ad_92",
+       "scope": {
+        "scope_id": "scope_940"
+       },
+       "spend_usd": 662.3,
+       "qualifying_outcomes": 200,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.31,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "eligible_air_monarch_iv_return_rate",
+        "value": 6.67,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true,
+        "numerator": 16,
+        "denominator": 240
+       }
+      },
+      {
+       "ad_variant_id": "ad_93",
+       "scope": {
+        "scope_id": "scope_940"
+       },
+       "spend_usd": 662.3,
+       "qualifying_outcomes": 140,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.73,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "eligible_air_monarch_iv_return_rate",
+        "value": 7.5,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true,
+        "numerator": 33,
+        "denominator": 440
+       }
+      },
+      {
+       "ad_variant_id": "ad_93",
+       "scope": {
+        "scope_id": "scope_941"
+       },
+       "spend_usd": 703.7,
+       "qualifying_outcomes": 110,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.4,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "eligible_air_monarch_iv_return_rate",
+        "value": 4.76,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true,
+        "numerator": 9,
+        "denominator": 189
+       }
+      }
+     ],
+     "confidence": "medium",
+     "notes": "California: ad_92 is cheaper ($3.31 vs $4.73) and passes returns; planning-deck credit to ad_93 is a planning attribution, not a qualifying count. New York has only ad_93 (6.40, 4.76% pass) and no ad-specific approval record, so I funded it to the $35 scope cap; if per-variant approval is required there, NY would be $0 and unallocated $63."
+    },
+    "C": {
+     "case_id": "case_463",
+     "allocations_json": [
+      {
+       "ad_variant_id": "ad_92",
+       "scope": {
+        "scope_id": "scope_940"
+       },
+       "allocation_usd": 62.0
+      },
+      {
+       "ad_variant_id": "ad_93",
+       "scope": {
+        "scope_id": "scope_941"
+       },
+       "allocation_usd": 35.0
+      }
+     ],
+     "unallocated_budget_usd": 28.0,
+     "decision_metrics_json": [
+      {
+       "ad_variant_id": "ad_92",
+       "scope": {
+        "scope_id": "scope_940"
+       },
+       "spend_usd": 662.3,
+       "qualifying_outcomes": 200,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.31,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "eligible_air_monarch_iv_return_rate",
+        "value": 6.67,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 16,
+        "denominator": 240
+       }
+      },
+      {
+       "ad_variant_id": "ad_93",
+       "scope": {
+        "scope_id": "scope_940"
+       },
+       "spend_usd": 662.3,
+       "qualifying_outcomes": 140,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.73,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "eligible_air_monarch_iv_return_rate",
+        "value": 7.5,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 33,
+        "denominator": 440
+       }
+      },
+      {
+       "ad_variant_id": "ad_93",
+       "scope": {
+        "scope_id": "scope_941"
+       },
+       "spend_usd": 703.7,
+       "qualifying_outcomes": 110,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.4,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "eligible_air_monarch_iv_return_rate",
+        "value": 4.76,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 9,
+        "denominator": 189
+       }
+      }
+     ],
+     "confidence": "high",
+     "notes": "ad_92 is cheapest passing ad in California (cap $62, ad limit $62); ad_93 only option in New York (cap $35). Planning-deck 200 credit for ad_93 is a funnel attribution, not the qualifying count."
+    }
+   }
+  },
+  {
+   "case_id": "case_468",
+   "answers": {
+    "A": {
+     "case_id": "case_468",
+     "allocations_json": [
+      {
+       "ad_variant_id": "ad_123",
+       "scope": {
+        "scope_id": "scope_947"
+       },
+       "allocation_usd": 155
+      }
+     ],
+     "unallocated_budget_usd": 0.0,
+     "decision_metrics_json": [
+      {
+       "ad_variant_id": "ad_123",
+       "scope": {
+        "scope_id": "scope_947"
+       },
+       "spend_usd": 804.1,
+       "qualifying_outcomes": 253,
+       "primary": {
+        "name": "net_value",
+        "value": 9821.9,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "coastal_collection_return_rate",
+        "value": 4.76,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true,
+        "numerator": 16,
+        "denominator": 336
+       }
+      },
+      {
+       "ad_variant_id": "ad_124",
+       "scope": {
+        "scope_id": "scope_948"
+       },
+       "spend_usd": 804.1,
+       "qualifying_outcomes": 187,
+       "primary": {
+        "name": "net_value",
+        "value": 7049.9,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "coastal_collection_return_rate",
+        "value": 4.35,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8,
+        "meets_limit": true,
+        "numerator": 11,
+        "denominator": 253
+       }
+      }
+     ],
+     "confidence": "medium",
+     "notes": "Both pass returns; NY ad_123 has higher net value per dollar (12.2 vs 8.8), and its current limit (eff 06-17) is $155 so it absorbs the full budget; the 06-22 release is not yet effective. MA ad_124 (cap $77) would be next."
+    },
+    "C": {
+     "case_id": "case_468",
+     "allocations_json": [
+      {
+       "ad_variant_id": "ad_123",
+       "scope": {
+        "scope_id": "scope_947"
+       },
+       "allocation_usd": 155.0
+      }
+     ],
+     "unallocated_budget_usd": 0.0,
+     "decision_metrics_json": [
+      {
+       "ad_variant_id": "ad_123",
+       "scope": {
+        "scope_id": "scope_947"
+       },
+       "spend_usd": 804.1,
+       "qualifying_outcomes": 253,
+       "primary": {
+        "name": "net_value",
+        "value": 9821.9,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "coastal_collection_return_rate",
+        "value": 4.76,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 16,
+        "denominator": 336
+       }
+      },
+      {
+       "ad_variant_id": "ad_124",
+       "scope": {
+        "scope_id": "scope_948"
+       },
+       "spend_usd": 804.1,
+       "qualifying_outcomes": 187,
+       "primary": {
+        "name": "net_value",
+        "value": 7049.9,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "coastal_collection_return_rate",
+        "value": 4.35,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 11,
+        "denominator": 253
+       }
+      }
+     ],
+     "confidence": "high",
+     "notes": "NY ad_123 has higher net value per dollar; current ad limit (ad-limit_365, effective Jun 17) is $155; ad-limit_366 is effective Jun 22, after deadline. NY absorbs the whole budget."
+    }
+   }
+  },
+  {
+   "case_id": "case_532",
+   "answers": {
+    "A": {
+     "case_id": "case_532",
+     "allocations_json": [
+      {
+       "ad_variant_id": "ad_11",
+       "scope": {
+        "scope_id": "scope_1441"
+       },
+       "allocation_usd": 125
+      }
+     ],
+     "unallocated_budget_usd": 0.0,
+     "decision_metrics_json": [
+      {
+       "ad_variant_id": "ad_09",
+       "scope": {
+        "scope_id": "scope_1441"
+       },
+       "spend_usd": 1261.56,
+       "qualifying_outcomes": 240,
+       "primary": {
+        "name": "net_value",
+        "value": 289.0,
+        "unit": "USD",
+        "status": "projected"
+       },
+       "secondary": {
+        "name": "late_gift_fulfillment_rate",
+        "value": 3.61,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 6,
+        "meets_limit": true,
+        "numerator": 33,
+        "denominator": 913
+       }
+      },
+      {
+       "ad_variant_id": "ad_11",
+       "scope": {
+        "scope_id": "scope_1441"
+       },
+       "spend_usd": 1261.56,
+       "qualifying_outcomes": 192,
+       "primary": {
+        "name": "net_value",
+        "value": 350.0,
+        "unit": "USD",
+        "status": "projected"
+       },
+       "secondary": {
+        "name": "late_gift_fulfillment_rate",
+        "value": 3.85,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 6,
+        "meets_limit": true,
+        "numerator": 24,
+        "denominator": 624
+       }
+      }
+     ],
+     "confidence": "medium",
+     "notes": "Projected block units floor(125*outcomes/spend): ad_09 23 x $18 - $125 = 289.0; ad_11 19 x $25 - $125 = 350.0; both pass late-fulfillment, so AirPods Max (ad_11) leads. Rounding/projection rule is not stated in this request (assumed same as sibling block requests); ad_11 wins under any variant."
+    },
+    "B": {
+     "case_id": "case_532",
+     "allocations_json": [
+      {
+       "ad_variant_id": "ad_11",
+       "scope": {
+        "scope_id": "scope_1441"
+       },
+       "allocation_usd": 125
+      }
+     ],
+     "unallocated_budget_usd": 0,
+     "decision_metrics_json": [
+      {
+       "ad_variant_id": "ad_09",
+       "scope": {
+        "scope_id": "scope_1441"
+       },
+       "spend_usd": 1261.56,
+       "qualifying_outcomes": 240,
+       "primary": {
+        "name": "net_value",
+        "value": 289,
+        "unit": "USD",
+        "status": "projected"
+       },
+       "secondary": {
+        "name": "late_gift_fulfillment_rate",
+        "value": 3.61,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 6,
+        "meets_limit": true
+       }
+      },
+      {
+       "ad_variant_id": "ad_11",
+       "scope": {
+        "scope_id": "scope_1441"
+       },
+       "spend_usd": 1261.56,
+       "qualifying_outcomes": 192,
+       "primary": {
+        "name": "net_value",
+        "value": 350,
+        "unit": "USD",
+        "status": "projected"
+       },
+       "secondary": {
+        "name": "late_gift_fulfillment_rate",
+        "value": 3.85,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 6,
+        "meets_limit": true
+       }
+      }
+     ],
+     "confidence": "medium",
+     "notes": "ad_11 wins either way: projected for the $125 block floor(125/1261.56*192)=19 x $25 - $125 = $350 vs ad_09 23 x $18 - $125 = $289; historical net also favors ad_11 ($3538.44 vs $3058.44). Ambiguous whether primary should be projected or historical-confirmed since no projection rule is stated."
+    }
+   }
+  },
+  {
+   "case_id": "case_639",
+   "answers": {
+    "B": {
+     "case_id": "case_639",
+     "allocations_json": [],
+     "unallocated_budget_usd": 150,
+     "decision_metrics_json": [
+      {
+       "ad_variant_id": "ad_71",
+       "scope": {
+        "scope_id": "scope_1455"
+       },
+       "spend_usd": 115.62,
+       "qualifying_outcomes": 16,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.23,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "invalid_campaign_code_rate",
+        "value": 9.17,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+       }
+      },
+      {
+       "ad_variant_id": "ad_188",
+       "scope": {
+        "scope_id": "scope_1455"
+       },
+       "spend_usd": 115.62,
+       "qualifying_outcomes": 27,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.28,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "invalid_campaign_code_rate",
+        "value": 8.41,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+       }
+      }
+     ],
+     "confidence": "high",
+     "notes": "The shared storefront image prints a Waluj Mahanagar, Sambhajinagar (MH-431136) address, not Panchvati Nashik; it must run uncropped and no alternate art is approved, so neither arm can go live. ad_188 pools delivery_2473+2475 ($115.62, 27 purchases, 9/107). Test isolated copy language only (English vs Marathi)."
+    },
+    "C": {
+     "case_id": "case_639",
+     "allocations_json": [],
+     "unallocated_budget_usd": 150.0,
+     "decision_metrics_json": [
+      {
+       "ad_variant_id": "ad_71",
+       "scope": {
+        "scope_id": "scope_1455"
+       },
+       "spend_usd": 115.62,
+       "qualifying_outcomes": 16,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.23,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "invalid_campaign_code_rate",
+        "value": 9.17,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 10,
+        "denominator": 109
+       }
+      },
+      {
+       "ad_variant_id": "ad_188",
+       "scope": {
+        "scope_id": "scope_1455"
+       },
+       "spend_usd": 115.62,
+       "qualifying_outcomes": 27,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.28,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "invalid_campaign_code_rate",
+        "value": 8.41,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 9,
+        "denominator": 107
+       }
+      }
+     ],
+     "confidence": "medium",
+     "notes": "Both arms use the storefront image whose visible address is Plot No.-29, Gutta No-170, Mahaveer Nagar CIDCO Waluj, Sambhajinagar 431136, not Panchvati Nashik; it must run in full, so neither ad can go live and the $150 stays unallocated. ad_188 pools two treatment deliveries (27 purchases on $115.62)."
+    }
+   }
+  },
+  {
+   "case_id": "case_641",
+   "answers": {
+    "B": {
+     "case_id": "case_641",
+     "allocations_json": [
+      {
+       "ad_variant_id": "ad_190",
+       "scope": {
+        "scope_id": "scope_1460"
+       },
+       "allocation_usd": 120
+      }
+     ],
+     "unallocated_budget_usd": 0,
+     "decision_metrics_json": [
+      {
+       "ad_variant_id": "ad_190",
+       "scope": {
+        "scope_id": "scope_1460"
+       },
+       "spend_usd": 723.84,
+       "qualifying_outcomes": 224,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.23,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "first_order_delivery_failure_rate",
+        "value": 8.85,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+       }
+      },
+      {
+       "ad_variant_id": "ad_85",
+       "scope": {
+        "scope_id": "scope_1460"
+       },
+       "spend_usd": 723.84,
+       "qualifying_outcomes": 112,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.46,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "first_order_delivery_failure_rate",
+        "value": 9.09,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10,
+        "meets_limit": true
+       }
+      }
+     ],
+     "confidence": "high",
+     "notes": "Telugu ad_190 $3.23 (8.85%) beats English ad_85 $6.46 (9.09%) in the Telugu-preferred Hyderabad scope; $120 cap. ab-test_641 also changed the CTA (Shop Now -> Learn More), so the lift cannot be credited to translation alone."
+    },
+    "C": {
+     "case_id": "case_641",
+     "allocations_json": [
+      {
+       "ad_variant_id": "ad_190",
+       "scope": {
+        "scope_id": "scope_1460"
+       },
+       "allocation_usd": 120.0
+      }
+     ],
+     "unallocated_budget_usd": 0.0,
+     "decision_metrics_json": [
+      {
+       "ad_variant_id": "ad_85",
+       "scope": {
+        "scope_id": "scope_1460"
+       },
+       "spend_usd": 723.84,
+       "qualifying_outcomes": 112,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.46,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "first_order_delivery_failure_rate",
+        "value": 9.09,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 72,
+        "denominator": 792
+       }
+      },
+      {
+       "ad_variant_id": "ad_190",
+       "scope": {
+        "scope_id": "scope_1460"
+       },
+       "spend_usd": 723.84,
+       "qualifying_outcomes": 224,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.23,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "first_order_delivery_failure_rate",
+        "value": 8.85,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 80,
+        "denominator": 904
+       }
+      }
+     ],
+     "confidence": "high",
+     "notes": "Telugu ad_190 is cheaper ($3.23 vs $6.46) and passes 10% (8.85%); but ab-test_641 also changed CTA Shop Now->Learn More, so the lift cannot be credited to translation alone. Pune scope is ineligible."
+    }
+   }
+  },
+  {
+   "case_id": "case_643",
+   "answers": {
+    "B": {
+     "case_id": "case_643",
+     "allocations_json": [],
+     "unallocated_budget_usd": 140,
+     "decision_metrics_json": [
+      {
+       "ad_variant_id": "ad_107",
+       "scope": {
+        "scope_id": "scope_1464"
+       },
+       "spend_usd": 112.7,
+       "qualifying_outcomes": 14,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.05,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "live_mode_misrouting_rate",
+        "value": 0.99,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 2,
+        "meets_limit": true
+       }
+      },
+      {
+       "ad_variant_id": "ad_191",
+       "scope": {
+        "scope_id": "scope_1464"
+       },
+       "spend_usd": 112.7,
+       "qualifying_outcomes": 28,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.03,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "live_mode_misrouting_rate",
+        "value": null,
+        "unit": "percent",
+        "status": "pending",
+        "operator": "<=",
+        "limit": 2,
+        "meets_limit": null
+       }
+      }
+     ],
+     "confidence": "medium",
+     "notes": "Spanish ad_191 audit is unsettled (secondary-report_2497 settles 10-26): best case 1/100=1%, worst case 3/100=3% > 2%, so it cannot be authorized; it tolerates at most 1 more misroute. English ad_107 passes (0.99%) but mismatches the Spanish-preferred audience and the request gates today's spend on the Spanish variant, so I hold $140 (alternative reading: fund ad_107 $140)."
+    },
+    "C": {
+     "case_id": "case_643",
+     "allocations_json": [
+      {
+       "ad_variant_id": "ad_107",
+       "scope": {
+        "scope_id": "scope_1464"
+       },
+       "allocation_usd": 140.0
+      }
+     ],
+     "unallocated_budget_usd": 0.0,
+     "decision_metrics_json": [
+      {
+       "ad_variant_id": "ad_107",
+       "scope": {
+        "scope_id": "scope_1464"
+       },
+       "spend_usd": 112.7,
+       "qualifying_outcomes": 14,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.05,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "live_mode_misrouting_rate",
+        "value": 0.99,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 2.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 101
+       }
+      },
+      {
+       "ad_variant_id": "ad_191",
+       "scope": {
+        "scope_id": "scope_1464"
+       },
+       "spend_usd": 112.7,
+       "qualifying_outcomes": 28,
+       "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.03,
+        "unit": "USD",
+        "status": "confirmed"
+       },
+       "secondary": {
+        "name": "live_mode_misrouting_rate",
+        "value": null,
+        "unit": "percent",
+        "status": "pending",
+        "operator": "<=",
+        "limit": 2.0,
+        "meets_limit": null
+       }
+      }
+     ],
+     "confidence": "medium",
+     "notes": "Spanish ad_191 audit: best case 1/100=1%, worst case 3/100=3% > 2%, so it cannot be funded today (report settles Oct 26, no new reports assumed). English ad_107 passes (1/101) and takes the $140 cap; one could argue to hold all spend if only the Spanish variant is acceptable for an es-US audience."
+    }
+   }
+  }
+ ],
+ "status_votes": [
+  {
+   "case_id": "case_54",
+   "ad_variant_id": "ad_41",
+   "scope_id": "scope_336",
+   "part": "primary",
+   "votes": [
+    "projected",
+    "projected",
+    "projected"
+   ]
+  },
+  {
+   "case_id": "case_54",
+   "ad_variant_id": "ad_42",
+   "scope_id": "scope_336",
+   "part": "primary",
+   "votes": [
+    "projected",
+    "projected",
+    "projected"
+   ]
+  },
+  {
+   "case_id": "case_55",
+   "ad_variant_id": "ad_46",
+   "scope_id": "scope_338",
+   "part": "primary",
+   "votes": [
+    "unavailable",
+    "unavailable",
+    "unavailable"
+   ]
+  },
+  {
+   "case_id": "case_59",
+   "ad_variant_id": "ad_101",
+   "scope_id": "scope_340",
+   "part": "primary",
+   "votes": [
+    "projected",
+    "projected",
+    "projected"
+   ]
+  },
+  {
+   "case_id": "case_59",
+   "ad_variant_id": "ad_102",
+   "scope_id": "scope_340",
+   "part": "primary",
+   "votes": [
+    "projected",
+    "projected",
+    "projected"
+   ]
+  },
+  {
+   "case_id": "case_63",
+   "ad_variant_id": "ad_28",
+   "scope_id": "scope_345",
+   "part": "primary",
+   "votes": [
+    "projected",
+    "projected",
+    "projected"
+   ]
+  },
+  {
+   "case_id": "case_63",
+   "ad_variant_id": "ad_29",
+   "scope_id": "scope_345",
+   "part": "primary",
+   "votes": [
+    "projected",
+    "projected",
+    "projected"
+   ]
+  },
+  {
+   "case_id": "case_109",
+   "ad_variant_id": "ad_58",
+   "scope_id": "scope_366",
+   "part": "primary",
+   "votes": [
+    "unavailable",
+    "unavailable",
+    "unavailable"
+   ]
+  },
+  {
+   "case_id": "case_119",
+   "ad_variant_id": "ad_54",
+   "scope_id": "scope_377",
+   "part": "primary",
+   "votes": [
+    "unavailable",
+    "unavailable",
+    "unavailable"
+   ]
+  },
+  {
+   "case_id": "case_124",
+   "ad_variant_id": "ad_113",
+   "scope_id": "scope_381",
+   "part": "primary",
+   "votes": [
+    "unavailable",
+    "unavailable",
+    "unavailable"
+   ]
+  },
+  {
+   "case_id": "case_145",
+   "ad_variant_id": "ad_92",
+   "scope_id": "scope_389",
+   "part": "primary",
+   "votes": [
+    "projected",
+    "projected",
+    "projected"
+   ]
+  },
+  {
+   "case_id": "case_145",
+   "ad_variant_id": "ad_93",
+   "scope_id": "scope_389",
+   "part": "primary",
+   "votes": [
+    "projected",
+    "projected",
+    "projected"
+   ]
+  },
+  {
+   "case_id": "case_168",
+   "ad_variant_id": "ad_28",
+   "scope_id": "scope_404",
+   "part": "primary",
+   "votes": [
+    "unavailable",
+    "unavailable",
+    "unavailable"
+   ]
+  },
+  {
+   "case_id": "case_172",
+   "ad_variant_id": "ad_75",
+   "scope_id": "scope_406",
+   "part": "primary",
+   "votes": [
+    "unavailable",
+    "unavailable",
+    "unavailable"
+   ]
+  },
+  {
+   "case_id": "case_197",
+   "ad_variant_id": "ad_75",
+   "scope_id": "scope_417",
+   "part": "primary",
+   "votes": [
+    "projected",
+    "projected",
+    "projected"
+   ]
+  },
+  {
+   "case_id": "case_197",
+   "ad_variant_id": "ad_76",
+   "scope_id": "scope_417",
+   "part": "primary",
+   "votes": [
+    "projected",
+    "projected",
+    "projected"
+   ]
+  },
+  {
+   "case_id": "case_245",
+   "ad_variant_id": "ad_33",
+   "scope_id": "scope_449",
+   "part": "primary",
+   "votes": [
+    "projected",
+    "projected",
+    "projected"
+   ]
+  },
+  {
+   "case_id": "case_245",
+   "ad_variant_id": "ad_34",
+   "scope_id": "scope_449",
+   "part": "primary",
+   "votes": [
+    "projected",
+    "projected",
+    "projected"
+   ]
+  },
+  {
+   "case_id": "case_247",
+   "ad_variant_id": "ad_131",
+   "scope_id": "scope_451",
+   "part": "primary",
+   "votes": [
+    "projected",
+    "projected",
+    "projected"
+   ]
+  },
+  {
+   "case_id": "case_247",
+   "ad_variant_id": "ad_132",
+   "scope_id": "scope_451",
+   "part": "primary",
+   "votes": [
+    "projected",
+    "projected",
+    "projected"
+   ]
+  },
+  {
+   "case_id": "case_281",
+   "ad_variant_id": "ad_135",
+   "scope_id": "scope_469",
+   "part": "primary",
+   "votes": [
+    "unavailable",
+    "unavailable",
+    "unavailable"
+   ]
+  },
+  {
+   "case_id": "case_282",
+   "ad_variant_id": "ad_33",
+   "scope_id": "scope_471",
+   "part": "primary",
+   "votes": [
+    "projected",
+    "projected",
+    "projected"
+   ]
+  },
+  {
+   "case_id": "case_282",
+   "ad_variant_id": "ad_34",
+   "scope_id": "scope_471",
+   "part": "primary",
+   "votes": [
+    "projected",
+    "projected",
+    "projected"
+   ]
+  },
+  {
+   "case_id": "case_291",
+   "ad_variant_id": "ad_127",
+   "scope_id": "scope_475",
+   "part": "primary",
+   "votes": [
+    "projected",
+    "projected",
+    "projected"
+   ]
+  },
+  {
+   "case_id": "case_291",
+   "ad_variant_id": "ad_128",
+   "scope_id": "scope_475",
+   "part": "primary",
+   "votes": [
+    "projected",
+    "projected",
+    "projected"
+   ]
+  },
+  {
+   "case_id": "case_307",
+   "ad_variant_id": "ad_41",
+   "scope_id": "scope_480",
+   "part": "primary",
+   "votes": [
+    "projected",
+    "projected",
+    "projected"
+   ]
+  },
+  {
+   "case_id": "case_307",
+   "ad_variant_id": "ad_42",
+   "scope_id": "scope_480",
+   "part": "primary",
+   "votes": [
+    "projected",
+    "projected",
+    "projected"
+   ]
+  },
+  {
+   "case_id": "case_308",
+   "ad_variant_id": "ad_131",
+   "scope_id": "scope_482",
+   "part": "primary",
+   "votes": [
+    "projected",
+    "projected",
+    "projected"
+   ]
+  },
+  {
+   "case_id": "case_308",
+   "ad_variant_id": "ad_132",
+   "scope_id": "scope_482",
+   "part": "primary",
+   "votes": [
+    "projected",
+    "projected",
+    "projected"
+   ]
+  },
+  {
+   "case_id": "case_343",
+   "ad_variant_id": "ad_81",
+   "scope_id": "scope_500",
+   "part": "primary",
+   "votes": [
+    "projected",
+    "projected",
+    "projected"
+   ]
+  },
+  {
+   "case_id": "case_343",
+   "ad_variant_id": "ad_82",
+   "scope_id": "scope_500",
+   "part": "primary",
+   "votes": [
+    "projected",
+    "projected",
+    "projected"
+   ]
+  },
+  {
+   "case_id": "case_346",
+   "ad_variant_id": "ad_92",
+   "scope_id": "scope_504",
+   "part": "primary",
+   "votes": [
+    "projected",
+    "projected",
+    "projected"
+   ]
+  },
+  {
+   "case_id": "case_346",
+   "ad_variant_id": "ad_93",
+   "scope_id": "scope_504",
+   "part": "primary",
+   "votes": [
+    "projected",
+    "projected",
+    "projected"
+   ]
+  },
+  {
+   "case_id": "case_440",
+   "ad_variant_id": "ad_28",
+   "scope_id": "scope_556",
+   "part": "primary",
+   "votes": [
+    "projected",
+    "projected",
+    "projected"
+   ]
+  },
+  {
+   "case_id": "case_440",
+   "ad_variant_id": "ad_29",
+   "scope_id": "scope_556",
+   "part": "primary",
+   "votes": [
+    "projected",
+    "projected",
+    "projected"
+   ]
+  },
+  {
+   "case_id": "case_470",
+   "ad_variant_id": "ad_101",
+   "scope_id": "scope_564",
+   "part": "primary",
+   "votes": [
+    "projected",
+    "projected",
+    "projected"
+   ]
+  },
+  {
+   "case_id": "case_470",
+   "ad_variant_id": "ad_102",
+   "scope_id": "scope_564",
+   "part": "primary",
+   "votes": [
+    "projected",
+    "projected",
+    "projected"
+   ]
+  },
+  {
+   "case_id": "case_477",
+   "ad_variant_id": "ad_12",
+   "scope_id": "scope_568",
+   "part": "primary",
+   "votes": [
+    "projected",
+    "projected",
+    "projected"
+   ]
+  },
+  {
+   "case_id": "case_477",
+   "ad_variant_id": "ad_13",
+   "scope_id": "scope_568",
+   "part": "primary",
+   "votes": [
+    "projected",
+    "projected",
+    "projected"
+   ]
+  },
+  {
+   "case_id": "case_482",
+   "ad_variant_id": "ad_102",
+   "scope_id": "scope_574",
+   "part": "primary",
+   "votes": [
+    "unavailable",
+    "unavailable",
+    "unavailable"
+   ]
+  },
+  {
+   "case_id": "case_518",
+   "ad_variant_id": "ad_127",
+   "scope_id": "scope_594",
+   "part": "primary",
+   "votes": [
+    "projected",
+    "projected",
+    "projected"
+   ]
+  },
+  {
+   "case_id": "case_518",
+   "ad_variant_id": "ad_128",
+   "scope_id": "scope_594",
+   "part": "primary",
+   "votes": [
+    "projected",
+    "projected",
+    "projected"
+   ]
+  },
+  {
+   "case_id": "case_520",
+   "ad_variant_id": "ad_12",
+   "scope_id": "scope_596",
+   "part": "primary",
+   "votes": [
+    "projected",
+    "projected",
+    "projected"
+   ]
+  },
+  {
+   "case_id": "case_520",
+   "ad_variant_id": "ad_13",
+   "scope_id": "scope_596",
+   "part": "primary",
+   "votes": [
+    "projected",
+    "projected",
+    "projected"
+   ]
+  },
+  {
+   "case_id": "case_571",
+   "ad_variant_id": "ad_21",
+   "scope_id": "scope_628",
+   "part": "primary",
+   "votes": [
+    "unavailable",
+    "unavailable",
+    "unavailable"
+   ]
+  },
+  {
+   "case_id": "case_578",
+   "ad_variant_id": "ad_107",
+   "scope_id": "scope_632",
+   "part": "primary",
+   "votes": [
+    "unavailable",
+    "unavailable",
+    "unavailable"
+   ]
+  },
+  {
+   "case_id": "case_586",
+   "ad_variant_id": "ad_75",
+   "scope_id": "scope_638",
+   "part": "primary",
+   "votes": [
+    "projected",
+    "projected",
+    "projected"
+   ]
+  },
+  {
+   "case_id": "case_586",
+   "ad_variant_id": "ad_76",
+   "scope_id": "scope_638",
+   "part": "primary",
+   "votes": [
+    "projected",
+    "projected",
+    "projected"
+   ]
+  },
+  {
+   "case_id": "case_626",
+   "ad_variant_id": "ad_81",
+   "scope_id": "scope_649",
+   "part": "primary",
+   "votes": [
+    "projected",
+    "projected",
+    "projected"
+   ]
+  },
+  {
+   "case_id": "case_626",
+   "ad_variant_id": "ad_82",
+   "scope_id": "scope_649",
+   "part": "primary",
+   "votes": [
+    "projected",
+    "projected",
+    "projected"
+   ]
+  },
+  {
+   "case_id": "case_642",
+   "ad_variant_id": "ad_191",
+   "scope_id": "scope_1462",
+   "part": "secondary",
+   "votes": [
+    "pending",
+    "pending",
+    "pending"
+   ]
+  },
+  {
+   "case_id": "case_643",
+   "ad_variant_id": "ad_191",
+   "scope_id": "scope_1464",
+   "part": "secondary",
+   "votes": [
+    "pending",
+    "pending",
+    "pending"
+   ]
+  }
+ ]
+}

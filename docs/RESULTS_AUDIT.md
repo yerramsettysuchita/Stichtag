@@ -1,0 +1,303 @@
+# Results audit (final output.csv)
+
+500 cases audited; 285 flagged (0 with a failed check).
+
+| check | pass | fail |
+|---|---|---|
+| invariants | 500 | 0 |
+| metrics_rederived | 500 | 0 |
+| baseline_explained | 500 | 0 |
+| consistent | 500 | 0 |
+| text | 500 | 0 |
+| compliance_traced | 500 | 0 |
+| claims_traced | 500 | 0 |
+
+Review categories (sent to the critic even when every check passes): claim_check 187, compliance 66, proposed_test 115, vision_uncertain 3
+
+## Flagged cases
+
+- **case_37**: review: claim_check
+- **case_46**: review: claim_check
+- **case_49**: review: claim_check
+- **case_50**: review: proposed_test
+- **case_52**: review: claim_check | review: proposed_test
+- **case_55**: review: proposed_test
+- **case_57**: review: claim_check
+- **case_58**: review: claim_check
+- **case_61**: review: compliance
+- **case_64**: review: compliance
+- **case_67**: review: claim_check
+- **case_68**: review: claim_check
+- **case_71**: review: compliance | review: claim_check | review: proposed_test
+- **case_72**: review: claim_check
+- **case_73**: review: claim_check
+- **case_75**: review: compliance
+- **case_77**: review: claim_check
+- **case_78**: review: compliance | review: proposed_test
+- **case_80**: review: claim_check
+- **case_82**: review: proposed_test
+- **case_83**: review: claim_check | review: proposed_test
+- **case_86**: review: compliance | review: proposed_test
+- **case_88**: review: proposed_test
+- **case_90**: review: claim_check
+- **case_91**: review: proposed_test
+- **case_93**: review: compliance | review: claim_check | review: proposed_test
+- **case_99**: review: claim_check
+- **case_100**: review: proposed_test
+- **case_101**: review: compliance
+- **case_103**: review: compliance | review: claim_check | review: proposed_test
+- **case_106**: review: claim_check
+- **case_107**: review: claim_check | review: proposed_test
+- **case_109**: review: proposed_test
+- **case_112**: review: claim_check
+- **case_113**: review: proposed_test
+- **case_119**: review: proposed_test
+- **case_121**: review: proposed_test
+- **case_122**: review: claim_check | review: proposed_test
+- **case_123**: review: claim_check
+- **case_124**: review: claim_check | review: proposed_test
+- **case_126**: review: compliance | review: proposed_test
+- **case_127**: review: compliance | review: claim_check | review: proposed_test
+- **case_129**: review: claim_check
+- **case_131**: review: claim_check
+- **case_132**: review: compliance
+- **case_133**: review: claim_check
+- **case_134**: review: claim_check
+- **case_135**: review: claim_check
+- **case_138**: review: proposed_test
+- **case_140**: review: claim_check
+- **case_142**: review: claim_check
+- **case_143**: review: proposed_test
+- **case_145**: review: claim_check
+- **case_150**: review: claim_check
+- **case_152**: review: claim_check
+- **case_153**: review: proposed_test
+- **case_155**: review: claim_check
+- **case_157**: review: compliance
+- **case_158**: review: claim_check
+- **case_160**: review: claim_check
+- **case_161**: review: claim_check | review: proposed_test
+- **case_162**: review: compliance
+- **case_164**: review: claim_check
+- **case_165**: review: claim_check | review: proposed_test
+- **case_168**: review: claim_check | review: proposed_test
+- **case_170**: review: claim_check
+- **case_171**: review: compliance
+- **case_172**: review: claim_check | review: proposed_test
+- **case_176**: review: claim_check
+- **case_182**: review: proposed_test
+- **case_184**: review: claim_check
+- **case_188**: review: compliance
+- **case_189**: review: claim_check
+- **case_190**: review: claim_check
+- **case_192**: review: compliance | review: vision_uncertain | review: proposed_test
+- **case_193**: review: claim_check
+- **case_195**: review: proposed_test
+- **case_198**: review: claim_check
+- **case_199**: review: claim_check
+- **case_201**: review: claim_check
+- **case_205**: review: proposed_test
+- **case_207**: review: claim_check | review: proposed_test
+- **case_210**: review: claim_check | review: proposed_test
+- **case_212**: review: claim_check
+- **case_216**: review: compliance | review: proposed_test
+- **case_217**: review: claim_check
+- **case_219**: review: claim_check | review: proposed_test
+- **case_221**: review: claim_check | review: proposed_test
+- **case_224**: review: proposed_test
+- **case_228**: review: compliance | review: proposed_test
+- **case_229**: review: claim_check
+- **case_231**: review: claim_check
+- **case_232**: review: proposed_test
+- **case_233**: review: proposed_test
+- **case_235**: review: claim_check | review: proposed_test
+- **case_236**: review: compliance | review: vision_uncertain | review: proposed_test
+- **case_237**: review: compliance
+- **case_240**: review: claim_check
+- **case_241**: review: compliance | review: proposed_test
+- **case_242**: review: compliance
+- **case_244**: review: claim_check
+- **case_246**: review: compliance | review: claim_check | review: proposed_test
+- **case_249**: review: compliance | review: claim_check | review: proposed_test
+- **case_250**: review: claim_check
+- **case_256**: review: claim_check
+- **case_257**: review: compliance
+- **case_258**: review: claim_check
+- **case_260**: review: proposed_test
+- **case_261**: review: claim_check
+- **case_263**: review: proposed_test
+- **case_264**: review: proposed_test
+- **case_265**: review: claim_check
+- **case_266**: review: claim_check
+- **case_267**: review: compliance
+- **case_268**: review: compliance | review: proposed_test
+- **case_273**: review: claim_check
+- **case_274**: review: claim_check
+- **case_276**: review: compliance
+- **case_277**: review: claim_check
+- **case_281**: review: claim_check | review: proposed_test
+- **case_282**: review: claim_check
+- **case_283**: review: claim_check
+- **case_285**: review: claim_check
+- **case_287**: review: claim_check
+- **case_288**: review: claim_check
+- **case_291**: review: claim_check
+- **case_293**: review: claim_check
+- **case_294**: review: claim_check
+- **case_296**: review: claim_check
+- **case_300**: review: claim_check
+- **case_303**: review: compliance
+- **case_304**: review: compliance | review: claim_check
+- **case_305**: review: compliance | review: proposed_test
+- **case_306**: review: claim_check
+- **case_313**: review: proposed_test
+- **case_314**: review: claim_check
+- **case_319**: review: proposed_test
+- **case_320**: review: proposed_test
+- **case_323**: review: claim_check
+- **case_325**: review: claim_check
+- **case_326**: review: compliance
+- **case_328**: review: claim_check | review: proposed_test
+- **case_329**: review: claim_check
+- **case_330**: review: claim_check
+- **case_331**: review: claim_check
+- **case_332**: review: proposed_test
+- **case_333**: review: proposed_test
+- **case_334**: review: claim_check
+- **case_336**: review: claim_check
+- **case_346**: review: claim_check
+- **case_347**: review: claim_check
+- **case_350**: review: claim_check
+- **case_352**: review: proposed_test
+- **case_353**: review: claim_check
+- **case_354**: review: claim_check
+- **case_355**: review: claim_check
+- **case_359**: review: claim_check
+- **case_364**: review: claim_check
+- **case_366**: review: proposed_test
+- **case_371**: review: claim_check
+- **case_374**: review: proposed_test
+- **case_375**: review: proposed_test
+- **case_376**: review: compliance | review: claim_check | review: proposed_test
+- **case_377**: review: claim_check
+- **case_379**: review: compliance | review: proposed_test
+- **case_380**: review: claim_check
+- **case_382**: review: compliance
+- **case_383**: review: claim_check | review: proposed_test
+- **case_384**: review: claim_check
+- **case_386**: review: proposed_test
+- **case_388**: review: compliance | review: claim_check | review: proposed_test
+- **case_391**: review: compliance | review: proposed_test
+- **case_392**: review: claim_check | review: proposed_test
+- **case_393**: review: claim_check
+- **case_394**: review: compliance | review: claim_check | review: proposed_test
+- **case_396**: review: claim_check
+- **case_397**: review: compliance | review: vision_uncertain | review: proposed_test
+- **case_401**: review: proposed_test
+- **case_402**: review: proposed_test
+- **case_404**: review: proposed_test
+- **case_406**: review: claim_check | review: proposed_test
+- **case_407**: review: compliance
+- **case_409**: review: compliance | review: claim_check | review: proposed_test
+- **case_412**: review: claim_check | review: proposed_test
+- **case_413**: review: claim_check
+- **case_414**: review: proposed_test
+- **case_416**: review: claim_check | review: proposed_test
+- **case_419**: review: claim_check
+- **case_421**: review: claim_check
+- **case_425**: review: claim_check
+- **case_426**: review: proposed_test
+- **case_429**: review: compliance
+- **case_430**: review: claim_check
+- **case_432**: review: proposed_test
+- **case_433**: review: proposed_test
+- **case_435**: review: compliance | review: proposed_test
+- **case_438**: review: claim_check
+- **case_441**: review: claim_check
+- **case_442**: review: claim_check
+- **case_444**: review: claim_check
+- **case_446**: review: proposed_test
+- **case_448**: review: claim_check
+- **case_449**: review: claim_check | review: proposed_test
+- **case_451**: review: compliance
+- **case_452**: review: compliance | review: claim_check
+- **case_454**: review: compliance | review: proposed_test
+- **case_455**: review: compliance | review: claim_check | review: proposed_test
+- **case_456**: review: compliance | review: proposed_test
+- **case_457**: review: claim_check | review: proposed_test
+- **case_459**: review: proposed_test
+- **case_463**: review: claim_check
+- **case_465**: review: claim_check | review: proposed_test
+- **case_469**: review: claim_check
+- **case_471**: review: claim_check
+- **case_472**: review: claim_check
+- **case_474**: review: claim_check
+- **case_482**: review: claim_check | review: proposed_test
+- **case_483**: review: claim_check
+- **case_485**: review: claim_check
+- **case_486**: review: claim_check
+- **case_490**: review: proposed_test
+- **case_494**: review: claim_check
+- **case_495**: review: proposed_test
+- **case_500**: review: proposed_test
+- **case_502**: review: claim_check
+- **case_503**: review: claim_check
+- **case_505**: review: claim_check
+- **case_512**: review: claim_check
+- **case_513**: review: compliance | review: claim_check
+- **case_515**: review: claim_check | review: proposed_test
+- **case_516**: review: compliance
+- **case_517**: review: claim_check
+- **case_523**: review: proposed_test
+- **case_525**: review: claim_check | review: proposed_test
+- **case_526**: review: claim_check
+- **case_529**: review: claim_check
+- **case_532**: review: claim_check
+- **case_533**: review: claim_check | review: proposed_test
+- **case_534**: review: claim_check
+- **case_536**: review: compliance | review: claim_check | review: proposed_test
+- **case_537**: review: claim_check
+- **case_538**: review: claim_check
+- **case_546**: review: claim_check
+- **case_548**: review: claim_check
+- **case_552**: review: claim_check
+- **case_554**: review: claim_check
+- **case_556**: review: claim_check
+- **case_570**: review: compliance | review: proposed_test
+- **case_571**: review: claim_check | review: proposed_test
+- **case_572**: review: compliance
+- **case_573**: review: claim_check
+- **case_575**: review: claim_check
+- **case_578**: review: proposed_test
+- **case_579**: review: compliance | review: claim_check | review: proposed_test
+- **case_581**: review: compliance
+- **case_582**: review: claim_check
+- **case_585**: review: claim_check
+- **case_587**: review: claim_check
+- **case_588**: review: compliance | review: proposed_test
+- **case_591**: review: claim_check
+- **case_592**: review: proposed_test
+- **case_595**: review: compliance
+- **case_596**: review: claim_check | review: proposed_test
+- **case_598**: review: proposed_test
+- **case_599**: review: compliance
+- **case_600**: review: proposed_test
+- **case_601**: review: claim_check
+- **case_604**: review: claim_check
+- **case_605**: review: claim_check
+- **case_606**: review: claim_check
+- **case_607**: review: claim_check
+- **case_610**: review: compliance
+- **case_612**: review: compliance | review: claim_check | review: proposed_test
+- **case_613**: review: claim_check
+- **case_614**: review: compliance
+- **case_618**: review: claim_check | review: proposed_test
+- **case_620**: review: claim_check
+- **case_625**: review: compliance
+- **case_627**: review: compliance | review: claim_check | review: proposed_test
+- **case_628**: review: proposed_test
+- **case_631**: review: proposed_test
+- **case_638**: review: compliance
+- **case_639**: review: compliance | review: claim_check
+- **case_641**: review: claim_check
+- **case_642**: review: claim_check

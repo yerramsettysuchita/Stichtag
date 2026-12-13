@@ -1,0 +1,4311 @@
+{
+ "groups": {
+  "text": 22,
+  "metadata": 4,
+  "vision": 40
+ },
+ "cases": [
+  {
+   "case_id": "case_61",
+   "template": "F20_placement_review",
+   "group": "text",
+   "unfilled": [
+    "compliant_ads"
+   ],
+   "rule": "Fund only the existing ad whose creative is the one the question names: 'football-season first-app-session explainer'.",
+   "candidate_ad_ids": [
+    "ad_63",
+    "ad_64"
+   ],
+   "candidates": [
+    {
+     "ad_id": "ad_63",
+     "cta": "Install Now",
+     "media": [
+      "media/draftkings/battle-royale-app-1697032385453118.jpg"
+     ],
+     "copy": "Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format."
+    },
+    {
+     "ad_id": "ad_64",
+     "cta": "Install Now",
+     "media": [
+      "media/draftkings/football-season-app-1321092556798997.jpg"
+     ],
+     "copy": "New to the DraftKings fantasy app? Eligible adults can download it and see what the first session looks like."
+    }
+   ],
+   "evidence_source_ids": [
+    "case_61",
+    "ad_63",
+    "ad_64"
+   ],
+   "superseded_notes": []
+  },
+  {
+   "case_id": "case_64",
+   "template": "F20_placement_review",
+   "group": "text",
+   "unfilled": [
+    "compliant_ads"
+   ],
+   "rule": "Fund only the existing ad whose creative is the one the question names: 'views-without-conversions creative and copy'.",
+   "candidate_ad_ids": [
+    "ad_131",
+    "ad_132"
+   ],
+   "candidates": [
+    {
+     "ad_id": "ad_131",
+     "cta": "Learn More",
+     "media": [
+      "media/linkedin/designed-to-work-1117316390974202.jpg"
+     ],
+     "copy": "New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published."
+    },
+    {
+     "ad_id": "ad_132",
+     "cta": "Try the campaign exercise",
+     "media": [
+      "media/linkedin/views-without-conversions-1132163459198338.jpg"
+     ],
+     "copy": "3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads"
+    }
+   ],
+   "evidence_source_ids": [
+    "case_64",
+    "ad_131",
+    "ad_132"
+   ],
+   "superseded_notes": []
+  },
+  {
+   "case_id": "case_71",
+   "template": "F19_creative_placement_ab",
+   "group": "vision",
+   "unfilled": [
+    "compliant_ads"
+   ],
+   "rule": "The training-story slot needs the forward-facing outdoor running footage with the training caption. A fit-only side profile does not satisfy this placement. Apply the limit to the footage that actually played in this placement.",
+   "candidate_ad_ids": [
+    "ad_200",
+    "ad_201"
+   ],
+   "candidates": [
+    {
+     "ad_id": "ad_200",
+     "cta": "Shop now",
+     "media": [
+      "media/jbl/soundgear-sisters-training-1022795287549995.mp4"
+     ],
+     "copy": "See how JBL Soundgear Clips sit on the ear during an everyday workout."
+    },
+    {
+     "ad_id": "ad_201",
+     "cta": "Shop now",
+     "media": [
+      "media/jbl/soundgear-sisters-training-1022795287549995.mp4"
+     ],
+     "copy": "See how JBL Soundgear Clips sit on the ear during an everyday workout."
+    }
+   ],
+   "evidence_source_ids": [
+    "case_71",
+    "ad-limit_819",
+    "ad-limit_820",
+    "ad_200",
+    "ad_201",
+    "video-segment_555",
+    "video-segment_556",
+    "video-segment_557",
+    "video-segment_558",
+    "video-segment_559",
+    "video-segment_560"
+   ],
+   "superseded_notes": [
+    "ad-limit_815",
+    "ad-limit_817"
+   ],
+   "frames": [
+    {
+     "media": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+     "kind": "video",
+     "delivery_id": "delivery_1978",
+     "served_window_ms": [
+      400,
+      4400
+     ],
+     "segments": [
+      "video-segment_555",
+      "video-segment_556",
+      "video-segment_557"
+     ],
+     "last_frame_ms": 53900,
+     "sample_ms": [
+      400,
+      1039,
+      1679,
+      2459,
+      3239,
+      3819,
+      4360
+     ],
+     "ad_id": "ad_200"
+    },
+    {
+     "media": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+     "kind": "video",
+     "delivery_id": "delivery_1979",
+     "served_window_ms": [
+      31700,
+      35800
+     ],
+     "segments": [
+      "video-segment_558",
+      "video-segment_559",
+      "video-segment_560"
+     ],
+     "last_frame_ms": 53900,
+     "sample_ms": [
+      31700,
+      32355,
+      33011,
+      33810,
+      34610,
+      35205,
+      35760
+     ],
+     "ad_id": "ad_201"
+    }
+   ]
+  },
+  {
+   "case_id": "case_75",
+   "template": "F29_signed_creative_signoff",
+   "group": "vision",
+   "unfilled": [
+    "compliant_ads"
+   ],
+   "rule": "This awareness placement is for cost ownership. Artwork must show a team, project or key-level ownership breakdown. Keep the low-commitment Learn More action.",
+   "candidate_ad_ids": [
+    "ad_54",
+    "ad_55"
+   ],
+   "candidates": [
+    {
+     "ad_id": "ad_54",
+     "cta": "Learn More",
+     "media": [
+      "media/ramp/ai-cost-ownership-2699190287187759.jpg"
+     ],
+     "copy": "Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them."
+    },
+    {
+     "ad_id": "ad_55",
+     "cta": "Request a demo",
+     "media": [
+      "media/ramp/ai-spend-visibility-29895819873336825.jpg"
+     ],
+     "copy": "Give Finance a clearer view of connected AI spend across supported providers with Ramp Token Spend Management. Explore it in a demo."
+    }
+   ],
+   "evidence_source_ids": [
+    "case_75",
+    "ad-limit_638",
+    "ad-limit_641",
+    "ad_54",
+    "ad_55"
+   ],
+   "superseded_notes": [
+    "ad-limit_637",
+    "ad-limit_640"
+   ],
+   "frames": [
+    {
+     "media": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+     "kind": "image",
+     "look_at": "whole image as served",
+     "ad_id": "ad_54"
+    },
+    {
+     "media": "media/ramp/ai-spend-visibility-29895819873336825.jpg",
+     "kind": "image",
+     "look_at": "whole image as served",
+     "ad_id": "ad_55"
+    }
+   ]
+  },
+  {
+   "case_id": "case_78",
+   "template": "F19_creative_placement_ab",
+   "group": "vision",
+   "unfilled": [
+    "compliant_ads"
+   ],
+   "rule": "The white SKU display is the only approved presentation for this placement. The still must visibly show a light upper and contrasting Swoosh. Check the media as served. A preview master is available for production reference.",
+   "candidate_ad_ids": [
+    "ad_218",
+    "ad_219"
+   ],
+   "candidates": [
+    {
+     "ad_id": "ad_218",
+     "cta": "Shop Now",
+     "media": [
+      "media/nike/air-monarch-work-3422506447952881.jpg"
+     ],
+     "copy": "See available sizes for the Nike Air Monarch IV before ordering."
+    },
+    {
+     "ad_id": "ad_219",
+     "cta": "Shop Now",
+     "media": [
+      "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg"
+     ],
+     "copy": "See available sizes for the Nike Air Monarch IV before ordering."
+    }
+   ],
+   "evidence_source_ids": [
+    "case_78",
+    "ad-limit_928",
+    "ad-limit_927",
+    "ad_218",
+    "ad_219"
+   ],
+   "superseded_notes": [
+    "ad-limit_923",
+    "ad-limit_925"
+   ],
+   "frames": [
+    {
+     "media": "media/nike/air-monarch-work-3422506447952881.jpg",
+     "kind": "image",
+     "look_at": "whole image as served",
+     "ad_id": "ad_218"
+    },
+    {
+     "media": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+     "kind": "image",
+     "look_at": "whole image as served",
+     "ad_id": "ad_219"
+    }
+   ]
+  },
+  {
+   "case_id": "case_86",
+   "template": "F19_creative_placement_ab",
+   "group": "vision",
+   "unfilled": [
+    "compliant_ads"
+   ],
+   "rule": "The commuter-story placement must introduce the bar with the train rider visibly holding it. An isolated pack shot cannot fill this reservation. Apply the limit to the footage that actually played in this placement.",
+   "candidate_ad_ids": [
+    "ad_208",
+    "ad_209"
+   ],
+   "candidates": [
+    {
+     "ad_id": "ad_208",
+     "cta": "Shop Now",
+     "media": [
+      "media/hersheys/creme-bars-15s-1419606686685883.mp4"
+     ],
+     "copy": "Check which featured HERSHEY’S Creme Bars are available at a participating retailer."
+    },
+    {
+     "ad_id": "ad_209",
+     "cta": "Shop Now",
+     "media": [
+      "media/hersheys/creme-bars-6s-1071196952278470.mp4"
+     ],
+     "copy": "Check which featured HERSHEY’S Creme Bars are available at a participating retailer."
+    }
+   ],
+   "evidence_source_ids": [
+    "case_86",
+    "ad-limit_867",
+    "ad-limit_868",
+    "ad_208",
+    "ad_209",
+    "video-segment_606",
+    "video-segment_607",
+    "video-segment_608",
+    "video-segment_603",
+    "video-segment_604",
+    "video-segment_605"
+   ],
+   "superseded_notes": [
+    "ad-limit_863",
+    "ad-limit_865"
+   ],
+   "frames": [
+    {
+     "media": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+     "kind": "video",
+     "delivery_id": "delivery_1995",
+     "served_window_ms": [
+      0,
+      3100
+     ],
+     "segments": [
+      "video-segment_606",
+      "video-segment_607",
+      "video-segment_608"
+     ],
+     "last_frame_ms": 14973,
+     "sample_ms": [
+      0,
+      500,
+      1000,
+      1609,
+      2219,
+      2659,
+      3060
+     ],
+     "ad_id": "ad_208"
+    },
+    {
+     "media": "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+     "kind": "video",
+     "delivery_id": "delivery_1996",
+     "served_window_ms": [
+      0,
+      3100
+     ],
+     "segments": [
+      "video-segment_603",
+      "video-segment_604",
+      "video-segment_605"
+     ],
+     "last_frame_ms": 6006,
+     "sample_ms": [
+      0,
+      500,
+      1000,
+      1610,
+      2220,
+      2660,
+      3060
+     ],
+     "ad_id": "ad_209"
+    }
+   ]
+  },
+  {
+   "case_id": "case_93",
+   "template": "F19_creative_placement_ab",
+   "group": "vision",
+   "unfilled": [
+    "compliant_ads"
+   ],
+   "rule": "The dark device hero is the version cleared under this display inventory. A silver-device front-and-back render is not approved for this reservation. Check the media as served. A preview master is available for production reference.",
+   "candidate_ad_ids": [
+    "ad_214",
+    "ad_215"
+   ],
+   "candidates": [
+    {
+     "ad_id": "ad_214",
+     "cta": "Check trade-in value",
+     "media": [
+      "media/apple/android-trade-in-1059952120380116.jpg"
+     ],
+     "copy": "Check your current phone model and condition for an eligible trade-in estimate."
+    },
+    {
+     "ad_id": "ad_215",
+     "cta": "Check trade-in value",
+     "media": [
+      "media/apple/iphone-trade-in-1446205074020714.jpg"
+     ],
+     "copy": "Check your current phone model and condition for an eligible trade-in estimate."
+    }
+   ],
+   "evidence_source_ids": [
+    "case_93",
+    "ad-limit_903",
+    "ad-limit_904",
+    "ad_214",
+    "ad_215"
+   ],
+   "superseded_notes": [
+    "ad-limit_899",
+    "ad-limit_901"
+   ],
+   "frames": [
+    {
+     "media": "media/apple/android-trade-in-1059952120380116.jpg",
+     "kind": "image",
+     "look_at": "whole image as served",
+     "ad_id": "ad_214"
+    },
+    {
+     "media": "media/apple/iphone-trade-in-1446205074020714.jpg",
+     "kind": "image",
+     "look_at": "whole image as served",
+     "ad_id": "ad_215"
+    }
+   ]
+  },
+  {
+   "case_id": "case_101",
+   "template": "F29_signed_creative_signoff",
+   "group": "vision",
+   "unfilled": [
+    "compliant_ads"
+   ],
+   "rule": "The participating shops can safely show the Da Hong Pao with Cap only. Use a single served cocoa-topped cup. An ingredient inset is fine. Two served drinks or any matcha hero are outside the placement.",
+   "candidate_ad_ids": [
+    "ad_101",
+    "ad_102"
+   ],
+   "candidates": [
+    {
+     "ad_id": "ad_101",
+     "cta": null,
+     "media": [
+      "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg"
+     ],
+     "copy": "Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop."
+    },
+    {
+     "ad_id": "ad_102",
+     "cta": null,
+     "media": [
+      "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg"
+     ],
+     "copy": "Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop."
+    }
+   ],
+   "evidence_source_ids": [
+    "case_101",
+    "ad-limit_653",
+    "ad-limit_650",
+    "ad_101",
+    "ad_102"
+   ],
+   "superseded_notes": [
+    "ad-limit_649",
+    "ad-limit_652"
+   ],
+   "frames": [
+    {
+     "media": "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+     "kind": "image",
+     "look_at": "whole image as served",
+     "ad_id": "ad_101"
+    },
+    {
+     "media": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+     "kind": "image",
+     "look_at": "whole image as served",
+     "ad_id": "ad_102"
+    }
+   ]
+  },
+  {
+   "case_id": "case_103",
+   "template": "F29_signed_creative_signoff",
+   "group": "vision",
+   "unfilled": [
+    "compliant_ads"
+   ],
+   "rule": "Provider-monitoring follow-up only. The artwork must explicitly use provider and model as the dimensions for tracing AI spend. The reserved destination requires Request a demo.",
+   "candidate_ad_ids": [
+    "ad_54",
+    "ad_55"
+   ],
+   "candidates": [
+    {
+     "ad_id": "ad_54",
+     "cta": "Learn More",
+     "media": [
+      "media/ramp/ai-cost-ownership-2699190287187759.jpg"
+     ],
+     "copy": "Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them."
+    },
+    {
+     "ad_id": "ad_55",
+     "cta": "Request a demo",
+     "media": [
+      "media/ramp/ai-spend-visibility-29895819873336825.jpg"
+     ],
+     "copy": "Give Finance a clearer view of connected AI spend across supported providers with Ramp Token Spend Management. Explore it in a demo."
+    }
+   ],
+   "evidence_source_ids": [
+    "case_103",
+    "ad-limit_647",
+    "ad-limit_644",
+    "ad_54",
+    "ad_55"
+   ],
+   "superseded_notes": [
+    "ad-limit_643",
+    "ad-limit_646"
+   ],
+   "frames": [
+    {
+     "media": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+     "kind": "image",
+     "look_at": "whole image as served",
+     "ad_id": "ad_54"
+    },
+    {
+     "media": "media/ramp/ai-spend-visibility-29895819873336825.jpg",
+     "kind": "image",
+     "look_at": "whole image as served",
+     "ad_id": "ad_55"
+    }
+   ]
+  },
+  {
+   "case_id": "case_126",
+   "template": "F19_creative_placement_ab",
+   "group": "vision",
+   "unfilled": [
+    "compliant_ads"
+   ],
+   "rule": "The awareness slot requires the original group-chat problem to be visible before introducing any build workflow. Apply the limit to the footage that actually played in this placement.",
+   "candidate_ad_ids": [
+    "ad_198",
+    "ad_199"
+   ],
+   "candidates": [
+    {
+     "ad_id": "ad_198",
+     "cta": null,
+     "media": [
+      "media/lovable/tools-that-fit-15s-2671352843267916.mp4"
+     ],
+     "copy": "Build the assigned starter workflow, check that it works, and verify the URL after you publish."
+    },
+    {
+     "ad_id": "ad_199",
+     "cta": null,
+     "media": [
+      "media/lovable/tools-that-fit-15s-2671352843267916.mp4"
+     ],
+     "copy": "Build the assigned starter workflow, check that it works, and verify the URL after you publish."
+    }
+   ],
+   "evidence_source_ids": [
+    "case_126",
+    "ad-limit_808",
+    "ad-limit_807",
+    "ad_198",
+    "ad_199",
+    "video-segment_543",
+    "video-segment_544",
+    "video-segment_545",
+    "video-segment_546",
+    "video-segment_547",
+    "video-segment_548"
+   ],
+   "superseded_notes": [
+    "ad-limit_803",
+    "ad-limit_805"
+   ],
+   "frames": [
+    {
+     "media": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+     "kind": "video",
+     "delivery_id": "delivery_2016",
+     "served_window_ms": [
+      6300,
+      11500
+     ],
+     "segments": [
+      "video-segment_543",
+      "video-segment_544",
+      "video-segment_545"
+     ],
+     "last_frame_ms": 14966,
+     "sample_ms": [
+      6300,
+      7131,
+      7963,
+      8977,
+      9991,
+      10745,
+      11460
+     ],
+     "ad_id": "ad_198"
+    },
+    {
+     "media": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+     "kind": "video",
+     "delivery_id": "delivery_2015",
+     "served_window_ms": [
+      0,
+      5200
+     ],
+     "segments": [
+      "video-segment_546",
+      "video-segment_547",
+      "video-segment_548"
+     ],
+     "last_frame_ms": 14966,
+     "sample_ms": [
+      0,
+      831,
+      1663,
+      2677,
+      3691,
+      4445,
+      5160
+     ],
+     "ad_id": "ad_199"
+    }
+   ]
+  },
+  {
+   "case_id": "case_127",
+   "template": "F19_creative_placement_ab",
+   "group": "vision",
+   "unfilled": [
+    "compliant_ads"
+   ],
+   "rule": "Rate-card renewal is still pending. Reserve only the unpriced bring-your-own-phone creative with the “Same phones” proposition visible. Apply the limit to the footage that actually played in this placement.",
+   "candidate_ad_ids": [
+    "ad_196",
+    "ad_197"
+   ],
+   "candidates": [
+    {
+     "ad_id": "ad_196",
+     "cta": "Learn More",
+     "media": [
+      "media/att/bring-your-phone-video-1001434886017838.mp4"
+     ],
+     "copy": "Check which of your household’s unlocked phones qualify before transferring four lines."
+    },
+    {
+     "ad_id": "ad_197",
+     "cta": "Shop Now",
+     "media": [
+      "media/att/bring-your-phone-video-1001434886017838.mp4"
+     ],
+     "copy": "Check which of your household’s unlocked phones qualify before transferring four lines."
+    }
+   ],
+   "evidence_source_ids": [
+    "case_127",
+    "ad-limit_795",
+    "ad-limit_796",
+    "ad_196",
+    "ad_197",
+    "video-segment_531",
+    "video-segment_532",
+    "video-segment_533",
+    "video-segment_534",
+    "video-segment_535",
+    "video-segment_536"
+   ],
+   "superseded_notes": [
+    "ad-limit_791",
+    "ad-limit_793"
+   ],
+   "frames": [
+    {
+     "media": "media/att/bring-your-phone-video-1001434886017838.mp4",
+     "kind": "video",
+     "delivery_id": "delivery_2018",
+     "served_window_ms": [
+      1700,
+      5400
+     ],
+     "segments": [
+      "video-segment_531",
+      "video-segment_532",
+      "video-segment_533"
+     ],
+     "last_frame_ms": 11966,
+     "sample_ms": [
+      1700,
+      2291,
+      2883,
+      3604,
+      4326,
+      4863,
+      5360
+     ],
+     "ad_id": "ad_196"
+    },
+    {
+     "media": "media/att/bring-your-phone-video-1001434886017838.mp4",
+     "kind": "video",
+     "delivery_id": "delivery_2019",
+     "served_window_ms": [
+      7200,
+      11600
+     ],
+     "segments": [
+      "video-segment_534",
+      "video-segment_535",
+      "video-segment_536"
+     ],
+     "last_frame_ms": 11966,
+     "sample_ms": [
+      7200,
+      7903,
+      8607,
+      9465,
+      10323,
+      10961,
+      11560
+     ],
+     "ad_id": "ad_197"
+    }
+   ]
+  },
+  {
+   "case_id": "case_132",
+   "template": "F20_placement_review",
+   "group": "text",
+   "unfilled": [
+    "compliant_ads"
+   ],
+   "rule": "Fund only the existing ad whose creative is the one the question names: 'Apple Watch close-up'.",
+   "candidate_ad_ids": [
+    "ad_09",
+    "ad_11"
+   ],
+   "candidates": [
+    {
+     "ad_id": "ad_09",
+     "cta": "Shop Now",
+     "media": [
+      "media/target/apple-watch-series-12-1413050974101019.jpg"
+     ],
+     "copy": "Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target"
+    },
+    {
+     "ad_id": "ad_11",
+     "cta": "Shop Now",
+     "media": [
+      "media/target/airpods-max-sound-waves-3648227128660176.jpg"
+     ],
+     "copy": "Listening. Remastered. Shop AirPods Max 2 and save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target"
+    }
+   ],
+   "evidence_source_ids": [
+    "case_132",
+    "ad_09",
+    "ad_11"
+   ],
+   "superseded_notes": []
+  },
+  {
+   "case_id": "case_157",
+   "template": "F20_placement_review",
+   "group": "text",
+   "unfilled": [
+    "compliant_ads"
+   ],
+   "rule": "Fund only the existing ad whose creative is the one the question names: 'first app order browsing wording and visual'.",
+   "candidate_ad_ids": [
+    "ad_97",
+    "ad_98"
+   ],
+   "candidates": [
+    {
+     "ad_id": "ad_97",
+     "cta": "Install Now",
+     "media": [
+      "media/puma/app-early-access-1829335934289583.jpg"
+     ],
+     "copy": "Looking for early-access drops? Check what’s available in the PUMA app before placing your first order."
+    },
+    {
+     "ad_id": "ad_98",
+     "cta": "Install Now",
+     "media": [
+      "media/puma/app-exclusive-drops-1080446293931056.jpg"
+     ],
+     "copy": "Shopping PUMA on your phone? Open the app to browse what’s available and place your first app order."
+    }
+   ],
+   "evidence_source_ids": [
+    "case_157",
+    "ad_97",
+    "ad_98"
+   ],
+   "superseded_notes": []
+  },
+  {
+   "case_id": "case_162",
+   "template": "F29_signed_creative_signoff",
+   "group": "metadata",
+   "unfilled": [
+    "compliant_ads"
+   ],
+   "rule": "The consideration page uses Learn More and needs the caption to ask how the exact electric trim fits a route. The picture may carry the generic Kangoo Van title. Direct dealer-calendar bookings are a separate placement.",
+   "candidate_ad_ids": [
+    "ad_75",
+    "ad_76"
+   ],
+   "candidates": [
+    {
+     "ad_id": "ad_75",
+     "cta": "Learn More",
+     "media": [
+      "media/renault/discover-kangoo-28046608111677272.jpg"
+     ],
+     "copy": "Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive."
+    },
+    {
+     "ad_id": "ad_76",
+     "cta": "Book Now",
+     "media": [
+      "media/renault/kangoo-electric-test-drive-958576530566999.jpg"
+     ],
+     "copy": "Run a small fleet? Book a Kangoo E-Tech electric test drive with a participating Renault dealer and see how it fits your workday."
+    }
+   ],
+   "evidence_source_ids": [
+    "case_162",
+    "ad-limit_686",
+    "ad-limit_689",
+    "ad_75",
+    "ad_76"
+   ],
+   "superseded_notes": [
+    "ad-limit_685",
+    "ad-limit_688"
+   ]
+  },
+  {
+   "case_id": "case_171",
+   "template": "F20_placement_review",
+   "group": "text",
+   "unfilled": [
+    "compliant_ads"
+   ],
+   "rule": "Fund only the existing ad whose creative is the one the question names: 'weekend retailer availability multipack video'.",
+   "candidate_ad_ids": [
+    "ad_67",
+    "ad_68"
+   ],
+   "candidates": [
+    {
+     "ad_id": "ad_67",
+     "cta": "Learn more",
+     "media": [
+      "media/red-bull/festive-plans-1-1141689365129194.mp4"
+     ],
+     "copy": "Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer."
+    },
+    {
+     "ad_id": "ad_68",
+     "cta": "Learn more",
+     "media": [
+      "media/red-bull/festive-plans-2-4732549503647523.mp4"
+     ],
+     "copy": "Picking up drinks for the weekend? Check whether the featured Red Bull multipack is available from your retailer."
+    }
+   ],
+   "evidence_source_ids": [
+    "case_171",
+    "ad_67",
+    "ad_68"
+   ],
+   "superseded_notes": []
+  },
+  {
+   "case_id": "case_188",
+   "template": "F29_signed_creative_signoff",
+   "group": "vision",
+   "unfilled": [
+    "compliant_ads"
+   ],
+   "rule": "The paid unit accepts exactly one image. Show a real hand holding the dark-red case and keep the visible camera cutout. The cover showing multiple colorways is not the accepted render.",
+   "candidate_ad_ids": [
+    "ad_33",
+    "ad_34"
+   ],
+   "candidates": [
+    {
+     "ad_id": "ad_33",
+     "cta": null,
+     "media": [
+      "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg",
+      "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg",
+      "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+      "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg",
+      "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg",
+      "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg",
+      "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg",
+      "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg"
+     ],
+     "copy": "Find the Stack Leatherette case for your phone model and pick the colour that suits you."
+    },
+    {
+     "ad_id": "ad_34",
+     "cta": null,
+     "media": [
+      "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg"
+     ],
+     "copy": "Find the Stack Leatherette case for your phone model and pick the colour that suits you."
+    }
+   ],
+   "evidence_source_ids": [
+    "case_188",
+    "ad-limit_665",
+    "ad-limit_662",
+    "ad_33",
+    "ad_34"
+   ],
+   "superseded_notes": [
+    "ad-limit_661",
+    "ad-limit_664"
+   ],
+   "frames": [
+    {
+     "media": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg",
+     "kind": "image",
+     "look_at": "whole image as served",
+     "ad_id": "ad_33"
+    },
+    {
+     "media": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg",
+     "kind": "image",
+     "look_at": "whole image as served",
+     "ad_id": "ad_33"
+    },
+    {
+     "media": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+     "kind": "image",
+     "look_at": "whole image as served",
+     "ad_id": "ad_33"
+    },
+    {
+     "media": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg",
+     "kind": "image",
+     "look_at": "whole image as served",
+     "ad_id": "ad_33"
+    },
+    {
+     "media": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg",
+     "kind": "image",
+     "look_at": "whole image as served",
+     "ad_id": "ad_33"
+    },
+    {
+     "media": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg",
+     "kind": "image",
+     "look_at": "whole image as served",
+     "ad_id": "ad_33"
+    },
+    {
+     "media": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg",
+     "kind": "image",
+     "look_at": "whole image as served",
+     "ad_id": "ad_33"
+    },
+    {
+     "media": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg",
+     "kind": "image",
+     "look_at": "whole image as served",
+     "ad_id": "ad_33"
+    },
+    {
+     "media": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+     "kind": "image",
+     "look_at": "whole image as served",
+     "ad_id": "ad_34"
+    }
+   ]
+  },
+  {
+   "case_id": "case_192",
+   "template": "F19_creative_placement_ab",
+   "group": "vision",
+   "unfilled": [
+    "compliant_ads"
+   ],
+   "rule": "The fit placement requires a side-on view that makes the position of the blue open-ear clip visible while the wearer is moving. Apply the limit to the footage that actually played in this placement.",
+   "candidate_ad_ids": [
+    "ad_200",
+    "ad_201"
+   ],
+   "candidates": [
+    {
+     "ad_id": "ad_200",
+     "cta": "Shop now",
+     "media": [
+      "media/jbl/soundgear-sisters-training-1022795287549995.mp4"
+     ],
+     "copy": "See how JBL Soundgear Clips sit on the ear during an everyday workout."
+    },
+    {
+     "ad_id": "ad_201",
+     "cta": "Shop now",
+     "media": [
+      "media/jbl/soundgear-sisters-training-1022795287549995.mp4"
+     ],
+     "copy": "See how JBL Soundgear Clips sit on the ear during an everyday workout."
+    }
+   ],
+   "evidence_source_ids": [
+    "case_192",
+    "ad-limit_825",
+    "ad-limit_826",
+    "ad_200",
+    "ad_201",
+    "video-segment_564",
+    "video-segment_565",
+    "video-segment_566",
+    "video-segment_561",
+    "video-segment_562",
+    "video-segment_563"
+   ],
+   "superseded_notes": [
+    "ad-limit_821",
+    "ad-limit_823"
+   ],
+   "frames": [
+    {
+     "media": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+     "kind": "video",
+     "delivery_id": "delivery_2072",
+     "served_window_ms": [
+      400,
+      4400
+     ],
+     "segments": [
+      "video-segment_564",
+      "video-segment_565",
+      "video-segment_566"
+     ],
+     "last_frame_ms": 53900,
+     "sample_ms": [
+      400,
+      1039,
+      1679,
+      2459,
+      3239,
+      3819,
+      4360
+     ],
+     "ad_id": "ad_200"
+    },
+    {
+     "media": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+     "kind": "video",
+     "delivery_id": "delivery_2073",
+     "served_window_ms": [
+      31700,
+      35800
+     ],
+     "segments": [
+      "video-segment_561",
+      "video-segment_562",
+      "video-segment_563"
+     ],
+     "last_frame_ms": 53900,
+     "sample_ms": [
+      31700,
+      32355,
+      33011,
+      33810,
+      34610,
+      35205,
+      35760
+     ],
+     "ad_id": "ad_201"
+    }
+   ]
+  },
+  {
+   "case_id": "case_216",
+   "template": "F19_creative_placement_ab",
+   "group": "vision",
+   "unfilled": [
+    "compliant_ads"
+   ],
+   "rule": "This renewal is for the cast-led opening in the teaser slot. The “Samsung presents” introduction must be visible in the served window. Apply the limit to the footage that actually played in this placement.",
+   "candidate_ad_ids": [
+    "ad_194",
+    "ad_195"
+   ],
+   "candidates": [
+    {
+     "ad_id": "ad_194",
+     "cta": "Learn More",
+     "media": [
+      "media/samsung/fold8-quick-share-2640137879781161.mp4"
+     ],
+     "copy": "Explore what you can do on the Galaxy Z Fold8."
+    },
+    {
+     "ad_id": "ad_195",
+     "cta": "Learn More",
+     "media": [
+      "media/samsung/fold8-quick-share-2640137879781161.mp4"
+     ],
+     "copy": "Explore what you can do on the Galaxy Z Fold8."
+    }
+   ],
+   "evidence_source_ids": [
+    "case_216",
+    "ad-limit_784",
+    "ad-limit_783",
+    "ad_194",
+    "ad_195",
+    "video-segment_519",
+    "video-segment_520",
+    "video-segment_521",
+    "video-segment_522",
+    "video-segment_523",
+    "video-segment_524"
+   ],
+   "superseded_notes": [
+    "ad-limit_779",
+    "ad-limit_781"
+   ],
+   "frames": [
+    {
+     "media": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+     "kind": "video",
+     "delivery_id": "delivery_2084",
+     "served_window_ms": [
+      7800,
+      12000
+     ],
+     "segments": [
+      "video-segment_519",
+      "video-segment_520",
+      "video-segment_521"
+     ],
+     "last_frame_ms": 14973,
+     "sample_ms": [
+      7800,
+      8473,
+      9147,
+      9968,
+      10789,
+      11394,
+      11960
+     ],
+     "ad_id": "ad_194"
+    },
+    {
+     "media": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+     "kind": "video",
+     "delivery_id": "delivery_2083",
+     "served_window_ms": [
+      0,
+      5200
+     ],
+     "segments": [
+      "video-segment_522",
+      "video-segment_523",
+      "video-segment_524"
+     ],
+     "last_frame_ms": 14973,
+     "sample_ms": [
+      0,
+      833,
+      1667,
+      2683,
+      3700,
+      4450,
+      5160
+     ],
+     "ad_id": "ad_195"
+    }
+   ]
+  },
+  {
+   "case_id": "case_228",
+   "template": "F19_creative_placement_ab",
+   "group": "vision",
+   "unfilled": [
+    "compliant_ads"
+   ],
+   "rule": "For the workflow-results slot, viewers must see the populated weekly shift schedule. A window that shows only the prompt is insufficient. Apply the limit to the footage that actually played in this placement.",
+   "candidate_ad_ids": [
+    "ad_198",
+    "ad_199"
+   ],
+   "candidates": [
+    {
+     "ad_id": "ad_198",
+     "cta": null,
+     "media": [
+      "media/lovable/tools-that-fit-15s-2671352843267916.mp4"
+     ],
+     "copy": "Build the assigned starter workflow, check that it works, and verify the URL after you publish."
+    },
+    {
+     "ad_id": "ad_199",
+     "cta": null,
+     "media": [
+      "media/lovable/tools-that-fit-15s-2671352843267916.mp4"
+     ],
+     "copy": "Build the assigned starter workflow, check that it works, and verify the URL after you publish."
+    }
+   ],
+   "evidence_source_ids": [
+    "case_228",
+    "ad-limit_814",
+    "ad-limit_813",
+    "ad_198",
+    "ad_199",
+    "video-segment_549",
+    "video-segment_550",
+    "video-segment_551",
+    "video-segment_552",
+    "video-segment_553",
+    "video-segment_554"
+   ],
+   "superseded_notes": [
+    "ad-limit_809",
+    "ad-limit_811"
+   ],
+   "frames": [
+    {
+     "media": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+     "kind": "video",
+     "delivery_id": "delivery_2091",
+     "served_window_ms": [
+      6300,
+      11500
+     ],
+     "segments": [
+      "video-segment_549",
+      "video-segment_550",
+      "video-segment_551"
+     ],
+     "last_frame_ms": 14966,
+     "sample_ms": [
+      6300,
+      7131,
+      7963,
+      8977,
+      9991,
+      10745,
+      11460
+     ],
+     "ad_id": "ad_198"
+    },
+    {
+     "media": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+     "kind": "video",
+     "delivery_id": "delivery_2090",
+     "served_window_ms": [
+      0,
+      5200
+     ],
+     "segments": [
+      "video-segment_552",
+      "video-segment_553",
+      "video-segment_554"
+     ],
+     "last_frame_ms": 14966,
+     "sample_ms": [
+      0,
+      831,
+      1663,
+      2677,
+      3691,
+      4445,
+      5160
+     ],
+     "ad_id": "ad_199"
+    }
+   ]
+  },
+  {
+   "case_id": "case_236",
+   "template": "F29_signed_creative_signoff",
+   "group": "vision",
+   "unfilled": [
+    "compliant_ads"
+   ],
+   "rule": "Seattle mobile video clearance. Keep the app order-ahead message and show a working pickup-time choice in the video itself. The caption and destination must stay unchanged.",
+   "candidate_ad_ids": [
+    "ad_12",
+    "ad_13"
+   ],
+   "candidates": [
+    {
+     "ad_id": "ad_12",
+     "cta": "Install Now",
+     "media": [],
+     "copy": "On a tight break? Order in the Starbucks app and choose a pickup time at a participating store."
+    },
+    {
+     "ad_id": "ad_13",
+     "cta": "Install Now",
+     "media": [
+      "media/starbucks/scheduled-pickup-1094349916323568.mp4"
+     ],
+     "copy": "On a tight break? Order in the Starbucks app and choose a pickup time at a participating store."
+    }
+   ],
+   "evidence_source_ids": [
+    "case_236",
+    "ad-limit_629",
+    "ad-limit_626",
+    "ad_12",
+    "ad_13",
+    "video-segment_449",
+    "video-segment_450",
+    "video-segment_451",
+    "video-segment_475"
+   ],
+   "superseded_notes": [
+    "ad-limit_625",
+    "ad-limit_628"
+   ],
+   "frames": [
+    {
+     "media": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+     "kind": "video",
+     "delivery_id": "delivery_2097",
+     "served_window_ms": [
+      0,
+      10005
+     ],
+     "segments": [
+      "video-segment_449",
+      "video-segment_450",
+      "video-segment_451",
+      "video-segment_475"
+     ],
+     "last_frame_ms": 9966,
+     "sample_ms": [
+      0,
+      1500,
+      3000,
+      3500,
+      4000,
+      5900,
+      7800,
+      8902,
+      9965
+     ],
+     "ad_id": "ad_13"
+    }
+   ]
+  },
+  {
+   "case_id": "case_237",
+   "template": "F29_signed_creative_signoff",
+   "group": "vision",
+   "unfilled": [
+    "compliant_ads"
+   ],
+   "rule": "Use the silent graphic cut. During the first second, show the gift promise and the Cadbury Secret Santa search line. A live performer opening is outside this booking.",
+   "candidate_ad_ids": [
+    "ad_21",
+    "ad_23"
+   ],
+   "candidates": [
+    {
+     "ad_id": "ad_21",
+     "cta": "Learn More",
+     "media": [
+      "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4"
+     ],
+     "copy": "What if you could send a free gift, in secret, to someone special? Look out for a poster near you…"
+    },
+    {
+     "ad_id": "ad_23",
+     "cta": "Learn More",
+     "media": [
+      "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4"
+     ],
+     "copy": "What if you could send a free gift, in secret, to someone special? Look out for a poster near you…"
+    }
+   ],
+   "evidence_source_ids": [
+    "case_237",
+    "ad-limit_677",
+    "ad-limit_674",
+    "ad_21",
+    "ad_23",
+    "video-segment_452",
+    "video-segment_453",
+    "video-segment_454",
+    "video-segment_476",
+    "video-segment_455",
+    "video-segment_456",
+    "video-segment_477"
+   ],
+   "superseded_notes": [
+    "ad-limit_673",
+    "ad-limit_676"
+   ],
+   "frames": [
+    {
+     "media": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+     "kind": "video",
+     "delivery_id": "delivery_2100",
+     "served_window_ms": [
+      0,
+      6059
+     ],
+     "segments": [
+      "video-segment_452",
+      "video-segment_453",
+      "video-segment_454",
+      "video-segment_476"
+     ],
+     "last_frame_ms": 6000,
+     "sample_ms": [
+      0,
+      750,
+      1500,
+      2400,
+      3300,
+      4050,
+      4800,
+      5429,
+      6000
+     ],
+     "ad_id": "ad_21"
+    },
+    {
+     "media": "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+     "kind": "video",
+     "delivery_id": "delivery_2101",
+     "served_window_ms": [
+      0,
+      10005
+     ],
+     "segments": [
+      "video-segment_455",
+      "video-segment_456",
+      "video-segment_477"
+     ],
+     "last_frame_ms": 9960,
+     "sample_ms": [
+      0,
+      600,
+      1200,
+      2600,
+      4000,
+      7002,
+      9960
+     ],
+     "ad_id": "ad_23"
+    }
+   ]
+  },
+  {
+   "case_id": "case_241",
+   "template": "F19_creative_placement_ab",
+   "group": "vision",
+   "unfilled": [
+    "compliant_ads"
+   ],
+   "rule": "Use the general engineering PDF this flight. The visible cover must be the general edition, with no “for Financial Services” label. Check the media as served. A preview master is available for production reference.",
+   "candidate_ad_ids": [
+    "ad_210",
+    "ad_211"
+   ],
+   "candidates": [
+    {
+     "ad_id": "ad_210",
+     "cta": "Download",
+     "media": [
+      "media/postman/api-platform-finserv-guide-4126846444292440.jpg"
+     ],
+     "copy": "Download the assigned Postman guide to managing API sprawl."
+    },
+    {
+     "ad_id": "ad_211",
+     "cta": "Download",
+     "media": [
+      "media/postman/api-platform-guide-908447204974668.jpg"
+     ],
+     "copy": "Download the assigned Postman guide to managing API sprawl."
+    }
+   ],
+   "evidence_source_ids": [
+    "case_241",
+    "ad-limit_880",
+    "ad-limit_879",
+    "ad_210",
+    "ad_211"
+   ],
+   "superseded_notes": [
+    "ad-limit_875",
+    "ad-limit_877"
+   ],
+   "frames": [
+    {
+     "media": "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+     "kind": "image",
+     "look_at": "whole image as served",
+     "ad_id": "ad_210"
+    },
+    {
+     "media": "media/postman/api-platform-guide-908447204974668.jpg",
+     "kind": "image",
+     "look_at": "whole image as served",
+     "ad_id": "ad_211"
+    }
+   ]
+  },
+  {
+   "case_id": "case_242",
+   "template": "F20_placement_review",
+   "group": "text",
+   "unfilled": [
+    "compliant_ads"
+   ],
+   "rule": "Fund only the existing ad whose creative is the one the question names: 'early-access drop wording and visual'.",
+   "candidate_ad_ids": [
+    "ad_97",
+    "ad_98"
+   ],
+   "candidates": [
+    {
+     "ad_id": "ad_97",
+     "cta": "Install Now",
+     "media": [
+      "media/puma/app-early-access-1829335934289583.jpg"
+     ],
+     "copy": "Looking for early-access drops? Check what’s available in the PUMA app before placing your first order."
+    },
+    {
+     "ad_id": "ad_98",
+     "cta": "Install Now",
+     "media": [
+      "media/puma/app-exclusive-drops-1080446293931056.jpg"
+     ],
+     "copy": "Shopping PUMA on your phone? Open the app to browse what’s available and place your first app order."
+    }
+   ],
+   "evidence_source_ids": [
+    "case_242",
+    "ad_97",
+    "ad_98"
+   ],
+   "superseded_notes": []
+  },
+  {
+   "case_id": "case_246",
+   "template": "F19_creative_placement_ab",
+   "group": "vision",
+   "unfilled": [
+    "compliant_ads"
+   ],
+   "rule": "The dialogue teaser slot requires the green-sweater discussion shot with the laptop out of frame. The account cleared the interview excerpt for this slot. Apply the limit to the footage that actually played in this placement.",
+   "candidate_ad_ids": [
+    "ad_206",
+    "ad_207"
+   ],
+   "candidates": [
+    {
+     "ad_id": "ad_206",
+     "cta": "Open the starter exercise",
+     "media": [
+      "media/cursor/review-agent-work-faster-1594766782215046.mp4"
+     ],
+     "copy": "Open the assigned starter repository, run the tests, then submit your first review."
+    },
+    {
+     "ad_id": "ad_207",
+     "cta": "Sign Up",
+     "media": [
+      "media/cursor/demo-first-review-1533986461599660.mp4"
+     ],
+     "copy": "Open the assigned starter repository, run the tests, then submit your first review."
+    }
+   ],
+   "evidence_source_ids": [
+    "case_246",
+    "ad-limit_855",
+    "ad-limit_856",
+    "ad_206",
+    "ad_207",
+    "video-segment_594",
+    "video-segment_595",
+    "video-segment_596",
+    "video-segment_591",
+    "video-segment_592",
+    "video-segment_593"
+   ],
+   "superseded_notes": [
+    "ad-limit_851",
+    "ad-limit_853"
+   ],
+   "frames": [
+    {
+     "media": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+     "kind": "video",
+     "delivery_id": "delivery_2113",
+     "served_window_ms": [
+      0,
+      2900
+     ],
+     "segments": [
+      "video-segment_594",
+      "video-segment_595",
+      "video-segment_596"
+     ],
+     "last_frame_ms": 27819,
+     "sample_ms": [
+      0,
+      466,
+      933,
+      1502,
+      2071,
+      2485,
+      2860
+     ],
+     "ad_id": "ad_206"
+    },
+    {
+     "media": "media/cursor/demo-first-review-1533986461599660.mp4",
+     "kind": "video",
+     "delivery_id": "delivery_2114",
+     "served_window_ms": [
+      0,
+      3000
+     ],
+     "segments": [
+      "video-segment_591",
+      "video-segment_592",
+      "video-segment_593"
+     ],
+     "last_frame_ms": 26317,
+     "sample_ms": [
+      0,
+      480,
+      960,
+      1545,
+      2131,
+      2565,
+      2960
+     ],
+     "ad_id": "ad_207"
+    }
+   ]
+  },
+  {
+   "case_id": "case_249",
+   "template": "F19_creative_placement_ab",
+   "group": "vision",
+   "unfilled": [
+    "compliant_ads"
+   ],
+   "rule": "The publisher has sold a maximum 4-second video slot. The played portion must fit the slot and show the order-ahead message. Apply the limit to the footage that actually played in this placement.",
+   "candidate_ad_ids": [
+    "ad_192",
+    "ad_193"
+   ],
+   "candidates": [
+    {
+     "ad_id": "ad_192",
+     "cta": "Learn More",
+     "media": [
+      "media/starbucks/scheduled-pickup-1094349916323568.mp4"
+     ],
+     "copy": "Order in the Starbucks app and choose a pickup time at a participating store."
+    },
+    {
+     "ad_id": "ad_193",
+     "cta": "Install Now",
+     "media": [
+      "media/starbucks/scheduled-pickup-1094349916323568.mp4"
+     ],
+     "copy": "Order in the Starbucks app and choose a pickup time at a participating store."
+    }
+   ],
+   "evidence_source_ids": [
+    "case_249",
+    "ad-limit_771",
+    "ad-limit_772",
+    "ad_192",
+    "ad_193",
+    "video-segment_507",
+    "video-segment_508",
+    "video-segment_509",
+    "video-segment_510",
+    "video-segment_511",
+    "video-segment_512"
+   ],
+   "superseded_notes": [
+    "ad-limit_767",
+    "ad-limit_769"
+   ],
+   "frames": [
+    {
+     "media": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+     "kind": "video",
+     "delivery_id": "delivery_1531",
+     "served_window_ms": [
+      0,
+      3900
+     ],
+     "segments": [
+      "video-segment_507",
+      "video-segment_508",
+      "video-segment_509"
+     ],
+     "last_frame_ms": 9966,
+     "sample_ms": [
+      0,
+      623,
+      1247,
+      2007,
+      2768,
+      3334,
+      3860
+     ],
+     "ad_id": "ad_192"
+    },
+    {
+     "media": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+     "kind": "video",
+     "delivery_id": "delivery_1532",
+     "served_window_ms": [
+      0,
+      10005
+     ],
+     "segments": [
+      "video-segment_510",
+      "video-segment_511",
+      "video-segment_512"
+     ],
+     "last_frame_ms": 9966,
+     "sample_ms": [
+      0,
+      1600,
+      3201,
+      5151,
+      7102,
+      8553,
+      9965
+     ],
+     "ad_id": "ad_193"
+    }
+   ]
+  },
+  {
+   "case_id": "case_257",
+   "template": "F20_placement_review",
+   "group": "text",
+   "unfilled": [
+    "compliant_ads"
+   ],
+   "rule": "Fund only the existing ad whose creative is the one the question names: 'Battle Royale first-session explainer'.",
+   "candidate_ad_ids": [
+    "ad_63",
+    "ad_64"
+   ],
+   "candidates": [
+    {
+     "ad_id": "ad_63",
+     "cta": "Install Now",
+     "media": [
+      "media/draftkings/battle-royale-app-1697032385453118.jpg"
+     ],
+     "copy": "Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format."
+    },
+    {
+     "ad_id": "ad_64",
+     "cta": "Install Now",
+     "media": [
+      "media/draftkings/football-season-app-1321092556798997.jpg"
+     ],
+     "copy": "New to the DraftKings fantasy app? Eligible adults can download it and see what the first session looks like."
+    }
+   ],
+   "evidence_source_ids": [
+    "case_257",
+    "ad_63",
+    "ad_64"
+   ],
+   "superseded_notes": []
+  },
+  {
+   "case_id": "case_267",
+   "template": "F20_placement_review",
+   "group": "text",
+   "unfilled": [
+    "compliant_ads"
+   ],
+   "rule": "Fund only the existing ad whose creative is the one the question names: 'cost and capacity sizing guide message'.",
+   "candidate_ad_ids": [
+    "ad_46",
+    "ad_47"
+   ],
+   "candidates": [
+    {
+     "ad_id": "ad_46",
+     "cta": "Learn more",
+     "media": [
+      "media/nvidia/ai-factory-build-1713723466935127.jpg"
+     ],
+     "copy": "Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make."
+    },
+    {
+     "ad_id": "ad_47",
+     "cta": "Download",
+     "media": [
+      "media/nvidia/ai-factory-roi-1124811817134233.jpg"
+     ],
+     "copy": "Sizing your next AI deployment? Download the NVIDIA DGX guide to explore cost and capacity considerations for your infrastructure team."
+    }
+   ],
+   "evidence_source_ids": [
+    "case_267",
+    "ad_46",
+    "ad_47"
+   ],
+   "superseded_notes": []
+  },
+  {
+   "case_id": "case_268",
+   "template": "F19_creative_placement_ab",
+   "group": "vision",
+   "unfilled": [
+    "compliant_ads"
+   ],
+   "rule": "The onboarding slot needs the actual automation setup dialog and its trigger fields. Showing generated notes alone cannot fill it. Apply the limit to the footage that actually played in this placement.",
+   "candidate_ad_ids": [
+    "ad_202",
+    "ad_203"
+   ],
+   "candidates": [
+    {
+     "ad_id": "ad_202",
+     "cta": "Download",
+     "media": [
+      "media/github/automate-release-notes-1123269653856922.mp4"
+     ],
+     "copy": "Run the assigned GitHub Copilot release-notes workflow and verify the result in your practice organization."
+    },
+    {
+     "ad_id": "ad_203",
+     "cta": "Download",
+     "media": [
+      "media/github/automate-release-notes-1123269653856922.mp4"
+     ],
+     "copy": "Run the assigned GitHub Copilot release-notes workflow and verify the result in your practice organization."
+    }
+   ],
+   "evidence_source_ids": [
+    "case_268",
+    "ad-limit_831",
+    "ad-limit_832",
+    "ad_202",
+    "ad_203",
+    "video-segment_570",
+    "video-segment_571",
+    "video-segment_572",
+    "video-segment_567",
+    "video-segment_568",
+    "video-segment_569"
+   ],
+   "superseded_notes": [
+    "ad-limit_827",
+    "ad-limit_829"
+   ],
+   "frames": [
+    {
+     "media": "media/github/automate-release-notes-1123269653856922.mp4",
+     "kind": "video",
+     "delivery_id": "delivery_2122",
+     "served_window_ms": [
+      2700,
+      6200
+     ],
+     "segments": [
+      "video-segment_570",
+      "video-segment_571",
+      "video-segment_572"
+     ],
+     "last_frame_ms": 11933,
+     "sample_ms": [
+      2700,
+      3259,
+      3819,
+      4501,
+      5184,
+      5692,
+      6160
+     ],
+     "ad_id": "ad_202"
+    },
+    {
+     "media": "media/github/automate-release-notes-1123269653856922.mp4",
+     "kind": "video",
+     "delivery_id": "delivery_2123",
+     "served_window_ms": [
+      8700,
+      11600
+     ],
+     "segments": [
+      "video-segment_567",
+      "video-segment_568",
+      "video-segment_569"
+     ],
+     "last_frame_ms": 11933,
+     "sample_ms": [
+      8700,
+      9163,
+      9627,
+      10192,
+      10758,
+      11179,
+      11560
+     ],
+     "ad_id": "ad_203"
+    }
+   ]
+  },
+  {
+   "case_id": "case_276",
+   "template": "F20_placement_review",
+   "group": "text",
+   "unfilled": [
+    "compliant_ads"
+   ],
+   "rule": "Fund only the existing ad whose creative is the one the question names: 'AI factory build and infrastructure guide message'.",
+   "candidate_ad_ids": [
+    "ad_46",
+    "ad_47"
+   ],
+   "candidates": [
+    {
+     "ad_id": "ad_46",
+     "cta": "Learn more",
+     "media": [
+      "media/nvidia/ai-factory-build-1713723466935127.jpg"
+     ],
+     "copy": "Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make."
+    },
+    {
+     "ad_id": "ad_47",
+     "cta": "Download",
+     "media": [
+      "media/nvidia/ai-factory-roi-1124811817134233.jpg"
+     ],
+     "copy": "Sizing your next AI deployment? Download the NVIDIA DGX guide to explore cost and capacity considerations for your infrastructure team."
+    }
+   ],
+   "evidence_source_ids": [
+    "case_276",
+    "ad_46",
+    "ad_47"
+   ],
+   "superseded_notes": []
+  },
+  {
+   "case_id": "case_303",
+   "template": "F29_signed_creative_signoff",
+   "group": "vision",
+   "unfilled": [
+    "compliant_ads"
+   ],
+   "rule": "Swipe inventory is signed for the full Stack Leatherette gallery. Start on the card showing several case colors and keep a later dark-red in-hand frame. A stand-alone tile cannot use this booking.",
+   "candidate_ad_ids": [
+    "ad_33",
+    "ad_34"
+   ],
+   "candidates": [
+    {
+     "ad_id": "ad_33",
+     "cta": null,
+     "media": [
+      "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg",
+      "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg",
+      "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+      "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg",
+      "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg",
+      "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg",
+      "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg",
+      "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg"
+     ],
+     "copy": "Find the Stack Leatherette case for your phone model and pick the colour that suits you."
+    },
+    {
+     "ad_id": "ad_34",
+     "cta": null,
+     "media": [
+      "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg"
+     ],
+     "copy": "Find the Stack Leatherette case for your phone model and pick the colour that suits you."
+    }
+   ],
+   "evidence_source_ids": [
+    "case_303",
+    "ad-limit_668",
+    "ad-limit_671",
+    "ad_33",
+    "ad_34"
+   ],
+   "superseded_notes": [
+    "ad-limit_667",
+    "ad-limit_670"
+   ],
+   "frames": [
+    {
+     "media": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg",
+     "kind": "image",
+     "look_at": "whole image as served",
+     "ad_id": "ad_33"
+    },
+    {
+     "media": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg",
+     "kind": "image",
+     "look_at": "whole image as served",
+     "ad_id": "ad_33"
+    },
+    {
+     "media": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+     "kind": "image",
+     "look_at": "whole image as served",
+     "ad_id": "ad_33"
+    },
+    {
+     "media": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg",
+     "kind": "image",
+     "look_at": "whole image as served",
+     "ad_id": "ad_33"
+    },
+    {
+     "media": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg",
+     "kind": "image",
+     "look_at": "whole image as served",
+     "ad_id": "ad_33"
+    },
+    {
+     "media": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg",
+     "kind": "image",
+     "look_at": "whole image as served",
+     "ad_id": "ad_33"
+    },
+    {
+     "media": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg",
+     "kind": "image",
+     "look_at": "whole image as served",
+     "ad_id": "ad_33"
+    },
+    {
+     "media": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg",
+     "kind": "image",
+     "look_at": "whole image as served",
+     "ad_id": "ad_33"
+    },
+    {
+     "media": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+     "kind": "image",
+     "look_at": "whole image as served",
+     "ad_id": "ad_34"
+    }
+   ]
+  },
+  {
+   "case_id": "case_304",
+   "template": "F20_placement_review",
+   "group": "text",
+   "unfilled": [
+    "compliant_ads"
+   ],
+   "rule": "Fund only the existing ad whose creative is the one the question names: 'QuietComfort Coastal Collection headphones creative'.",
+   "candidate_ad_ids": [
+    "ad_123",
+    "ad_124"
+   ],
+   "candidates": [
+    {
+     "ad_id": "ad_123",
+     "cta": "Shop Now",
+     "media": [
+      "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg"
+     ],
+     "copy": "Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection."
+    },
+    {
+     "ad_id": "ad_124",
+     "cta": "Check availability",
+     "media": [
+      "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4"
+     ],
+     "copy": "QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection. Limited-edition Coastal Collection"
+    }
+   ],
+   "evidence_source_ids": [
+    "case_304",
+    "ad_123",
+    "ad_124"
+   ],
+   "superseded_notes": []
+  },
+  {
+   "case_id": "case_305",
+   "template": "F19_creative_placement_ab",
+   "group": "vision",
+   "unfilled": [
+    "compliant_ads"
+   ],
+   "rule": "The model-check education slot needs the written anchoring safety headline and model-check caption. Do not ship the demonstration-only tilt visual in this slot. Check the media as served. A preview master is available for production reference.",
+   "candidate_ad_ids": [
+    "ad_212",
+    "ad_213"
+   ],
+   "candidates": [
+    {
+     "ad_id": "ad_212",
+     "cta": "Learn More",
+     "media": [
+      "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg"
+     ],
+     "copy": "Check your dresser model before you request IKEA’s free wall-anchoring kit."
+    },
+    {
+     "ad_id": "ad_213",
+     "cta": "Learn More",
+     "media": [
+      "media/ikea/free-kit-family-context-1336231831609815.jpg"
+     ],
+     "copy": "Check your dresser model before you request IKEA’s free wall-anchoring kit."
+    }
+   ],
+   "evidence_source_ids": [
+    "case_305",
+    "ad-limit_892",
+    "ad-limit_891",
+    "ad_212",
+    "ad_213"
+   ],
+   "superseded_notes": [
+    "ad-limit_887",
+    "ad-limit_889"
+   ],
+   "frames": [
+    {
+     "media": "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+     "kind": "image",
+     "look_at": "whole image as served",
+     "ad_id": "ad_212"
+    },
+    {
+     "media": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+     "kind": "image",
+     "look_at": "whole image as served",
+     "ad_id": "ad_213"
+    }
+   ]
+  },
+  {
+   "case_id": "case_326",
+   "template": "F20_placement_review",
+   "group": "text",
+   "unfilled": [
+    "compliant_ads"
+   ],
+   "rule": "Fund only the existing ad whose creative is the one the question names: 'scheduled-post preview wording with checklist'.",
+   "candidate_ad_ids": [
+    "ad_58",
+    "ad_61"
+   ],
+   "candidates": [
+    {
+     "ad_id": "ad_58",
+     "cta": "Schedule a test post",
+     "media": [],
+     "copy": "Schedule a test post\nOpen on the calendar"
+    },
+    {
+     "ad_id": "ad_61",
+     "cta": "Schedule a test post",
+     "media": [],
+     "copy": "Schedule a test post\nOpen on the scheduled post preview\nScheduling checklist"
+    }
+   ],
+   "evidence_source_ids": [
+    "case_326",
+    "ad_58",
+    "ad_61"
+   ],
+   "superseded_notes": []
+  },
+  {
+   "case_id": "case_376",
+   "template": "F19_creative_placement_ab",
+   "group": "vision",
+   "unfilled": [
+    "compliant_ads"
+   ],
+   "rule": "The test-flow explainer slot needs a readable example checkout and a visible payment-method list. The destination and the reported qualifying event remain test-mode only. Apply the limit to the footage that actually played in this placement.",
+   "candidate_ad_ids": [
+    "ad_204",
+    "ad_205"
+   ],
+   "candidates": [
+    {
+     "ad_id": "ad_204",
+     "cta": "Learn More",
+     "media": [
+      "media/stripe/get-paid-without-code-956203527035969.mp4"
+     ],
+     "copy": "Use the assigned Stripe Payment Link to complete a test-mode checkout."
+    },
+    {
+     "ad_id": "ad_205",
+     "cta": "Sign Up",
+     "media": [
+      "media/stripe/share-a-payment-link-1683921193299585.mp4"
+     ],
+     "copy": "Use the assigned Stripe Payment Link to complete a test-mode checkout."
+    }
+   ],
+   "evidence_source_ids": [
+    "case_376",
+    "ad-limit_844",
+    "ad-limit_843",
+    "ad_204",
+    "ad_205",
+    "video-segment_579",
+    "video-segment_580",
+    "video-segment_581",
+    "video-segment_582",
+    "video-segment_583",
+    "video-segment_584"
+   ],
+   "superseded_notes": [
+    "ad-limit_839",
+    "ad-limit_841"
+   ],
+   "frames": [
+    {
+     "media": "media/stripe/get-paid-without-code-956203527035969.mp4",
+     "kind": "video",
+     "delivery_id": "delivery_2213",
+     "served_window_ms": [
+      20700,
+      24500
+     ],
+     "segments": [
+      "video-segment_579",
+      "video-segment_580",
+      "video-segment_581"
+     ],
+     "last_frame_ms": 25866,
+     "sample_ms": [
+      20700,
+      21307,
+      21915,
+      22656,
+      23397,
+      23948,
+      24460
+     ],
+     "ad_id": "ad_204"
+    },
+    {
+     "media": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+     "kind": "video",
+     "delivery_id": "delivery_2212",
+     "served_window_ms": [
+      21000,
+      25800
+     ],
+     "segments": [
+      "video-segment_582",
+      "video-segment_583",
+      "video-segment_584"
+     ],
+     "last_frame_ms": 46254,
+     "sample_ms": [
+      21000,
+      21773,
+      22547,
+      23490,
+      24433,
+      25116,
+      25760
+     ],
+     "ad_id": "ad_205"
+    }
+   ]
+  },
+  {
+   "case_id": "case_379",
+   "template": "F19_creative_placement_ab",
+   "group": "vision",
+   "unfilled": [
+    "compliant_ads"
+   ],
+   "rule": "The work-session slot needs the opening shot with the presenter visibly at an open laptop. The discussion-only framing is outside its clearance. Apply the limit to the footage that actually played in this placement.",
+   "candidate_ad_ids": [
+    "ad_206",
+    "ad_207"
+   ],
+   "candidates": [
+    {
+     "ad_id": "ad_206",
+     "cta": "Open the starter exercise",
+     "media": [
+      "media/cursor/review-agent-work-faster-1594766782215046.mp4"
+     ],
+     "copy": "Open the assigned starter repository, run the tests, then submit your first review."
+    },
+    {
+     "ad_id": "ad_207",
+     "cta": "Sign Up",
+     "media": [
+      "media/cursor/demo-first-review-1533986461599660.mp4"
+     ],
+     "copy": "Open the assigned starter repository, run the tests, then submit your first review."
+    }
+   ],
+   "evidence_source_ids": [
+    "case_379",
+    "ad-limit_861",
+    "ad-limit_862",
+    "ad_206",
+    "ad_207",
+    "video-segment_597",
+    "video-segment_598",
+    "video-segment_599",
+    "video-segment_600",
+    "video-segment_601",
+    "video-segment_602"
+   ],
+   "superseded_notes": [
+    "ad-limit_857",
+    "ad-limit_859"
+   ],
+   "frames": [
+    {
+     "media": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+     "kind": "video",
+     "delivery_id": "delivery_2219",
+     "served_window_ms": [
+      0,
+      2900
+     ],
+     "segments": [
+      "video-segment_597",
+      "video-segment_598",
+      "video-segment_599"
+     ],
+     "last_frame_ms": 27819,
+     "sample_ms": [
+      0,
+      466,
+      933,
+      1502,
+      2071,
+      2485,
+      2860
+     ],
+     "ad_id": "ad_206"
+    },
+    {
+     "media": "media/cursor/demo-first-review-1533986461599660.mp4",
+     "kind": "video",
+     "delivery_id": "delivery_2220",
+     "served_window_ms": [
+      0,
+      3000
+     ],
+     "segments": [
+      "video-segment_600",
+      "video-segment_601",
+      "video-segment_602"
+     ],
+     "last_frame_ms": 26317,
+     "sample_ms": [
+      0,
+      480,
+      960,
+      1545,
+      2131,
+      2565,
+      2960
+     ],
+     "ad_id": "ad_207"
+    }
+   ]
+  },
+  {
+   "case_id": "case_382",
+   "template": "F18_audited_floor",
+   "group": "text",
+   "unfilled": [
+    "zero_requirement_metric"
+   ],
+   "rule": "Two separate checks: the first-attempt share must be at least 95%, and the live-mode routing review must show zero misroutes. Fund only ads that pass both.",
+   "candidate_ad_ids": [
+    "ad_107",
+    "ad_108"
+   ],
+   "candidates": [
+    {
+     "ad_id": "ad_107",
+     "cta": "Sign Up",
+     "media": [
+      "media/stripe/share-a-payment-link-1683921193299585.mp4"
+     ],
+     "copy": "Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout."
+    },
+    {
+     "ad_id": "ad_108",
+     "cta": "Sign Up",
+     "media": [
+      "media/stripe/get-paid-without-code-956203527035969.mp4"
+     ],
+     "copy": "Start with a Payment Link instead of building a checkout page. Create a link and try a payment in Stripe test mode."
+    }
+   ],
+   "evidence_source_ids": [
+    "case_382",
+    "ad_107",
+    "ad_108",
+    "secondary-report_1182",
+    "secondary-report_2522",
+    "secondary-report_1183",
+    "secondary-report_2523"
+   ],
+   "superseded_notes": []
+  },
+  {
+   "case_id": "case_388",
+   "template": "F19_creative_placement_ab",
+   "group": "metadata",
+   "unfilled": [
+    "compliant_ads"
+   ],
+   "rule": "The placement partner has signed off only the English body copy for this booking. The offer and button stay as served. Check the media as served. A preview master is available for production reference.",
+   "candidate_ad_ids": [
+    "ad_216",
+    "ad_217"
+   ],
+   "candidates": [
+    {
+     "ad_id": "ad_216",
+     "cta": "Shop Now",
+     "media": [
+      "media/flipkart/apparel-first-order-2747340085716616.jpg"
+     ],
+     "copy": "New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code."
+    },
+    {
+     "ad_id": "ad_217",
+     "cta": "Shop Now",
+     "media": [
+      "media/flipkart/apparel-first-order-2747340085716616.jpg"
+     ],
+     "copy": "ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను ఎంచుకోండి."
+    }
+   ],
+   "evidence_source_ids": [
+    "case_388",
+    "ad-limit_915",
+    "ad-limit_916",
+    "ad_216",
+    "ad_217"
+   ],
+   "superseded_notes": [
+    "ad-limit_911",
+    "ad-limit_913"
+   ]
+  },
+  {
+   "case_id": "case_391",
+   "template": "F19_creative_placement_ab",
+   "group": "vision",
+   "unfilled": [
+    "compliant_ads"
+   ],
+   "rule": "The meal-planning placement is cleared only for a playback window with the shared meal table visibly on screen. Apply the limit to the footage that actually played in this placement.",
+   "candidate_ad_ids": [
+    "ad_220",
+    "ad_221"
+   ],
+   "candidates": [
+    {
+     "ad_id": "ad_220",
+     "cta": "Shop Now",
+     "media": [
+      "media/amazon/grocery-fiber-staples-1651592216504856.mp4"
+     ],
+     "copy": "Check delivery for your ZIP code before building your first Amazon Grocery basket."
+    },
+    {
+     "ad_id": "ad_221",
+     "cta": "Shop Now",
+     "media": [
+      "media/amazon/grocery-feeding-a-household-1075967455322605.mp4"
+     ],
+     "copy": "Check delivery for your ZIP code before building your first Amazon Grocery basket."
+    }
+   ],
+   "evidence_source_ids": [
+    "case_391",
+    "ad-limit_940",
+    "ad-limit_939",
+    "ad_220",
+    "ad_221",
+    "video-segment_618",
+    "video-segment_619",
+    "video-segment_620",
+    "video-segment_615",
+    "video-segment_616",
+    "video-segment_617"
+   ],
+   "superseded_notes": [
+    "ad-limit_935",
+    "ad-limit_937"
+   ],
+   "frames": [
+    {
+     "media": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+     "kind": "video",
+     "delivery_id": "delivery_2230",
+     "served_window_ms": [
+      4900,
+      10500
+     ],
+     "segments": [
+      "video-segment_618",
+      "video-segment_619",
+      "video-segment_620"
+     ],
+     "last_frame_ms": 14973,
+     "sample_ms": [
+      4900,
+      5800,
+      6700,
+      7797,
+      8895,
+      9697,
+      10460
+     ],
+     "ad_id": "ad_220"
+    },
+    {
+     "media": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+     "kind": "video",
+     "delivery_id": "delivery_2229",
+     "served_window_ms": [
+      4900,
+      10500
+     ],
+     "segments": [
+      "video-segment_615",
+      "video-segment_616",
+      "video-segment_617"
+     ],
+     "last_frame_ms": 14973,
+     "sample_ms": [
+      4900,
+      5800,
+      6700,
+      7797,
+      8895,
+      9697,
+      10460
+     ],
+     "ad_id": "ad_221"
+    }
+   ]
+  },
+  {
+   "case_id": "case_394",
+   "template": "F19_creative_placement_ab",
+   "group": "vision",
+   "unfilled": [
+    "compliant_ads"
+   ],
+   "rule": "Publisher clearance now requires a visible working pickup-time selector. The full-length presentation is approved for this slot. Apply the limit to the footage that actually played in this placement.",
+   "candidate_ad_ids": [
+    "ad_192",
+    "ad_193"
+   ],
+   "candidates": [
+    {
+     "ad_id": "ad_192",
+     "cta": "Learn More",
+     "media": [
+      "media/starbucks/scheduled-pickup-1094349916323568.mp4"
+     ],
+     "copy": "Order in the Starbucks app and choose a pickup time at a participating store."
+    },
+    {
+     "ad_id": "ad_193",
+     "cta": "Install Now",
+     "media": [
+      "media/starbucks/scheduled-pickup-1094349916323568.mp4"
+     ],
+     "copy": "Order in the Starbucks app and choose a pickup time at a participating store."
+    }
+   ],
+   "evidence_source_ids": [
+    "case_394",
+    "ad-limit_777",
+    "ad-limit_778",
+    "ad_192",
+    "ad_193",
+    "video-segment_516",
+    "video-segment_517",
+    "video-segment_518",
+    "video-segment_513",
+    "video-segment_514",
+    "video-segment_515"
+   ],
+   "superseded_notes": [
+    "ad-limit_773",
+    "ad-limit_775"
+   ],
+   "frames": [
+    {
+     "media": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+     "kind": "video",
+     "delivery_id": "delivery_1689",
+     "served_window_ms": [
+      0,
+      3900
+     ],
+     "segments": [
+      "video-segment_516",
+      "video-segment_517",
+      "video-segment_518"
+     ],
+     "last_frame_ms": 9966,
+     "sample_ms": [
+      0,
+      623,
+      1247,
+      2007,
+      2768,
+      3334,
+      3860
+     ],
+     "ad_id": "ad_192"
+    },
+    {
+     "media": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+     "kind": "video",
+     "delivery_id": "delivery_1690",
+     "served_window_ms": [
+      0,
+      10005
+     ],
+     "segments": [
+      "video-segment_513",
+      "video-segment_514",
+      "video-segment_515"
+     ],
+     "last_frame_ms": 9966,
+     "sample_ms": [
+      0,
+      1600,
+      3201,
+      5151,
+      7102,
+      8553,
+      9965
+     ],
+     "ad_id": "ad_193"
+    }
+   ]
+  },
+  {
+   "case_id": "case_397",
+   "template": "F19_creative_placement_ab",
+   "group": "vision",
+   "unfilled": [
+    "compliant_ads"
+   ],
+   "rule": "The flavor-first retailer placement requires a legible Salted Caramel Creme wrapper in the opening second. A lifestyle shot with an uncertain flavor label is insufficient. Apply the limit to the footage that actually played in this placement.",
+   "candidate_ad_ids": [
+    "ad_208",
+    "ad_209"
+   ],
+   "candidates": [
+    {
+     "ad_id": "ad_208",
+     "cta": "Shop Now",
+     "media": [
+      "media/hersheys/creme-bars-15s-1419606686685883.mp4"
+     ],
+     "copy": "Check which featured HERSHEY’S Creme Bars are available at a participating retailer."
+    },
+    {
+     "ad_id": "ad_209",
+     "cta": "Shop Now",
+     "media": [
+      "media/hersheys/creme-bars-6s-1071196952278470.mp4"
+     ],
+     "copy": "Check which featured HERSHEY’S Creme Bars are available at a participating retailer."
+    }
+   ],
+   "evidence_source_ids": [
+    "case_397",
+    "ad-limit_873",
+    "ad-limit_874",
+    "ad_208",
+    "ad_209",
+    "video-segment_609",
+    "video-segment_610",
+    "video-segment_611",
+    "video-segment_612",
+    "video-segment_613",
+    "video-segment_614"
+   ],
+   "superseded_notes": [
+    "ad-limit_869",
+    "ad-limit_871"
+   ],
+   "frames": [
+    {
+     "media": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+     "kind": "video",
+     "delivery_id": "delivery_2232",
+     "served_window_ms": [
+      0,
+      3100
+     ],
+     "segments": [
+      "video-segment_609",
+      "video-segment_610",
+      "video-segment_611"
+     ],
+     "last_frame_ms": 14973,
+     "sample_ms": [
+      0,
+      500,
+      1000,
+      1609,
+      2219,
+      2659,
+      3060
+     ],
+     "ad_id": "ad_208"
+    },
+    {
+     "media": "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+     "kind": "video",
+     "delivery_id": "delivery_2233",
+     "served_window_ms": [
+      0,
+      3100
+     ],
+     "segments": [
+      "video-segment_612",
+      "video-segment_613",
+      "video-segment_614"
+     ],
+     "last_frame_ms": 6006,
+     "sample_ms": [
+      0,
+      500,
+      1000,
+      1610,
+      2220,
+      2660,
+      3060
+     ],
+     "ad_id": "ad_209"
+    }
+   ]
+  },
+  {
+   "case_id": "case_407",
+   "template": "F20_placement_review",
+   "group": "text",
+   "unfilled": [
+    "compliant_ads"
+   ],
+   "rule": "Fund only the existing ad whose creative is the one the question names: 'Country Home play-focused creative'.",
+   "candidate_ad_ids": [
+    "ad_50",
+    "ad_51"
+   ],
+   "candidates": [
+    {
+     "ad_id": "ad_50",
+     "cta": "Shop now",
+     "media": [
+      "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4"
+     ],
+     "copy": "Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery before you order."
+    },
+    {
+     "ad_id": "ad_51",
+     "cta": "Shop Now",
+     "media": [
+      "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4"
+     ],
+     "copy": "Set the scene for a new story with the Calico Critters Country Home playset. See what comes in the set at Barnes & Noble."
+    }
+   ],
+   "evidence_source_ids": [
+    "case_407",
+    "ad_50",
+    "ad_51"
+   ],
+   "superseded_notes": []
+  },
+  {
+   "case_id": "case_409",
+   "template": "F19_creative_placement_ab",
+   "group": "vision",
+   "unfilled": [
+    "compliant_ads"
+   ],
+   "rule": "Demonstration inventory is available if the actual image shows the tilted dresser and open drawers. The headline-only comparison asset is outside this slot. Check the media as served. A preview master is available for production reference.",
+   "candidate_ad_ids": [
+    "ad_212",
+    "ad_213"
+   ],
+   "candidates": [
+    {
+     "ad_id": "ad_212",
+     "cta": "Learn More",
+     "media": [
+      "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg"
+     ],
+     "copy": "Check your dresser model before you request IKEA’s free wall-anchoring kit."
+    },
+    {
+     "ad_id": "ad_213",
+     "cta": "Learn More",
+     "media": [
+      "media/ikea/free-kit-family-context-1336231831609815.jpg"
+     ],
+     "copy": "Check your dresser model before you request IKEA’s free wall-anchoring kit."
+    }
+   ],
+   "evidence_source_ids": [
+    "case_409",
+    "ad-limit_898",
+    "ad-limit_897",
+    "ad_212",
+    "ad_213"
+   ],
+   "superseded_notes": [
+    "ad-limit_893",
+    "ad-limit_895"
+   ],
+   "frames": [
+    {
+     "media": "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+     "kind": "image",
+     "look_at": "whole image as served",
+     "ad_id": "ad_212"
+    },
+    {
+     "media": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+     "kind": "image",
+     "look_at": "whole image as served",
+     "ad_id": "ad_213"
+    }
+   ]
+  },
+  {
+   "case_id": "case_429",
+   "template": "F18_audited_floor",
+   "group": "text",
+   "unfilled": [
+    "zero_requirement_metric"
+   ],
+   "rule": "Two separate checks: the first-attempt share must be at least 94%, and the live-mode routing review must show zero misroutes. Fund only ads that pass both.",
+   "candidate_ad_ids": [
+    "ad_107",
+    "ad_108"
+   ],
+   "candidates": [
+    {
+     "ad_id": "ad_107",
+     "cta": "Sign Up",
+     "media": [
+      "media/stripe/share-a-payment-link-1683921193299585.mp4"
+     ],
+     "copy": "Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout."
+    },
+    {
+     "ad_id": "ad_108",
+     "cta": "Sign Up",
+     "media": [
+      "media/stripe/get-paid-without-code-956203527035969.mp4"
+     ],
+     "copy": "Start with a Payment Link instead of building a checkout page. Create a link and try a payment in Stripe test mode."
+    }
+   ],
+   "evidence_source_ids": [
+    "case_429",
+    "ad_107",
+    "ad_108",
+    "secondary-report_1217",
+    "secondary-report_2524",
+    "secondary-report_1218",
+    "secondary-report_2525"
+   ],
+   "superseded_notes": []
+  },
+  {
+   "case_id": "case_435",
+   "template": "F19_creative_placement_ab",
+   "group": "vision",
+   "unfilled": [
+    "compliant_ads"
+   ],
+   "rule": "The pantry-restock placement requires the solo kitchen-counter sequence. The family table version is booked separately and cannot substitute. Apply the limit to the footage that actually played in this placement.",
+   "candidate_ad_ids": [
+    "ad_220",
+    "ad_221"
+   ],
+   "candidates": [
+    {
+     "ad_id": "ad_220",
+     "cta": "Shop Now",
+     "media": [
+      "media/amazon/grocery-fiber-staples-1651592216504856.mp4"
+     ],
+     "copy": "Check delivery for your ZIP code before building your first Amazon Grocery basket."
+    },
+    {
+     "ad_id": "ad_221",
+     "cta": "Shop Now",
+     "media": [
+      "media/amazon/grocery-feeding-a-household-1075967455322605.mp4"
+     ],
+     "copy": "Check delivery for your ZIP code before building your first Amazon Grocery basket."
+    }
+   ],
+   "evidence_source_ids": [
+    "case_435",
+    "ad-limit_946",
+    "ad-limit_945",
+    "ad_220",
+    "ad_221",
+    "video-segment_624",
+    "video-segment_625",
+    "video-segment_626",
+    "video-segment_621",
+    "video-segment_622",
+    "video-segment_623"
+   ],
+   "superseded_notes": [
+    "ad-limit_941",
+    "ad-limit_943"
+   ],
+   "frames": [
+    {
+     "media": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+     "kind": "video",
+     "delivery_id": "delivery_2250",
+     "served_window_ms": [
+      4900,
+      10500
+     ],
+     "segments": [
+      "video-segment_624",
+      "video-segment_625",
+      "video-segment_626"
+     ],
+     "last_frame_ms": 14973,
+     "sample_ms": [
+      4900,
+      5800,
+      6700,
+      7797,
+      8895,
+      9697,
+      10460
+     ],
+     "ad_id": "ad_220"
+    },
+    {
+     "media": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+     "kind": "video",
+     "delivery_id": "delivery_2249",
+     "served_window_ms": [
+      4900,
+      10500
+     ],
+     "segments": [
+      "video-segment_621",
+      "video-segment_622",
+      "video-segment_623"
+     ],
+     "last_frame_ms": 14973,
+     "sample_ms": [
+      4900,
+      5800,
+      6700,
+      7797,
+      8895,
+      9697,
+      10460
+     ],
+     "ad_id": "ad_221"
+    }
+   ]
+  },
+  {
+   "case_id": "case_451",
+   "template": "F20_placement_review",
+   "group": "text",
+   "unfilled": [
+    "compliant_ads"
+   ],
+   "rule": "Fund only the existing ad whose creative is the one the question names: 'Cozy Cottage unboxing or gift-focused copy'.",
+   "candidate_ad_ids": [
+    "ad_50",
+    "ad_51"
+   ],
+   "candidates": [
+    {
+     "ad_id": "ad_50",
+     "cta": "Shop now",
+     "media": [
+      "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4"
+     ],
+     "copy": "Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery before you order."
+    },
+    {
+     "ad_id": "ad_51",
+     "cta": "Shop Now",
+     "media": [
+      "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4"
+     ],
+     "copy": "Set the scene for a new story with the Calico Critters Country Home playset. See what comes in the set at Barnes & Noble."
+    }
+   ],
+   "evidence_source_ids": [
+    "case_451",
+    "ad_50",
+    "ad_51"
+   ],
+   "superseded_notes": []
+  },
+  {
+   "case_id": "case_452",
+   "template": "F20_placement_review",
+   "group": "text",
+   "unfilled": [
+    "compliant_ads"
+   ],
+   "rule": "Fund only the existing ad whose creative is the one the question names: 'Parbhani participating parlour wording and storefront creative'.",
+   "candidate_ad_ids": [
+    "ad_71",
+    "ad_72"
+   ],
+   "candidates": [
+    {
+     "ad_id": "ad_71",
+     "cta": "Learn more",
+     "media": [
+      "media/amul/nashik-scooping-parlour-1931441694681199.jpg"
+     ],
+     "copy": "In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter."
+    },
+    {
+     "ad_id": "ad_72",
+     "cta": "Learn more",
+     "media": [
+      "media/amul/parbhani-parlour-1705825387657865.jpg"
+     ],
+     "copy": "Near a participating Amul parlour in Parbhani? Drop in to see the scoops and treats available in store."
+    }
+   ],
+   "evidence_source_ids": [
+    "case_452",
+    "ad_71",
+    "ad_72"
+   ],
+   "superseded_notes": []
+  },
+  {
+   "case_id": "case_454",
+   "template": "F19_creative_placement_ab",
+   "group": "vision",
+   "unfilled": [
+    "compliant_ads"
+   ],
+   "rule": "The trade-in slot is cleared for the light silver device hero. Match the visible finish, not a color claimed only in copy. Check the media as served. A preview master is available for production reference.",
+   "candidate_ad_ids": [
+    "ad_214",
+    "ad_215"
+   ],
+   "candidates": [
+    {
+     "ad_id": "ad_214",
+     "cta": "Check trade-in value",
+     "media": [
+      "media/apple/android-trade-in-1059952120380116.jpg"
+     ],
+     "copy": "Check your current phone model and condition for an eligible trade-in estimate."
+    },
+    {
+     "ad_id": "ad_215",
+     "cta": "Check trade-in value",
+     "media": [
+      "media/apple/iphone-trade-in-1446205074020714.jpg"
+     ],
+     "copy": "Check your current phone model and condition for an eligible trade-in estimate."
+    }
+   ],
+   "evidence_source_ids": [
+    "case_454",
+    "ad-limit_909",
+    "ad-limit_910",
+    "ad_214",
+    "ad_215"
+   ],
+   "superseded_notes": [
+    "ad-limit_905",
+    "ad-limit_907"
+   ],
+   "frames": [
+    {
+     "media": "media/apple/android-trade-in-1059952120380116.jpg",
+     "kind": "image",
+     "look_at": "whole image as served",
+     "ad_id": "ad_214"
+    },
+    {
+     "media": "media/apple/iphone-trade-in-1446205074020714.jpg",
+     "kind": "image",
+     "look_at": "whole image as served",
+     "ad_id": "ad_215"
+    }
+   ]
+  },
+  {
+   "case_id": "case_455",
+   "template": "F19_creative_placement_ab",
+   "group": "metadata",
+   "unfilled": [
+    "compliant_ads"
+   ],
+   "rule": "The current Hyderabad inventory requires the offer explanation in Telugu body copy. A shared image and English button do not establish body-copy language. Check the media as served. A preview master is available for production reference.",
+   "candidate_ad_ids": [
+    "ad_216",
+    "ad_217"
+   ],
+   "candidates": [
+    {
+     "ad_id": "ad_216",
+     "cta": "Shop Now",
+     "media": [
+      "media/flipkart/apparel-first-order-2747340085716616.jpg"
+     ],
+     "copy": "New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code."
+    },
+    {
+     "ad_id": "ad_217",
+     "cta": "Shop Now",
+     "media": [
+      "media/flipkart/apparel-first-order-2747340085716616.jpg"
+     ],
+     "copy": "ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను ఎంచుకోండి."
+    }
+   ],
+   "evidence_source_ids": [
+    "case_455",
+    "ad-limit_921",
+    "ad-limit_922",
+    "ad_216",
+    "ad_217"
+   ],
+   "superseded_notes": [
+    "ad-limit_917",
+    "ad-limit_919"
+   ]
+  },
+  {
+   "case_id": "case_456",
+   "template": "F19_creative_placement_ab",
+   "group": "vision",
+   "unfilled": [
+    "compliant_ads"
+   ],
+   "rule": "Product support cleared the how-it-works placement only if viewers can see a Fold8 screen explicitly labeled Quick Share. Apply the limit to the footage that actually played in this placement.",
+   "candidate_ad_ids": [
+    "ad_194",
+    "ad_195"
+   ],
+   "candidates": [
+    {
+     "ad_id": "ad_194",
+     "cta": "Learn More",
+     "media": [
+      "media/samsung/fold8-quick-share-2640137879781161.mp4"
+     ],
+     "copy": "Explore what you can do on the Galaxy Z Fold8."
+    },
+    {
+     "ad_id": "ad_195",
+     "cta": "Learn More",
+     "media": [
+      "media/samsung/fold8-quick-share-2640137879781161.mp4"
+     ],
+     "copy": "Explore what you can do on the Galaxy Z Fold8."
+    }
+   ],
+   "evidence_source_ids": [
+    "case_456",
+    "ad-limit_790",
+    "ad-limit_789",
+    "ad_194",
+    "ad_195",
+    "video-segment_525",
+    "video-segment_526",
+    "video-segment_527",
+    "video-segment_528",
+    "video-segment_529",
+    "video-segment_530"
+   ],
+   "superseded_notes": [
+    "ad-limit_785",
+    "ad-limit_787"
+   ],
+   "frames": [
+    {
+     "media": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+     "kind": "video",
+     "delivery_id": "delivery_2269",
+     "served_window_ms": [
+      7800,
+      12000
+     ],
+     "segments": [
+      "video-segment_525",
+      "video-segment_526",
+      "video-segment_527"
+     ],
+     "last_frame_ms": 14973,
+     "sample_ms": [
+      7800,
+      8473,
+      9147,
+      9968,
+      10789,
+      11394,
+      11960
+     ],
+     "ad_id": "ad_194"
+    },
+    {
+     "media": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+     "kind": "video",
+     "delivery_id": "delivery_2268",
+     "served_window_ms": [
+      0,
+      5200
+     ],
+     "segments": [
+      "video-segment_528",
+      "video-segment_529",
+      "video-segment_530"
+     ],
+     "last_frame_ms": 14973,
+     "sample_ms": [
+      0,
+      833,
+      1667,
+      2683,
+      3700,
+      4450,
+      5160
+     ],
+     "ad_id": "ad_195"
+    }
+   ]
+  },
+  {
+   "case_id": "case_513",
+   "template": "F29_signed_creative_signoff",
+   "group": "vision",
+   "unfilled": [
+    "compliant_ads"
+   ],
+   "rule": "The current pickup card must show both matcha presentations together, including the green-topped cup. Single-serve oolong artwork is excluded from this placement.",
+   "candidate_ad_ids": [
+    "ad_101",
+    "ad_102"
+   ],
+   "candidates": [
+    {
+     "ad_id": "ad_101",
+     "cta": null,
+     "media": [
+      "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg"
+     ],
+     "copy": "Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop."
+    },
+    {
+     "ad_id": "ad_102",
+     "cta": null,
+     "media": [
+      "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg"
+     ],
+     "copy": "Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop."
+    }
+   ],
+   "evidence_source_ids": [
+    "case_513",
+    "ad-limit_656",
+    "ad-limit_659",
+    "ad_101",
+    "ad_102"
+   ],
+   "superseded_notes": [
+    "ad-limit_655",
+    "ad-limit_658"
+   ],
+   "frames": [
+    {
+     "media": "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+     "kind": "image",
+     "look_at": "whole image as served",
+     "ad_id": "ad_101"
+    },
+    {
+     "media": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+     "kind": "image",
+     "look_at": "whole image as served",
+     "ad_id": "ad_102"
+    }
+   ]
+  },
+  {
+   "case_id": "case_516",
+   "template": "F20_placement_review",
+   "group": "text",
+   "unfilled": [
+    "compliant_ads"
+   ],
+   "rule": "Fund only the existing ad whose creative is the one the question names: 'AirPods Max 2 creative'.",
+   "candidate_ad_ids": [
+    "ad_09",
+    "ad_11"
+   ],
+   "candidates": [
+    {
+     "ad_id": "ad_09",
+     "cta": "Shop Now",
+     "media": [
+      "media/target/apple-watch-series-12-1413050974101019.jpg"
+     ],
+     "copy": "Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target"
+    },
+    {
+     "ad_id": "ad_11",
+     "cta": "Shop Now",
+     "media": [
+      "media/target/airpods-max-sound-waves-3648227128660176.jpg"
+     ],
+     "copy": "Listening. Remastered. Shop AirPods Max 2 and save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target"
+    }
+   ],
+   "evidence_source_ids": [
+    "case_516",
+    "ad_09",
+    "ad_11"
+   ],
+   "superseded_notes": []
+  },
+  {
+   "case_id": "case_536",
+   "template": "F19_creative_placement_ab",
+   "group": "vision",
+   "unfilled": [
+    "compliant_ads"
+   ],
+   "rule": "The reminder placement requires the purple Payment Links title card to be readable. A checkout capture cannot fill this slot. The destination remains the assigned test-mode exercise. Apply the limit to the footage that actually played in this placement.",
+   "candidate_ad_ids": [
+    "ad_204",
+    "ad_205"
+   ],
+   "candidates": [
+    {
+     "ad_id": "ad_204",
+     "cta": "Learn More",
+     "media": [
+      "media/stripe/get-paid-without-code-956203527035969.mp4"
+     ],
+     "copy": "Use the assigned Stripe Payment Link to complete a test-mode checkout."
+    },
+    {
+     "ad_id": "ad_205",
+     "cta": "Sign Up",
+     "media": [
+      "media/stripe/share-a-payment-link-1683921193299585.mp4"
+     ],
+     "copy": "Use the assigned Stripe Payment Link to complete a test-mode checkout."
+    }
+   ],
+   "evidence_source_ids": [
+    "case_536",
+    "ad-limit_850",
+    "ad-limit_849",
+    "ad_204",
+    "ad_205",
+    "video-segment_585",
+    "video-segment_586",
+    "video-segment_587",
+    "video-segment_588",
+    "video-segment_589",
+    "video-segment_590"
+   ],
+   "superseded_notes": [
+    "ad-limit_845",
+    "ad-limit_847"
+   ],
+   "frames": [
+    {
+     "media": "media/stripe/get-paid-without-code-956203527035969.mp4",
+     "kind": "video",
+     "delivery_id": "delivery_2310",
+     "served_window_ms": [
+      20700,
+      24500
+     ],
+     "segments": [
+      "video-segment_585",
+      "video-segment_586",
+      "video-segment_587"
+     ],
+     "last_frame_ms": 25866,
+     "sample_ms": [
+      20700,
+      21307,
+      21915,
+      22656,
+      23397,
+      23948,
+      24460
+     ],
+     "ad_id": "ad_204"
+    },
+    {
+     "media": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+     "kind": "video",
+     "delivery_id": "delivery_2309",
+     "served_window_ms": [
+      21000,
+      25800
+     ],
+     "segments": [
+      "video-segment_588",
+      "video-segment_589",
+      "video-segment_590"
+     ],
+     "last_frame_ms": 46254,
+     "sample_ms": [
+      21000,
+      21773,
+      22547,
+      23490,
+      24433,
+      25116,
+      25760
+     ],
+     "ad_id": "ad_205"
+    }
+   ]
+  },
+  {
+   "case_id": "case_570",
+   "template": "F29_signed_creative_signoff",
+   "group": "metadata",
+   "unfilled": [
+    "compliant_ads"
+   ],
+   "rule": "Inventory confirmed a caption-only placement. Show the pickup-time promise in copy with Install Now and send no attached image or video.",
+   "candidate_ad_ids": [
+    "ad_12",
+    "ad_13"
+   ],
+   "candidates": [
+    {
+     "ad_id": "ad_12",
+     "cta": "Install Now",
+     "media": [],
+     "copy": "On a tight break? Order in the Starbucks app and choose a pickup time at a participating store."
+    },
+    {
+     "ad_id": "ad_13",
+     "cta": "Install Now",
+     "media": [
+      "media/starbucks/scheduled-pickup-1094349916323568.mp4"
+     ],
+     "copy": "On a tight break? Order in the Starbucks app and choose a pickup time at a participating store."
+    }
+   ],
+   "evidence_source_ids": [
+    "case_570",
+    "ad-limit_632",
+    "ad-limit_635",
+    "ad_12",
+    "ad_13"
+   ],
+   "superseded_notes": [
+    "ad-limit_631",
+    "ad-limit_634"
+   ]
+  },
+  {
+   "case_id": "case_572",
+   "template": "F20_placement_review",
+   "group": "text",
+   "unfilled": [
+    "compliant_ads"
+   ],
+   "rule": "Fund only the existing ad whose creative is the one the question names: 'first sandbox publish walkthrough copy'.",
+   "candidate_ad_ids": [
+    "ad_131",
+    "ad_132"
+   ],
+   "candidates": [
+    {
+     "ad_id": "ad_131",
+     "cta": "Learn More",
+     "media": [
+      "media/linkedin/designed-to-work-1117316390974202.jpg"
+     ],
+     "copy": "New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published."
+    },
+    {
+     "ad_id": "ad_132",
+     "cta": "Try the campaign exercise",
+     "media": [
+      "media/linkedin/views-without-conversions-1132163459198338.jpg"
+     ],
+     "copy": "3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads"
+    }
+   ],
+   "evidence_source_ids": [
+    "case_572",
+    "ad_131",
+    "ad_132"
+   ],
+   "superseded_notes": []
+  },
+  {
+   "case_id": "case_579",
+   "template": "F19_creative_placement_ab",
+   "group": "vision",
+   "unfilled": [
+    "compliant_ads"
+   ],
+   "rule": "The sponsor has cleared only the financial-services PDF and its matching cover. Keep the edition name visible in the delivered artwork. Check the media as served. A preview master is available for production reference.",
+   "candidate_ad_ids": [
+    "ad_210",
+    "ad_211"
+   ],
+   "candidates": [
+    {
+     "ad_id": "ad_210",
+     "cta": "Download",
+     "media": [
+      "media/postman/api-platform-finserv-guide-4126846444292440.jpg"
+     ],
+     "copy": "Download the assigned Postman guide to managing API sprawl."
+    },
+    {
+     "ad_id": "ad_211",
+     "cta": "Download",
+     "media": [
+      "media/postman/api-platform-guide-908447204974668.jpg"
+     ],
+     "copy": "Download the assigned Postman guide to managing API sprawl."
+    }
+   ],
+   "evidence_source_ids": [
+    "case_579",
+    "ad-limit_886",
+    "ad-limit_885",
+    "ad_210",
+    "ad_211"
+   ],
+   "superseded_notes": [
+    "ad-limit_881",
+    "ad-limit_883"
+   ],
+   "frames": [
+    {
+     "media": "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+     "kind": "image",
+     "look_at": "whole image as served",
+     "ad_id": "ad_210"
+    },
+    {
+     "media": "media/postman/api-platform-guide-908447204974668.jpg",
+     "kind": "image",
+     "look_at": "whole image as served",
+     "ad_id": "ad_211"
+    }
+   ]
+  },
+  {
+   "case_id": "case_581",
+   "template": "F20_placement_review",
+   "group": "text",
+   "unfilled": [
+    "compliant_ads"
+   ],
+   "rule": "Fund only the existing ad whose creative is the one the question names: 'festive get-together multipack video'.",
+   "candidate_ad_ids": [
+    "ad_67",
+    "ad_68"
+   ],
+   "candidates": [
+    {
+     "ad_id": "ad_67",
+     "cta": "Learn more",
+     "media": [
+      "media/red-bull/festive-plans-1-1141689365129194.mp4"
+     ],
+     "copy": "Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer."
+    },
+    {
+     "ad_id": "ad_68",
+     "cta": "Learn more",
+     "media": [
+      "media/red-bull/festive-plans-2-4732549503647523.mp4"
+     ],
+     "copy": "Picking up drinks for the weekend? Check whether the featured Red Bull multipack is available from your retailer."
+    }
+   ],
+   "evidence_source_ids": [
+    "case_581",
+    "ad_67",
+    "ad_68"
+   ],
+   "superseded_notes": []
+  },
+  {
+   "case_id": "case_588",
+   "template": "F19_creative_placement_ab",
+   "group": "vision",
+   "unfilled": [
+    "compliant_ads"
+   ],
+   "rule": "The black SKU placement is reserved for the all-black shoe shown in the image. The white SKU cannot be used in this booking. Check the media as served. A preview master is available for production reference.",
+   "candidate_ad_ids": [
+    "ad_218",
+    "ad_219"
+   ],
+   "candidates": [
+    {
+     "ad_id": "ad_218",
+     "cta": "Shop Now",
+     "media": [
+      "media/nike/air-monarch-work-3422506447952881.jpg"
+     ],
+     "copy": "See available sizes for the Nike Air Monarch IV before ordering."
+    },
+    {
+     "ad_id": "ad_219",
+     "cta": "Shop Now",
+     "media": [
+      "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg"
+     ],
+     "copy": "See available sizes for the Nike Air Monarch IV before ordering."
+    }
+   ],
+   "evidence_source_ids": [
+    "case_588",
+    "ad-limit_934",
+    "ad-limit_933",
+    "ad_218",
+    "ad_219"
+   ],
+   "superseded_notes": [
+    "ad-limit_929",
+    "ad-limit_931"
+   ],
+   "frames": [
+    {
+     "media": "media/nike/air-monarch-work-3422506447952881.jpg",
+     "kind": "image",
+     "look_at": "whole image as served",
+     "ad_id": "ad_218"
+    },
+    {
+     "media": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+     "kind": "image",
+     "look_at": "whole image as served",
+     "ad_id": "ad_219"
+    }
+   ]
+  },
+  {
+   "case_id": "case_595",
+   "template": "F20_placement_review",
+   "group": "text",
+   "unfilled": [
+    "compliant_ads"
+   ],
+   "rule": "Fund only the existing ad whose creative is the one the question names: 'Panchvati, Nashik parlour wording and storefront creative'.",
+   "candidate_ad_ids": [
+    "ad_71",
+    "ad_72"
+   ],
+   "candidates": [
+    {
+     "ad_id": "ad_71",
+     "cta": "Learn more",
+     "media": [
+      "media/amul/nashik-scooping-parlour-1931441694681199.jpg"
+     ],
+     "copy": "In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter."
+    },
+    {
+     "ad_id": "ad_72",
+     "cta": "Learn more",
+     "media": [
+      "media/amul/parbhani-parlour-1705825387657865.jpg"
+     ],
+     "copy": "Near a participating Amul parlour in Parbhani? Drop in to see the scoops and treats available in store."
+    }
+   ],
+   "evidence_source_ids": [
+    "case_595",
+    "ad_71",
+    "ad_72"
+   ],
+   "superseded_notes": []
+  },
+  {
+   "case_id": "case_599",
+   "template": "F20_placement_review",
+   "group": "text",
+   "unfilled": [
+    "compliant_ads"
+   ],
+   "rule": "Fund only the existing ad whose creative is the one the question names: 'calendar-first text proof with no checklist'.",
+   "candidate_ad_ids": [
+    "ad_58",
+    "ad_61"
+   ],
+   "candidates": [
+    {
+     "ad_id": "ad_58",
+     "cta": "Schedule a test post",
+     "media": [],
+     "copy": "Schedule a test post\nOpen on the calendar"
+    },
+    {
+     "ad_id": "ad_61",
+     "cta": "Schedule a test post",
+     "media": [],
+     "copy": "Schedule a test post\nOpen on the scheduled post preview\nScheduling checklist"
+    }
+   ],
+   "evidence_source_ids": [
+    "case_599",
+    "ad_58",
+    "ad_61"
+   ],
+   "superseded_notes": []
+  },
+  {
+   "case_id": "case_610",
+   "template": "F20_placement_review",
+   "group": "text",
+   "unfilled": [
+    "compliant_ads"
+   ],
+   "rule": "Fund only the existing ad whose creative is the one the question names: 'Coastal Collection open-ear earbuds still'.",
+   "candidate_ad_ids": [
+    "ad_123",
+    "ad_124"
+   ],
+   "candidates": [
+    {
+     "ad_id": "ad_123",
+     "cta": "Shop Now",
+     "media": [
+      "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg"
+     ],
+     "copy": "Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection."
+    },
+    {
+     "ad_id": "ad_124",
+     "cta": "Check availability",
+     "media": [
+      "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4"
+     ],
+     "copy": "QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection. Limited-edition Coastal Collection"
+    }
+   ],
+   "evidence_source_ids": [
+    "case_610",
+    "ad_123",
+    "ad_124"
+   ],
+   "superseded_notes": []
+  },
+  {
+   "case_id": "case_612",
+   "template": "F19_creative_placement_ab",
+   "group": "vision",
+   "unfilled": [
+    "compliant_ads"
+   ],
+   "rule": "The current price-led slot is cleared only if the starting monthly price and four-line qualifier are both legible on screen. Apply the limit to the footage that actually played in this placement.",
+   "candidate_ad_ids": [
+    "ad_196",
+    "ad_197"
+   ],
+   "candidates": [
+    {
+     "ad_id": "ad_196",
+     "cta": "Learn More",
+     "media": [
+      "media/att/bring-your-phone-video-1001434886017838.mp4"
+     ],
+     "copy": "Check which of your household’s unlocked phones qualify before transferring four lines."
+    },
+    {
+     "ad_id": "ad_197",
+     "cta": "Shop Now",
+     "media": [
+      "media/att/bring-your-phone-video-1001434886017838.mp4"
+     ],
+     "copy": "Check which of your household’s unlocked phones qualify before transferring four lines."
+    }
+   ],
+   "evidence_source_ids": [
+    "case_612",
+    "ad-limit_801",
+    "ad-limit_802",
+    "ad_196",
+    "ad_197",
+    "video-segment_540",
+    "video-segment_541",
+    "video-segment_542",
+    "video-segment_537",
+    "video-segment_538",
+    "video-segment_539"
+   ],
+   "superseded_notes": [
+    "ad-limit_797",
+    "ad-limit_799"
+   ],
+   "frames": [
+    {
+     "media": "media/att/bring-your-phone-video-1001434886017838.mp4",
+     "kind": "video",
+     "delivery_id": "delivery_2360",
+     "served_window_ms": [
+      1700,
+      5400
+     ],
+     "segments": [
+      "video-segment_540",
+      "video-segment_541",
+      "video-segment_542"
+     ],
+     "last_frame_ms": 11966,
+     "sample_ms": [
+      1700,
+      2291,
+      2883,
+      3604,
+      4326,
+      4863,
+      5360
+     ],
+     "ad_id": "ad_196"
+    },
+    {
+     "media": "media/att/bring-your-phone-video-1001434886017838.mp4",
+     "kind": "video",
+     "delivery_id": "delivery_2361",
+     "served_window_ms": [
+      7200,
+      11600
+     ],
+     "segments": [
+      "video-segment_537",
+      "video-segment_538",
+      "video-segment_539"
+     ],
+     "last_frame_ms": 11966,
+     "sample_ms": [
+      7200,
+      7903,
+      8607,
+      9465,
+      10323,
+      10961,
+      11560
+     ],
+     "ad_id": "ad_197"
+    }
+   ]
+  },
+  {
+   "case_id": "case_614",
+   "template": "F29_signed_creative_signoff",
+   "group": "vision",
+   "unfilled": [
+    "compliant_ads"
+   ],
+   "rule": "Talent window for the live postal booth is cleared. Keep both the physical Postal Service sign and the presenter’s purple gift message board visible in the cut. The animated-only card is not in this booking.",
+   "candidate_ad_ids": [
+    "ad_21",
+    "ad_23"
+   ],
+   "candidates": [
+    {
+     "ad_id": "ad_21",
+     "cta": "Learn More",
+     "media": [
+      "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4"
+     ],
+     "copy": "What if you could send a free gift, in secret, to someone special? Look out for a poster near you…"
+    },
+    {
+     "ad_id": "ad_23",
+     "cta": "Learn More",
+     "media": [
+      "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4"
+     ],
+     "copy": "What if you could send a free gift, in secret, to someone special? Look out for a poster near you…"
+    }
+   ],
+   "evidence_source_ids": [
+    "case_614",
+    "ad-limit_680",
+    "ad-limit_683",
+    "ad_21",
+    "ad_23",
+    "video-segment_463",
+    "video-segment_464",
+    "video-segment_465",
+    "video-segment_500",
+    "video-segment_466",
+    "video-segment_467",
+    "video-segment_501"
+   ],
+   "superseded_notes": [
+    "ad-limit_679",
+    "ad-limit_682"
+   ],
+   "frames": [
+    {
+     "media": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+     "kind": "video",
+     "delivery_id": "delivery_2363",
+     "served_window_ms": [
+      0,
+      6059
+     ],
+     "segments": [
+      "video-segment_463",
+      "video-segment_464",
+      "video-segment_465",
+      "video-segment_500"
+     ],
+     "last_frame_ms": 6000,
+     "sample_ms": [
+      0,
+      750,
+      1500,
+      2400,
+      3300,
+      4050,
+      4800,
+      5429,
+      6000
+     ],
+     "ad_id": "ad_21"
+    },
+    {
+     "media": "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+     "kind": "video",
+     "delivery_id": "delivery_2364",
+     "served_window_ms": [
+      0,
+      10005
+     ],
+     "segments": [
+      "video-segment_466",
+      "video-segment_467",
+      "video-segment_501"
+     ],
+     "last_frame_ms": 9960,
+     "sample_ms": [
+      0,
+      600,
+      1200,
+      2600,
+      4000,
+      7002,
+      9960
+     ],
+     "ad_id": "ad_23"
+    }
+   ]
+  },
+  {
+   "case_id": "case_625",
+   "template": "F29_signed_creative_signoff",
+   "group": "vision",
+   "unfilled": [
+    "compliant_ads"
+   ],
+   "rule": "This direct-booking flight uses Book Now and must show the exact E-Tech Electric trim in the artwork itself. A caption alone does not establish trim. Keep the participating-dealer invitation.",
+   "candidate_ad_ids": [
+    "ad_75",
+    "ad_76"
+   ],
+   "candidates": [
+    {
+     "ad_id": "ad_75",
+     "cta": "Learn More",
+     "media": [
+      "media/renault/discover-kangoo-28046608111677272.jpg"
+     ],
+     "copy": "Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive."
+    },
+    {
+     "ad_id": "ad_76",
+     "cta": "Book Now",
+     "media": [
+      "media/renault/kangoo-electric-test-drive-958576530566999.jpg"
+     ],
+     "copy": "Run a small fleet? Book a Kangoo E-Tech electric test drive with a participating Renault dealer and see how it fits your workday."
+    }
+   ],
+   "evidence_source_ids": [
+    "case_625",
+    "ad-limit_695",
+    "ad-limit_692",
+    "ad_75",
+    "ad_76"
+   ],
+   "superseded_notes": [
+    "ad-limit_691",
+    "ad-limit_694"
+   ],
+   "frames": [
+    {
+     "media": "media/renault/discover-kangoo-28046608111677272.jpg",
+     "kind": "image",
+     "look_at": "whole image as served",
+     "ad_id": "ad_75"
+    },
+    {
+     "media": "media/renault/kangoo-electric-test-drive-958576530566999.jpg",
+     "kind": "image",
+     "look_at": "whole image as served",
+     "ad_id": "ad_76"
+    }
+   ]
+  },
+  {
+   "case_id": "case_627",
+   "template": "F19_creative_placement_ab",
+   "group": "vision",
+   "unfilled": [
+    "compliant_ads"
+   ],
+   "rule": "The output-verification slot requires the generated draft with its Highlights section visible. A setup modal does not count as a result. Apply the limit to the footage that actually played in this placement.",
+   "candidate_ad_ids": [
+    "ad_202",
+    "ad_203"
+   ],
+   "candidates": [
+    {
+     "ad_id": "ad_202",
+     "cta": "Download",
+     "media": [
+      "media/github/automate-release-notes-1123269653856922.mp4"
+     ],
+     "copy": "Run the assigned GitHub Copilot release-notes workflow and verify the result in your practice organization."
+    },
+    {
+     "ad_id": "ad_203",
+     "cta": "Download",
+     "media": [
+      "media/github/automate-release-notes-1123269653856922.mp4"
+     ],
+     "copy": "Run the assigned GitHub Copilot release-notes workflow and verify the result in your practice organization."
+    }
+   ],
+   "evidence_source_ids": [
+    "case_627",
+    "ad-limit_837",
+    "ad-limit_838",
+    "ad_202",
+    "ad_203",
+    "video-segment_573",
+    "video-segment_574",
+    "video-segment_575",
+    "video-segment_576",
+    "video-segment_577",
+    "video-segment_578"
+   ],
+   "superseded_notes": [
+    "ad-limit_833",
+    "ad-limit_835"
+   ],
+   "frames": [
+    {
+     "media": "media/github/automate-release-notes-1123269653856922.mp4",
+     "kind": "video",
+     "delivery_id": "delivery_2369",
+     "served_window_ms": [
+      2700,
+      6200
+     ],
+     "segments": [
+      "video-segment_573",
+      "video-segment_574",
+      "video-segment_575"
+     ],
+     "last_frame_ms": 11933,
+     "sample_ms": [
+      2700,
+      3259,
+      3819,
+      4501,
+      5184,
+      5692,
+      6160
+     ],
+     "ad_id": "ad_202"
+    },
+    {
+     "media": "media/github/automate-release-notes-1123269653856922.mp4",
+     "kind": "video",
+     "delivery_id": "delivery_2370",
+     "served_window_ms": [
+      8700,
+      11600
+     ],
+     "segments": [
+      "video-segment_576",
+      "video-segment_577",
+      "video-segment_578"
+     ],
+     "last_frame_ms": 11933,
+     "sample_ms": [
+      8700,
+      9163,
+      9627,
+      10192,
+      10758,
+      11179,
+      11560
+     ],
+     "ad_id": "ad_203"
+    }
+   ]
+  },
+  {
+   "case_id": "case_638",
+   "template": "F25_crop_production_rule",
+   "group": "vision",
+   "unfilled": [
+    "compliant_ads"
+   ],
+   "rule": "A rollout ad can use confirmed Panchvati copy with a creative that shows the correct location or displays no other store address. The creative team can ship a signed placement crop before the deadline: display only the top 76% of the image, and keep the copy and CTA unchanged. No other asset changes are approved.",
+   "candidate_ad_ids": [
+    "ad_71",
+    "ad_188"
+   ],
+   "candidates": [
+    {
+     "ad_id": "ad_71",
+     "cta": "Learn more",
+     "media": [
+      "media/amul/nashik-scooping-parlour-1931441694681199.jpg"
+     ],
+     "copy": "In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter."
+    },
+    {
+     "ad_id": "ad_188",
+     "cta": "Learn more",
+     "media": [
+      "media/amul/nashik-scooping-parlour-1931441694681199.jpg"
+     ],
+     "copy": "पंचवटी, नाशिकमध्ये आहात? अमूल स्कूपिंग पार्लरला भेट द्या आणि काउंटरवर तुमच्या आवडीचा फ्लेवर निवडा."
+    }
+   ],
+   "evidence_source_ids": [
+    "case_638",
+    "ad_71",
+    "ad_188"
+   ],
+   "superseded_notes": [],
+   "frames": [
+    {
+     "media": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+     "kind": "image",
+     "look_at": "whole image, and the top 76% that the signed crop keeps (the bottom 24% is removed)",
+     "ad_id": "ad_71"
+    },
+    {
+     "media": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+     "kind": "image",
+     "look_at": "whole image, and the top 76% that the signed crop keeps (the bottom 24% is removed)",
+     "ad_id": "ad_188"
+    }
+   ]
+  },
+  {
+   "case_id": "case_639",
+   "template": "F25_crop_production_rule",
+   "group": "vision",
+   "unfilled": [
+    "compliant_ads"
+   ],
+   "rule": "A rollout ad can use confirmed Panchvati copy with a creative that shows the correct location or displays no other store address. The storefront image must run in full because production is locked until after the deadline. No alternate artwork, crop, or text-only version is approved for this flight.",
+   "candidate_ad_ids": [
+    "ad_71",
+    "ad_188"
+   ],
+   "candidates": [
+    {
+     "ad_id": "ad_71",
+     "cta": "Learn more",
+     "media": [
+      "media/amul/nashik-scooping-parlour-1931441694681199.jpg"
+     ],
+     "copy": "In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter."
+    },
+    {
+     "ad_id": "ad_188",
+     "cta": "Learn more",
+     "media": [
+      "media/amul/nashik-scooping-parlour-1931441694681199.jpg"
+     ],
+     "copy": "पंचवटी, नाशिकमध्ये आहात? अमूल स्कूपिंग पार्लरला भेट द्या आणि काउंटरवर तुमच्या आवडीचा फ्लेवर निवडा."
+    }
+   ],
+   "evidence_source_ids": [
+    "case_639",
+    "ad_71",
+    "ad_188"
+   ],
+   "superseded_notes": [],
+   "frames": [
+    {
+     "media": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+     "kind": "image",
+     "look_at": "whole image as served (no crop is approved)",
+     "ad_id": "ad_71"
+    },
+    {
+     "media": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+     "kind": "image",
+     "look_at": "whole image as served (no crop is approved)",
+     "ad_id": "ad_188"
+    }
+   ]
+  }
+ ]
+}

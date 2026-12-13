@@ -1,0 +1,11 @@
+# Python >= 3.10 (pydantic models use `X | None`; developed on 3.14). Install: pip install -r code/requirements.txt
+pydantic>=2.0
+# tests and lint (development only)
+pytest>=8.0
+pyflakes>=3.0
+# System requirements, not pip packages:
+# - ffmpeg and ffprobe on PATH (video frames and stills for the vision stage, tools_dev/frame_check.py)
+# - Ollama server at STICHTAG_OLLAMA_URL (default http://localhost:11434) with the models
+#   STICHTAG_TEXT_MODEL (default qwen3:8b) and STICHTAG_VISION_MODEL (default qwen2.5vl:7b) pulled.
+#   code/run_all.py checks both models before it starts. The rules-only path (score_samples.py,
+#   check_invariants.py, rules_report.py) needs neither ffmpeg nor Ollama.

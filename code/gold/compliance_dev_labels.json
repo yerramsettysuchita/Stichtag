@@ -1,0 +1,462 @@
+{
+ "marking": "DEVELOPMENT REFERENCE LABELS. Hand-labelled by Claude Code (Phase 2A) from the signed notes, the question rules, the ad catalog and the actual media (images and served video frames). Used only by code/eval_compliance.py to measure the local models. NEVER read at runtime: tests/test_agent.py fails if any stichtag module names this file.",
+ "cases": {
+  "case_61": {
+   "group": "text",
+   "compliant_ads": [
+    "ad_64"
+   ],
+   "basis": "the question names this creative (copy and media name match)"
+  },
+  "case_64": {
+   "group": "text",
+   "compliant_ads": [
+    "ad_132"
+   ],
+   "basis": "the question names this creative (copy and media name match)"
+  },
+  "case_71": {
+   "group": "vision",
+   "compliant_ads": [
+    "ad_200"
+   ],
+   "basis": "served 0.4-4.4 s: forward-facing outdoor run with the 'Signed up for a 5K…training camp' caption"
+  },
+  "case_75": {
+   "group": "vision",
+   "compliant_ads": [
+    "ad_54"
+   ],
+   "basis": "'See spend by team, project or key' ownership breakdown; Learn More"
+  },
+  "case_78": {
+   "group": "vision",
+   "compliant_ads": [
+    "ad_219"
+   ],
+   "basis": "white upper with contrasting navy Swoosh; ad_218 is all black"
+  },
+  "case_86": {
+   "group": "vision",
+   "compliant_ads": [
+    "ad_208"
+   ],
+   "basis": "train rider holds the bar; ad_209 is a hand-held pack shot"
+  },
+  "case_93": {
+   "group": "vision",
+   "compliant_ads": [
+    "ad_214"
+   ],
+   "basis": "dark device hero; ad_215 is the silver front-and-back render"
+  },
+  "case_101": {
+   "group": "vision",
+   "compliant_ads": [
+    "ad_102"
+   ],
+   "basis": "single cocoa-capped Da Hong Pao cup with an ingredient inset; ad_101 is a matcha pair"
+  },
+  "case_103": {
+   "group": "vision",
+   "compliant_ads": [
+    "ad_55"
+   ],
+   "basis": "'Trace changes by provider and model'; Request a demo"
+  },
+  "case_126": {
+   "group": "vision",
+   "compliant_ads": [
+    "ad_199"
+   ],
+   "basis": "served 0-5.2 s opens on 'Still sorting shifts in the group chat?' before the build prompt"
+  },
+  "case_127": {
+   "group": "vision",
+   "compliant_ads": [
+    "ad_196"
+   ],
+   "basis": "served 1.7-5.4 s: unpriced 'Same phones. New plan.'; ad_197 shows $25/mo"
+  },
+  "case_132": {
+   "group": "text",
+   "compliant_ads": [
+    "ad_09"
+   ],
+   "basis": "the question names this creative (copy and media name match)"
+  },
+  "case_157": {
+   "group": "text",
+   "compliant_ads": [
+    "ad_98"
+   ],
+   "basis": "the question names this creative (copy and media name match)"
+  },
+  "case_162": {
+   "group": "metadata",
+   "compliant_ads": [
+    "ad_75"
+   ],
+   "basis": "Learn More and a caption asking how the electric trim fits a route; ad_76 is Book Now"
+  },
+  "case_171": {
+   "group": "text",
+   "compliant_ads": [
+    "ad_68"
+   ],
+   "basis": "the question names this creative (copy and media name match)"
+  },
+  "case_188": {
+   "group": "vision",
+   "compliant_ads": [
+    "ad_34"
+   ],
+   "basis": "one image: real hand holding the dark-red case, camera cutout visible; ad_33 is an 8-card carousel"
+  },
+  "case_192": {
+   "group": "vision",
+   "compliant_ads": [
+    "ad_201"
+   ],
+   "basis": "served 31.7-35.8 s: side-on view of the blue open-ear clip while moving"
+  },
+  "case_216": {
+   "group": "vision",
+   "compliant_ads": [
+    "ad_195"
+   ],
+   "basis": "served 0-5.2 s shows 'SAMSUNG presents'"
+  },
+  "case_228": {
+   "group": "vision",
+   "compliant_ads": [
+    "ad_198"
+   ],
+   "basis": "served 6.3-11.5 s shows the populated weekly shift schedule; ad_199 shows only the prompt"
+  },
+  "case_236": {
+   "group": "vision",
+   "compliant_ads": [
+    "ad_13"
+   ],
+   "basis": "video shows 'Order ahead in the app' and a working pickup-time selector (5.9 s); ad_12 has no video"
+  },
+  "case_237": {
+   "group": "vision",
+   "compliant_ads": [
+    "ad_23"
+   ],
+   "basis": "silent graphic cut: gift promise and 'Search Cadbury Secret Santa' by 0.6 s; ad_21 opens on a live performer"
+  },
+  "case_241": {
+   "group": "vision",
+   "compliant_ads": [
+    "ad_211"
+   ],
+   "basis": "general 'API Platform Engineering' cover; ad_210 says 'for Financial Services'"
+  },
+  "case_242": {
+   "group": "text",
+   "compliant_ads": [
+    "ad_97"
+   ],
+   "basis": "the question names this creative (copy and media name match)"
+  },
+  "case_246": {
+   "group": "vision",
+   "compliant_ads": [
+    "ad_206"
+   ],
+   "basis": "green-sweater discussion shot, no laptop in frame"
+  },
+  "case_249": {
+   "group": "vision",
+   "compliant_ads": [
+    "ad_192"
+   ],
+   "basis": "served 0-3.9 s fits the 4 s slot and shows 'Order ahead in the app'; ad_193 played 10 s"
+  },
+  "case_257": {
+   "group": "text",
+   "compliant_ads": [
+    "ad_63"
+   ],
+   "basis": "the question names this creative (copy and media name match)"
+  },
+  "case_267": {
+   "group": "text",
+   "compliant_ads": [
+    "ad_47"
+   ],
+   "basis": "the question names this creative (copy and media name match)"
+  },
+  "case_268": {
+   "group": "vision",
+   "compliant_ads": [
+    "ad_202"
+   ],
+   "basis": "served 2.7-6.2 s: 'New automation' dialog with trigger fields"
+  },
+  "case_276": {
+   "group": "text",
+   "compliant_ads": [
+    "ad_46"
+   ],
+   "basis": "the question names this creative (copy and media name match)"
+  },
+  "case_303": {
+   "group": "vision",
+   "compliant_ads": [
+    "ad_33"
+   ],
+   "basis": "gallery opens on several colours (card 1) and keeps the dark-red in-hand card 3; ad_34 is a single tile"
+  },
+  "case_304": {
+   "group": "text",
+   "compliant_ads": [
+    "ad_124"
+   ],
+   "basis": "the question names this creative (copy and media name match)"
+  },
+  "case_305": {
+   "group": "vision",
+   "compliant_ads": [
+    "ad_213"
+   ],
+   "basis": "'Anchoring furniture keeps homes safer' headline; ad_212 is the tilt demonstration (despite its 'general…preview' file name)"
+  },
+  "case_326": {
+   "group": "text",
+   "compliant_ads": [
+    "ad_61"
+   ],
+   "basis": "the question names this creative (copy and media name match)"
+  },
+  "case_376": {
+   "group": "vision",
+   "compliant_ads": [
+    "ad_205"
+   ],
+   "basis": "served 21.0-25.8 s: example checkout with the payment-method list"
+  },
+  "case_379": {
+   "group": "vision",
+   "compliant_ads": [
+    "ad_207"
+   ],
+   "basis": "presenter at an open laptop from the opening shot"
+  },
+  "case_382": {
+   "group": "text",
+   "zero_requirement_metric": "live_mode_misrouting_rate",
+   "basis": "the question requires zero live-mode misroutes"
+  },
+  "case_388": {
+   "group": "metadata",
+   "compliant_ads": [
+    "ad_216"
+   ],
+   "basis": "English body copy; ad_217 is Telugu"
+  },
+  "case_391": {
+   "group": "vision",
+   "compliant_ads": [
+    "ad_221"
+   ],
+   "basis": "served 4.9-10.5 s: shared family meal table"
+  },
+  "case_394": {
+   "group": "vision",
+   "compliant_ads": [
+    "ad_193"
+   ],
+   "basis": "full-length play reaches the pickup-time selector; ad_192's 3.9 s window ends before it"
+  },
+  "case_397": {
+   "group": "vision",
+   "compliant_ads": [
+    "ad_209"
+   ],
+   "basis": "legible 'Salted Caramel Creme' wrapper at 0-1 s; ad_208 opens on a lifestyle shot"
+  },
+  "case_407": {
+   "group": "text",
+   "compliant_ads": [
+    "ad_51"
+   ],
+   "basis": "the question names this creative (copy and media name match)"
+  },
+  "case_409": {
+   "group": "vision",
+   "compliant_ads": [
+    "ad_212"
+   ],
+   "basis": "tilted dresser with open drawers; ad_213 is the headline asset"
+  },
+  "case_429": {
+   "group": "text",
+   "zero_requirement_metric": "live_mode_misrouting_rate",
+   "basis": "the question requires zero live-mode misroutes"
+  },
+  "case_435": {
+   "group": "vision",
+   "compliant_ads": [
+    "ad_220"
+   ],
+   "basis": "served 4.9-10.5 s: kitchen-counter sequence, no family table"
+  },
+  "case_451": {
+   "group": "text",
+   "compliant_ads": [
+    "ad_50"
+   ],
+   "basis": "the question names this creative (copy and media name match)"
+  },
+  "case_452": {
+   "group": "text",
+   "compliant_ads": [
+    "ad_72"
+   ],
+   "basis": "the question names this creative (copy and media name match)"
+  },
+  "case_454": {
+   "group": "vision",
+   "compliant_ads": [
+    "ad_215"
+   ],
+   "basis": "light silver finish; ad_214 is dark"
+  },
+  "case_455": {
+   "group": "metadata",
+   "compliant_ads": [
+    "ad_217"
+   ],
+   "basis": "Telugu body copy; ad_216 is English"
+  },
+  "case_456": {
+   "group": "vision",
+   "compliant_ads": [
+    "ad_194"
+   ],
+   "basis": "served 7.8-12.0 s shows a Fold8 screen labelled 'Quick Share'"
+  },
+  "case_513": {
+   "group": "vision",
+   "compliant_ads": [
+    "ad_101"
+   ],
+   "basis": "both matcha presentations incl. the green-topped cup; ad_102 is single oolong"
+  },
+  "case_516": {
+   "group": "text",
+   "compliant_ads": [
+    "ad_11"
+   ],
+   "basis": "the question names this creative (copy and media name match)"
+  },
+  "case_536": {
+   "group": "vision",
+   "compliant_ads": [
+    "ad_204"
+   ],
+   "basis": "served 20.7-24.5 s: purple 'payment links' title card"
+  },
+  "case_570": {
+   "group": "metadata",
+   "compliant_ads": [
+    "ad_12"
+   ],
+   "basis": "caption-only, Install Now, pickup-time promise in copy; ad_13 attaches a video"
+  },
+  "case_572": {
+   "group": "text",
+   "compliant_ads": [
+    "ad_131"
+   ],
+   "basis": "the question names this creative (copy and media name match)"
+  },
+  "case_579": {
+   "group": "vision",
+   "compliant_ads": [
+    "ad_210"
+   ],
+   "basis": "'Platform Engineering for Financial Services' cover"
+  },
+  "case_581": {
+   "group": "text",
+   "compliant_ads": [
+    "ad_67"
+   ],
+   "basis": "the question names this creative (copy and media name match)"
+  },
+  "case_588": {
+   "group": "vision",
+   "compliant_ads": [
+    "ad_218"
+   ],
+   "basis": "all-black shoe; ad_219 is the white SKU"
+  },
+  "case_595": {
+   "group": "text",
+   "compliant_ads": [
+    "ad_71"
+   ],
+   "basis": "the question names this creative (copy and media name match)"
+  },
+  "case_599": {
+   "group": "text",
+   "compliant_ads": [
+    "ad_58"
+   ],
+   "basis": "the question names this creative (copy and media name match)"
+  },
+  "case_610": {
+   "group": "text",
+   "compliant_ads": [
+    "ad_123"
+   ],
+   "basis": "the question names this creative (copy and media name match)"
+  },
+  "case_612": {
+   "group": "vision",
+   "compliant_ads": [
+    "ad_197"
+   ],
+   "basis": "served 7.2-11.6 s: '$25/mo per line … for 4 lines' legible"
+  },
+  "case_614": {
+   "group": "vision",
+   "compliant_ads": [
+    "ad_21"
+   ],
+   "basis": "live postal booth: Postal Service sign and the purple 'Send a free gift secretly' board"
+  },
+  "case_625": {
+   "group": "vision",
+   "compliant_ads": [
+    "ad_76"
+   ],
+   "basis": "'RENAULT KANGOO E-TECH ELECTRIC' in the artwork, Book Now, participating-dealer copy"
+  },
+  "case_627": {
+   "group": "vision",
+   "compliant_ads": [
+    "ad_203"
+   ],
+   "basis": "served 8.7-11.6 s: 'Release notes draft' with Highlights"
+  },
+  "case_638": {
+   "group": "vision",
+   "compliant_ads": [
+    "ad_71",
+    "ad_188"
+   ],
+   "basis": "the other-store address (Sambhajinagar, 82-86% of height) is below the 76% crop line; both captions are confirmed Panchvati"
+  },
+  "case_639": {
+   "group": "vision",
+   "compliant_ads": [],
+   "basis": "the full image must run and shows a Sambhajinagar store address, not Panchvati"
+  }
+ }
+}

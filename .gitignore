@@ -1,0 +1,30 @@
+# Python caches and environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+.venv/
+venv/
+
+# Secrets (never commit)
+.env
+*.key
+
+# Challenge data belongs to HackerRank; get it from the official repository
+/dataset/
+
+# Submission artifacts and private development transcripts
+/output.csv
+/code.zip
+/chat_transcript.zip
+/submission-stage/
+/log.txt
+agent-trace/
+/agent-trace.zip
+
+# Regenerable development output
+/code/.cache/
+/code/runs/
+/code/gold/frames/
